@@ -1,0 +1,159 @@
+{
+  "id": 21,
+  "slug": "decision-making",
+  "title": "Decision Making",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nEvery single management function — planning, organizing, leading, controlling — requires decisions. So decision making is really the engine hidden inside all of management.\n\nIn theory, a manager should make decisions rationally, following a clear process:\n\n- Identify the problem.\n- Gather information and identify alternatives.\n- Evaluate each alternative.\n- Choose the best option.\n- Implement the decision.\n- Review the outcome.\n\nThis is called the rational decision-making model — logical, step by step, aiming for the objectively best choice.\n\nBut real managers rarely have unlimited time, perfect information, or unlimited mental energy. So in practice, they often use bounded rationality — making a 'good enough' decision given real-world limits, rather than searching forever for the perfect one.\n\nDecisions also come in two broad types:\n\n- Programmed decisions: routine, repetitive, with a clear standard procedure (e.g. reordering stock when it runs low).\n- Non-programmed decisions: unique, complex, without a ready-made rule to follow (e.g. whether to enter a brand-new market).",
+  "realLifeExample": "Picture a restaurant manager deciding what to do about a sudden 30% rise in the price of a key ingredient.\n\nIn a fully rational world, she would gather every possible alternative supplier's price, analyse profit margins for every menu item, and choose the mathematically optimal response.\n\nIn the real world, with limited time before dinner service, she quickly checks two familiar alternative suppliers, picks a 'good enough' option, and adjusts one menu price slightly — a decision made under bounded rationality, not perfect rationality.",
+  "whyItMatters": "Keep this in mind:\n\nDecision making underlies everything from Planning (Easy topic) to Leadership and Motivation, later in this syllabus.\n\n- Organisation as a System (next topic)? Frames decisions as part of a feedback loop within the whole organization.\n- Bureaucracy (previous topic)? Shapes which decisions are 'programmed' by written rules versus left to individual judgement.\n- Leadership and Motivation? Both involve non-programmed decisions about how to handle people.\n\nExpect exam questions distinguishing programmed from non-programmed decisions, or listing the steps of rational decision making.",
+  "vocabulary": [
+    {
+      "term": "Decision Making",
+      "turkish": "Karar Verme",
+      "definition": "The process of identifying a problem, evaluating alternatives, and choosing a course of action.",
+      "example": "Effective decision making helped the firm respond quickly to the supply shortage."
+    },
+    {
+      "term": "Rational Decision-Making Model",
+      "turkish": "Rasyonel Karar Verme Modeli",
+      "definition": "A step-by-step, logical process for making decisions, aiming to identify the objectively best alternative.",
+      "example": "The rational decision-making model involves identifying the problem, generating alternatives, and evaluating each one."
+    },
+    {
+      "term": "Bounded Rationality",
+      "turkish": "Sınırlı Rasyonellik",
+      "definition": "The idea that decision makers have limited time, information, and mental capacity, so they choose a 'good enough' option rather than the theoretically optimal one.",
+      "example": "Bounded rationality explains why the manager chose a satisfactory supplier quickly rather than searching exhaustively for the cheapest one."
+    },
+    {
+      "term": "Programmed Decision",
+      "turkish": "Programlanmış Karar",
+      "definition": "A routine, repetitive decision governed by an established rule or procedure.",
+      "example": "Reordering office supplies when stock falls below a set level is a programmed decision."
+    },
+    {
+      "term": "Non-Programmed Decision",
+      "turkish": "Programlanmamış Karar",
+      "definition": "A unique, complex decision without a ready-made rule, requiring judgement and analysis.",
+      "example": "Deciding whether to acquire a competitor is a non-programmed decision."
+    },
+    {
+      "term": "Alternatives",
+      "turkish": "Alternatifler",
+      "definition": "The different possible courses of action available when making a decision.",
+      "example": "The manager compared three alternatives before choosing a new supplier."
+    },
+    {
+      "term": "Satisficing",
+      "turkish": "Yeterli Düzeyde Tatmin (Satisficing)",
+      "definition": "Choosing the first satisfactory option found, rather than searching for the theoretically optimal one, as a practical response to bounded rationality.",
+      "example": "Under time pressure, the team settled for satisficing rather than finding the perfect solution."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The rational model as an ideal, not always reality",
+      "explanation": "The rational decision-making model describes how decisions should ideally be made if a manager had unlimited time and perfect information. In practice, real decisions are often made faster and with incomplete information, which is why bounded rationality and satisficing are important complementary ideas."
+    },
+    {
+      "concept": "Bounded rationality and satisficing",
+      "explanation": "Because managers cannot realistically evaluate every possible alternative, they often stop searching once they find an option that is 'good enough' to meet their goals — a behaviour called satisficing, which is a practical response to the limits described by bounded rationality."
+    },
+    {
+      "concept": "Programmed vs non-programmed decisions require different approaches",
+      "explanation": "Programmed decisions can be delegated to lower levels or automated, since a clear rule already exists. Non-programmed decisions usually require more senior judgement, more information gathering, and more time, since no standard procedure applies."
+    }
+  ],
+  "formalDefinition": "Decision making is the managerial process of identifying a problem, generating and evaluating alternatives, and selecting a course of action, ideally following the rational decision-making model, though in practice constrained by bounded rationality, which often leads managers to satisfice rather than optimise, and which spans both routine programmed decisions and unique non-programmed decisions.",
+  "goldenSentences": [
+    "The rational decision-making model follows a logical, step-by-step process.",
+    "Bounded rationality means decisions are made with limited time, information, and mental capacity.",
+    "Satisficing means choosing a satisfactory option rather than searching for the perfect one.",
+    "Programmed decisions are routine and follow an established rule.",
+    "Non-programmed decisions are unique and require judgement."
+  ],
+  "quickSummary": "Decision making ideally follows a rational, step-by-step process: identify the problem, evaluate alternatives, and choose the best one. In practice, bounded rationality limits managers' time, information, and mental capacity, often leading them to satisfice — choosing a good-enough option. Decisions also range from routine programmed decisions with clear rules to unique non-programmed decisions requiring judgement.",
+  "memoryBox": [
+    "Rational model = ideal, step-by-step process.",
+    "Bounded rationality = real-world limits on decisions.",
+    "Satisficing = good enough, not perfect.",
+    "Programmed = routine, rule-based.",
+    "Non-programmed = unique, needs judgement."
+  ],
+  "commonMistakes": [
+    "Assuming managers always follow the fully rational model in practice — bounded rationality means real decisions are often less than perfectly optimal.",
+    "Confusing satisficing with poor decision making — satisficing is a rational response to real-world time and information limits, not laziness.",
+    "Mixing up programmed and non-programmed decisions — programmed decisions have existing rules, non-programmed decisions do not."
+  ],
+  "examFacts": [
+    "Herbert Simon is the economist credited with developing the concept of bounded rationality and satisficing.",
+    "Programmed decisions are often good candidates for delegation to lower management levels, since they don't require senior judgement.",
+    "Exam scenarios often describe a decision and ask you to classify it as programmed or non-programmed."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is bounded rationality?",
+      "options": [
+        "Making decisions with unlimited time and perfect information",
+        "The idea that decision makers face limits on time, information, and mental capacity",
+        "A rule that all decisions must be programmed",
+        "A method for calculating GDP"
+      ],
+      "correctAnswer": "The idea that decision makers face limits on time, information, and mental capacity",
+      "explanation": "Bounded rationality recognizes that real decision makers cannot gather and process unlimited information, leading them to make 'good enough' rather than perfectly optimal decisions."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of a programmed decision?",
+      "options": [
+        "Deciding whether to merge with another company",
+        "Reordering inventory when stock falls below a set level",
+        "Choosing whether to enter a new international market",
+        "Deciding how to respond to a completely unprecedented crisis"
+      ],
+      "correctAnswer": "Reordering inventory when stock falls below a set level",
+      "explanation": "Reordering stock at a set threshold follows an established rule, making it a routine, programmed decision, unlike the other unique, complex options listed."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Satisficing means always searching until the theoretically optimal decision is found.",
+      "correctAnswer": false,
+      "explanation": "Satisficing means the opposite: choosing the first option that is satisfactory or 'good enough', rather than continuing to search for the perfect option."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a non-programmed decision.",
+      "sampleAnswer": "A non-programmed decision is a unique, complex decision that does not have an established rule or procedure to follow, requiring judgement and analysis.",
+      "keywords": ["unique", "no established rule", "judgement", "complex"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A company's usual overseas supplier suddenly goes out of business. There is no existing company policy for this exact situation, so the operations manager must quickly gather information about alternative suppliers and choose one within a day.",
+      "question": "What type of decision is the operations manager facing, and what best describes their likely approach given the time pressure?",
+      "options": [
+        "A programmed decision, solved by following an existing rule",
+        "A non-programmed decision, likely solved through satisficing due to bounded rationality",
+        "A routine decision requiring no analysis",
+        "A decision that should be entirely automated"
+      ],
+      "correctAnswer": "A non-programmed decision, likely solved through satisficing due to bounded rationality",
+      "explanation": "Since there is no existing rule for this unique situation and time is limited, the manager faces a non-programmed decision and, due to bounded rationality, is likely to satisfice by choosing a satisfactory rather than perfectly optimal supplier."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why bounded rationality often leads managers to 'satisfice' rather than find the theoretically optimal solution described by the rational decision-making model.",
+      "sampleAnswer": "The rational decision-making model assumes a manager can gather complete information, evaluate every possible alternative, and select the objectively best choice. In reality, managers face limits on time, available information, and their own mental capacity to process complex options — this is bounded rationality. Because searching for the perfect option would take too long or cost too much, managers often stop as soon as they find an alternative that meets an acceptable standard, a behaviour known as satisficing.",
+      "keywords": ["bounded rationality", "limited time", "limited information", "satisficing", "good enough"]
+    }
+  ]
+}

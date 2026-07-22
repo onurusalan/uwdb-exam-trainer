@@ -1,0 +1,144 @@
+{
+  "id": 10,
+  "slug": "planning",
+  "title": "Planning",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nPlanning is the first function of management — before organizing, leading, or controlling can happen, someone has to decide what the organization is trying to achieve.\n\nBut 'planning' isn't just one activity. It happens at different levels of the organization, zooming from big and vague to small and specific:\n\n- Strategic plans: set by top management, long-term, broad direction (e.g. 'become the market leader in five years').\n- Tactical plans: set by middle management, medium-term, more specific (e.g. 'launch two new products this year').\n- Operational plans: set by frontline managers, short-term, very specific (e.g. 'produce 500 units this week').\n\nEach level supports the one above it — operational plans exist to carry out tactical plans, which exist to carry out the strategic plan.\n\nBut vague goals are hard to plan around. That's why good goals follow the SMART rule:\n\n- Specific\n- Measurable\n- Achievable\n- Relevant\n- Time-bound\n\nA SMART goal is far easier to plan, act on, and later check (control) than a vague one.",
+  "realLifeExample": "Picture a coffee chain that wants to grow.\n\nAt the top, executives set a strategic plan: 'become the leading coffee chain in the country within five years'.\n\nMiddle managers translate that into a tactical plan: 'open 20 new stores this year'.\n\nStore managers translate that into an operational plan: 'this store opens on the 1st of next month, with 15 staff hired and trained by then'.\n\nNotice how the operational plan is SMART: specific, measurable, achievable, relevant to the tactical goal, and time-bound.",
+  "whyItMatters": "Keep this in mind:\n\nPlanning is the 'P' in POLC from the Introduction to Management topic, expanded into full detail here.\n\n- Organizational structures? Are often designed around how plans get carried out.\n- Decision making? Is really just planning in the moment.\n- Later 'Planning and Control' topic? Builds directly on everything here.\n\nExpect exam questions asking you to classify a plan as strategic, tactical, or operational, or to check whether a goal is SMART.",
+  "vocabulary": [
+    {
+      "term": "Planning",
+      "turkish": "Planlama",
+      "definition": "The management function of setting goals and deciding the actions needed to achieve them.",
+      "example": "Planning began with setting a clear sales goal for the year."
+    },
+    {
+      "term": "Goals",
+      "turkish": "Hedefler",
+      "definition": "Desired future outcomes that an organization or manager aims to achieve.",
+      "example": "The firm's goal was to increase market share by 10%."
+    },
+    {
+      "term": "Objectives",
+      "turkish": "Amaçlar",
+      "definition": "Specific, often measurable targets that support a broader goal.",
+      "example": "One objective supporting the sales goal was to open five new stores."
+    },
+    {
+      "term": "Strategic Plans",
+      "turkish": "Stratejik Planlar",
+      "definition": "Broad, long-term plans set by top management that define the organization's overall direction.",
+      "example": "The strategic plan aimed to make the firm the market leader within five years."
+    },
+    {
+      "term": "Tactical Plans",
+      "turkish": "Taktiksel Planlar",
+      "definition": "Medium-term plans, usually set by middle management, that translate strategic plans into more concrete actions.",
+      "example": "The tactical plan focused on launching two new product lines this year."
+    },
+    {
+      "term": "Operational Plans",
+      "turkish": "Operasyonel Planlar",
+      "definition": "Short-term, detailed plans, usually set by frontline managers, that guide day-to-day activities.",
+      "example": "The operational plan specified the weekly production schedule."
+    },
+    {
+      "term": "SMART Goals",
+      "turkish": "SMART Hedefler",
+      "definition": "Goals that are Specific, Measurable, Achievable, Relevant, and Time-bound.",
+      "example": "Increasing sales by 10% within one year is a SMART goal."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The planning hierarchy",
+      "explanation": "Strategic, tactical, and operational plans form a hierarchy: strategic plans set overall direction, tactical plans translate that direction into departmental actions, and operational plans turn those actions into daily tasks. Each level should logically support the one above it."
+    },
+    {
+      "concept": "Why SMART goals work",
+      "explanation": "A goal that is Specific, Measurable, Achievable, Relevant, and Time-bound is easier to plan around, communicate to employees, and later check during the controlling function, compared to a vague goal like 'improve performance'."
+    },
+    {
+      "concept": "Planning links directly to controlling",
+      "explanation": "A plan is only useful if progress can be checked against it. Because SMART goals are measurable and time-bound, they make the later controlling function (comparing actual results to the plan) far more effective."
+    }
+  ],
+  "formalDefinition": "Planning is the management function of setting organizational goals and objectives and determining the actions required to achieve them, typically organized into a hierarchy of strategic (long-term, broad), tactical (medium-term, departmental), and operational (short-term, detailed) plans, with effective goals commonly following the SMART criteria of being Specific, Measurable, Achievable, Relevant, and Time-bound.",
+  "goldenSentences": [
+    "Planning means setting goals and deciding how to achieve them.",
+    "Strategic plans are long-term and broad; operational plans are short-term and detailed.",
+    "Tactical plans connect strategic goals to operational actions.",
+    "SMART goals are Specific, Measurable, Achievable, Relevant, and Time-bound.",
+    "Good planning makes the later controlling function easier."
+  ],
+  "quickSummary": "Planning is the management function of setting goals and deciding how to reach them, structured into a hierarchy of strategic (long-term), tactical (medium-term), and operational (short-term) plans. Effective goals follow the SMART framework — Specific, Measurable, Achievable, Relevant, and Time-bound — which also makes it easier to check progress later.",
+  "memoryBox": [
+    "Strategic = long-term, top management.",
+    "Tactical = medium-term, middle management.",
+    "Operational = short-term, frontline management.",
+    "SMART = Specific, Measurable, Achievable, Relevant, Time-bound.",
+    "Planning feeds directly into controlling."
+  ],
+  "commonMistakes": [
+    "Mixing up strategic and operational plans — strategic is broad and long-term, operational is detailed and short-term.",
+    "Writing a goal that sounds good but isn't SMART, such as 'improve customer service' instead of 'reduce average complaint response time to under 24 hours within 3 months'.",
+    "Forgetting that tactical plans are the bridge between strategic and operational plans, not a separate, unrelated level."
+  ],
+  "examFacts": [
+    "Exam questions often give a goal statement and ask you to identify which SMART letter is missing.",
+    "'Achievable' is sometimes replaced with 'Attainable' or 'Realistic' in different textbooks — the meaning is the same.",
+    "A classic exam trap is a 'strategic-sounding' goal that is actually vague and not SMART at all."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which level of planning is typically set by top management and covers the longest time horizon?",
+      "options": ["Operational plans", "Tactical plans", "Strategic plans", "Daily plans"],
+      "correctAnswer": "Strategic plans",
+      "explanation": "Strategic plans are broad, long-term plans set by top management that define the organization's overall direction."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What does the 'M' in SMART goals stand for?",
+      "options": ["Motivational", "Measurable", "Managed", "Meaningful"],
+      "correctAnswer": "Measurable",
+      "explanation": "SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Operational plans are usually set by top management and cover a five-year horizon.",
+      "correctAnswer": false,
+      "explanation": "Operational plans are short-term and detailed, typically set by frontline managers; five-year, broad plans describe strategic plans instead."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a tactical plan.",
+      "sampleAnswer": "A tactical plan is a medium-term plan, usually made by middle management, that translates a strategic plan into more specific departmental actions.",
+      "keywords": ["medium-term", "middle management", "translates", "strategic plan"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A company's top management sets a goal to 'become the top-rated hotel chain in the region within five years'. The regional managers then set a goal to 'renovate 10 hotels and retrain all staff on customer service within 18 months'.",
+      "question": "What type of plan is the regional managers' goal?",
+      "options": ["Strategic plan", "Tactical plan", "Vision statement", "Personal goal"],
+      "correctAnswer": "Tactical plan",
+      "explanation": "The regional managers' 18-month goal translates the five-year strategic plan into a more specific, medium-term action, which is the definition of a tactical plan."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why writing a goal using the SMART framework makes it easier for a manager to later perform the controlling function.",
+      "sampleAnswer": "The controlling function requires comparing actual performance against the original plan. A SMART goal is specific and measurable, so there is a clear, quantifiable target to compare results against, and it is time-bound, so there is a clear deadline for checking progress. A vague goal without these qualities would make it very difficult to judge objectively whether it has been achieved.",
+      "keywords": ["specific", "measurable", "time-bound", "compare", "controlling"]
+    }
+  ]
+}

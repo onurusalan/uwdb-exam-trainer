@@ -1,0 +1,154 @@
+{
+  "id": 30,
+  "slug": "market-structure-and-imperfect-competition",
+  "title": "Market Structure and Imperfect Competition",
+  "section": "Microeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nReal markets almost never look exactly like perfect competition or pure monopoly. Most sit somewhere in between — a zone economists call imperfect competition.\n\nTwo structures fill that middle ground:\n\n- Monopolistic competition: many firms, but each sells a slightly differentiated product (different branding, quality, features). Because products aren't identical, each firm has a little bit of price-setting power, but competition from close substitutes keeps that power limited.\n- Oligopoly: a market dominated by just a few large firms. Because there are so few players, each firm's decisions directly affect its rivals — pricing, advertising, and output become a strategic game, not just an individual decision.\n\nA key feature of oligopoly is interdependence: if one firm cuts its price, it must expect rivals to react, and its own profit depends on how they respond. This is very different from perfect competition, where one tiny firm's actions go unnoticed by everyone else.\n\nUnderstanding where a real industry sits on this spectrum — closer to monopolistic competition or closer to oligopoly — helps explain its pricing behaviour, advertising intensity, and long-run profits.",
+  "realLifeExample": "Picture the market for coffee shops in a city. There are many coffee shops, each with a slightly different brand, menu, and atmosphere — customers have a preference, but if one shop raises its price too much, customers can switch to a similar shop nearby. This is monopolistic competition.\n\nNow picture the market for smartphones globally, dominated by a handful of large brands. When one major brand changes its pricing or launches a new feature, its rivals directly respond with their own strategic moves. That mutual awareness and reaction is the interdependence that defines an oligopoly.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic fills in the realistic middle ground between the two extremes from the previous topic.\n\n- Perfect Competition and Pure Monopoly? Serve as the reference points this topic constantly compares against.\n- Marketing (Medium topic)? Product differentiation and branding are central tools firms use specifically in monopolistic competition and oligopoly.\n- Later Welfare Economics topic? Discusses how imperfect competition affects consumer welfare compared to the competitive benchmark.\n\nExpect exam questions asking you to classify a real-world industry as monopolistic competition or oligopoly, and to explain interdependence.",
+  "vocabulary": [
+    {
+      "term": "Imperfect Competition",
+      "turkish": "Eksik Rekabet",
+      "definition": "Any market structure that lies between the extremes of perfect competition and pure monopoly.",
+      "example": "Most real-world industries fall under imperfect competition rather than either extreme."
+    },
+    {
+      "term": "Monopolistic Competition",
+      "turkish": "Tekelci Rekabet",
+      "definition": "A market structure with many firms selling differentiated products, with relatively easy entry and exit.",
+      "example": "The restaurant industry in a large city is often used as an example of monopolistic competition."
+    },
+    {
+      "term": "Product Differentiation",
+      "turkish": "Ürün Farklılaştırması",
+      "definition": "Making a product distinct from competitors' products through branding, quality, features, or design.",
+      "example": "Product differentiation allowed the firm to charge a slightly higher price than its rivals."
+    },
+    {
+      "term": "Oligopoly",
+      "turkish": "Oligopol",
+      "definition": "A market structure dominated by a small number of large firms.",
+      "example": "The global airline industry on many routes is often described as an oligopoly."
+    },
+    {
+      "term": "Interdependence",
+      "turkish": "Karşılıklı Bağımlılık",
+      "definition": "A situation in which each firm's decisions directly affect, and are affected by, the decisions of its rivals.",
+      "example": "Interdependence meant the airline had to consider how competitors would respond before changing its fares."
+    },
+    {
+      "term": "Barriers to Entry (in oligopoly)",
+      "turkish": "Giriş Engelleri (Oligopolde)",
+      "definition": "Factors such as high start-up costs or brand loyalty that limit new firms from entering an oligopolistic market.",
+      "example": "Massive capital requirements act as a barrier to entry in the car manufacturing industry."
+    },
+    {
+      "term": "Price Rigidity",
+      "turkish": "Fiyat Katılığı",
+      "definition": "A tendency for prices in oligopoly to remain stable, as firms avoid triggering a price war.",
+      "example": "Price rigidity meant fuel prices among major airlines moved together only rarely."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Imperfect competition as a spectrum",
+      "explanation": "Rather than two isolated boxes, perfect competition, monopolistic competition, oligopoly, and monopoly can be thought of as a spectrum based on the number of firms and how differentiated their products are, with imperfect competition covering everything in between the two pure extremes."
+    },
+    {
+      "concept": "Monopolistic competition combines two forces",
+      "explanation": "Like perfect competition, monopolistic competition has many firms and easy entry, keeping long-run profits low. Like monopoly, product differentiation gives each firm some control over its own price, since its product isn't perfectly identical to rivals'."
+    },
+    {
+      "concept": "Why interdependence makes oligopoly unique",
+      "explanation": "Because so few firms make up an oligopoly, no single firm can make a pricing or output decision without considering how rivals will react. This strategic interdependence is the single feature that most separates oligopoly from every other market structure studied."
+    }
+  ],
+  "formalDefinition": "Imperfect competition describes market structures between the extremes of perfect competition and pure monopoly, principally monopolistic competition, characterised by many firms selling differentiated products with relatively free entry and exit, and oligopoly, characterised by a small number of large, interdependent firms whose pricing and output decisions must account for the anticipated reactions of rivals.",
+  "goldenSentences": [
+    "Imperfect competition lies between perfect competition and monopoly.",
+    "Monopolistic competition has many firms selling differentiated products.",
+    "Oligopoly is dominated by a small number of large firms.",
+    "Interdependence means firms must consider how rivals will react to their decisions.",
+    "Product differentiation gives firms in monopolistic competition some price-setting power."
+  ],
+  "quickSummary": "Imperfect competition covers the realistic middle ground between perfect competition and monopoly. Monopolistic competition involves many firms with differentiated products and easy entry, giving each firm limited pricing power. Oligopoly involves a few large, interdependent firms whose pricing and output decisions must account for rivals' likely reactions, which is the defining feature separating it from every other market structure.",
+  "memoryBox": [
+    "Imperfect competition = middle ground.",
+    "Monopolistic competition = many firms + differentiated products.",
+    "Oligopoly = few firms + interdependence.",
+    "Interdependence = must consider rivals' reactions.",
+    "Product differentiation → some price-setting power."
+  ],
+  "commonMistakes": [
+    "Confusing monopolistic competition with monopoly — monopolistic competition has many firms and differentiated products, unlike a monopoly's single firm.",
+    "Forgetting that interdependence, not just 'few firms', is what truly defines oligopoly behaviour.",
+    "Assuming imperfect competition is always inefficient or bad for consumers — product differentiation can also reflect genuine variety that consumers value."
+  ],
+  "examFacts": [
+    "Advertising and branding are much more prominent tools in monopolistic competition and oligopoly than in perfect competition, precisely because product differentiation matters.",
+    "A useful exam signal for oligopoly: firms' prices tend to move together or stay unusually stable (price rigidity), reflecting mutual awareness among rivals.",
+    "Real-world markets are often best described by asking two questions: how many firms are there, and how differentiated are their products?"
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the main feature of monopolistic competition, compared to perfect competition?",
+      "options": [
+        "A single firm dominates the whole market",
+        "Firms sell differentiated products rather than an identical product",
+        "There are extremely high barriers to entry",
+        "Firms cannot set their own price at all"
+      ],
+      "correctAnswer": "Firms sell differentiated products rather than an identical product",
+      "explanation": "Monopolistic competition resembles perfect competition in having many firms and easy entry, but differs because each firm's product is differentiated, giving it some limited pricing power."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the defining feature of an oligopoly?",
+      "options": [
+        "Many small firms with identical products",
+        "A single firm with no substitutes",
+        "A small number of large, interdependent firms",
+        "Perfect information for all buyers and sellers"
+      ],
+      "correctAnswer": "A small number of large, interdependent firms",
+      "explanation": "Oligopoly is defined by having few dominant firms whose decisions are interdependent, meaning each must consider how rivals will respond."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "In perfect competition, firms must carefully consider how individual rivals will react to their pricing decisions.",
+      "correctAnswer": false,
+      "explanation": "In perfect competition, each firm is too small to be noticed by any individual rival, unlike oligopoly, where interdependence between the few large firms is central."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define interdependence in the context of oligopoly.",
+      "sampleAnswer": "Interdependence means each firm's decisions directly affect, and are affected by, the decisions of its rivals, so firms must anticipate competitors' reactions.",
+      "keywords": ["decisions affect", "rivals", "anticipate", "reactions"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "In a country's mobile network industry, only three large companies control almost the entire market. When one company lowers its prices, the other two quickly match the new price within days.",
+      "question": "What concept does the rapid, matching price response best illustrate?",
+      "options": ["Perfect information", "Product differentiation", "Interdependence in an oligopoly", "Allocative efficiency"],
+      "correctAnswer": "Interdependence in an oligopoly",
+      "explanation": "The rapid, coordinated price response shows that each firm closely monitors and reacts to its rivals' decisions, which is the defining interdependence of an oligopoly."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why product differentiation gives firms in monopolistic competition some pricing power, even though there are many firms and entry is easy.",
+      "sampleAnswer": "In monopolistic competition, each firm's product is not identical to its rivals' — it may differ in brand, quality, or features. Because some customers prefer that specific version of the product, the firm can raise its price slightly without losing all of its customers to competitors, unlike in perfect competition where a price rise would cause customers to switch entirely to an identical rival. However, because there are many firms and entry remains easy, this pricing power is limited: if the price rises too far, customers will still switch to a close substitute, and new firms can enter to compete away any large profits in the long run.",
+      "keywords": ["differentiated product", "some pricing power", "limited", "substitutes", "easy entry"]
+    }
+  ]
+}

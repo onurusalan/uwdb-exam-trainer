@@ -1,0 +1,166 @@
+{
+  "id": 17,
+  "slug": "government-spending-and-revenue",
+  "title": "Government Spending and Revenue",
+  "section": "Macroeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nA government is like a giant household, except it doesn't earn a salary — it collects taxes, and it spends on things the whole country needs.\n\nOn the revenue side, governments mainly collect money through taxation, which comes in two broad types:\n\n- Direct taxes: taken directly from income or profit (like income tax, corporate tax).\n- Indirect taxes: added to the price of goods and services (like VAT or sales tax).\n\nOn the spending side, governments fund things markets alone often fail to provide well, such as:\n\n- Public goods: things like national defence or street lighting, which benefit everyone and can't easily be limited to paying customers only.\n- Transfers: payments like pensions or unemployment benefits.\n- Public services: healthcare, education, infrastructure.\n\nNow compare revenue and spending for the year:\n\n- If spending exceeds revenue, the government runs a budget deficit, and must borrow to cover the gap.\n- If revenue exceeds spending, it runs a budget surplus.\n- All the accumulated borrowing over the years adds up to the public debt (or national debt).",
+  "realLifeExample": "Picture a country's annual budget.\n\nIt collects $500 billion in income tax, corporate tax, and VAT combined — its total revenue.\n\nIt spends $550 billion on healthcare, education, defence, and pensions — its total spending.\n\nBecause spending ($550bn) exceeds revenue ($500bn), the government runs a $50 billion budget deficit this year, which it covers by borrowing — adding $50 billion to its existing public debt.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic is the foundation for understanding how governments actually operate within the economy.\n\n- Fiscal Policy? Is literally the deliberate use of government spending and taxation to influence the economy.\n- Aggregate demand (Topic 5)? Government spending (G) is one of its four components.\n- Later Monetary and Fiscal Policy topic? Builds directly on budget deficits and public debt.\n\nExpect exam questions distinguishing direct from indirect taxes, and calculating or interpreting a budget deficit or surplus.",
+  "vocabulary": [
+    {
+      "term": "Taxation",
+      "turkish": "Vergilendirme",
+      "definition": "The compulsory collection of money by government from individuals and firms to fund public spending.",
+      "example": "Taxation is the main source of government revenue in most countries."
+    },
+    {
+      "term": "Direct Tax",
+      "turkish": "Dolaysız Vergi",
+      "definition": "A tax levied directly on income, profit, or wealth.",
+      "example": "Income tax and corporate tax are both direct taxes."
+    },
+    {
+      "term": "Indirect Tax",
+      "turkish": "Dolaylı Vergi",
+      "definition": "A tax levied on spending, added to the price of goods and services.",
+      "example": "VAT is an indirect tax collected at the point of sale."
+    },
+    {
+      "term": "Public Goods",
+      "turkish": "Kamu Malları",
+      "definition": "Goods that are non-excludable and non-rivalrous, meaning they benefit everyone and one person's use doesn't reduce availability for others.",
+      "example": "National defence is a classic example of a public good."
+    },
+    {
+      "term": "Government Spending",
+      "turkish": "Kamu Harcamaları",
+      "definition": "Total expenditure by the government on public goods, services, and transfer payments.",
+      "example": "Government spending on healthcare rose during the pandemic."
+    },
+    {
+      "term": "Budget Deficit",
+      "turkish": "Bütçe Açığı",
+      "definition": "A situation where government spending exceeds government revenue in a given period.",
+      "example": "The country ran a budget deficit and had to borrow to cover the shortfall."
+    },
+    {
+      "term": "Budget Surplus",
+      "turkish": "Bütçe Fazlası",
+      "definition": "A situation where government revenue exceeds government spending in a given period.",
+      "example": "A budget surplus allowed the government to pay down some of its debt."
+    },
+    {
+      "term": "Public Debt",
+      "turkish": "Kamu Borcu",
+      "definition": "The total accumulated amount a government owes, built up from years of budget deficits.",
+      "example": "Public debt rose sharply after several years of large deficits."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Why governments provide public goods",
+      "explanation": "Private firms often won't supply public goods, because they are non-excludable (you can't stop people who don't pay from benefiting) — this is called the 'free-rider problem'. Governments step in and fund these goods through taxation instead."
+    },
+    {
+      "concept": "Direct vs indirect taxes have different effects",
+      "explanation": "Direct taxes are usually linked to ability to pay (higher earners pay more), while indirect taxes are the same for everyone regardless of income, which can make them feel more regressive — taking a larger share of income from poorer consumers."
+    },
+    {
+      "concept": "Deficits accumulate into debt",
+      "explanation": "A single year's budget deficit is a flow — the shortfall for that year. Public debt is a stock — the total accumulated borrowing from all past deficits (minus any surpluses used to pay it down)."
+    }
+  ],
+  "formalDefinition": "Government spending and revenue describe the fiscal activities of the public sector, in which revenue is raised primarily through direct taxes (on income and profit) and indirect taxes (on spending), and is used to fund public goods, services, and transfer payments, with any shortfall between spending and revenue in a given period constituting a budget deficit that adds to the government's accumulated public debt.",
+  "goldenSentences": [
+    "Direct taxes are levied on income or profit; indirect taxes are levied on spending.",
+    "Public goods are non-excludable and non-rivalrous.",
+    "A budget deficit occurs when government spending exceeds revenue.",
+    "A budget surplus occurs when government revenue exceeds spending.",
+    "Public debt is the accumulation of past budget deficits."
+  ],
+  "quickSummary": "Governments raise revenue mainly through direct taxes (on income and profit) and indirect taxes (on spending), and use it to fund public goods, services, and transfers. When spending exceeds revenue, the result is a budget deficit, financed by borrowing; when revenue exceeds spending, there is a budget surplus. Public debt is the total accumulated borrowing built up over past deficits.",
+  "memoryBox": [
+    "Direct tax = on income/profit.",
+    "Indirect tax = on spending.",
+    "Public good = non-excludable, non-rivalrous.",
+    "Deficit = spending > revenue (this year).",
+    "Debt = accumulated deficits (over time)."
+  ],
+  "commonMistakes": [
+    "Confusing budget deficit (a yearly flow) with public debt (the total accumulated stock).",
+    "Mixing up direct and indirect tax — income tax is direct; VAT/sales tax is indirect.",
+    "Assuming all government spending is on public goods — much of it is on transfers like pensions and services like healthcare and education, which are not pure public goods."
+  ],
+  "examFacts": [
+    "The free-rider problem is the classic justification for government provision of public goods.",
+    "Indirect taxes are often criticized as 'regressive' because they take a larger percentage of income from lower earners than higher earners.",
+    "A budget deficit does not necessarily mean a crisis — many governments run deficits regularly, especially during recessions."
+  ],
+  "formulas": [
+    {
+      "name": "Budget Balance",
+      "formula": "Budget Balance = Government Revenue − Government Spending",
+      "explanation": "A positive result is a budget surplus; a negative result is a budget deficit, which must be financed through government borrowing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of a direct tax?",
+      "options": ["VAT", "Sales tax", "Income tax", "Excise duty on fuel"],
+      "correctAnswer": "Income tax",
+      "explanation": "Income tax is levied directly on a person's income, making it a direct tax, unlike VAT, sales tax, or excise duty, which are indirect taxes on spending."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is a budget deficit?",
+      "options": [
+        "When government revenue exceeds government spending",
+        "When government spending exceeds government revenue",
+        "The total accumulated government debt",
+        "A tax on international trade"
+      ],
+      "correctAnswer": "When government spending exceeds government revenue",
+      "explanation": "A budget deficit occurs in a given period when the government spends more than it collects in revenue, requiring it to borrow to cover the difference."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Public goods are non-excludable, meaning it is difficult to stop people who haven't paid from benefiting.",
+      "correctAnswer": true,
+      "explanation": "Non-excludability is one of the two defining features of a public good, alongside non-rivalry, and it is the reason private markets often fail to supply them."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define public debt.",
+      "sampleAnswer": "Public debt is the total accumulated amount a government owes, built up from the sum of past budget deficits, minus any surpluses used to reduce it.",
+      "keywords": ["accumulated", "owes", "deficits", "total"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A government collects $300 billion in taxes this year and spends $340 billion on healthcare, education, and defence.",
+      "question": "What is the result for this year's budget, and what happens to public debt?",
+      "options": [
+        "A $40 billion surplus; public debt falls",
+        "A $40 billion deficit; public debt rises",
+        "A balanced budget; public debt stays the same",
+        "A $640 billion deficit; public debt falls"
+      ],
+      "correctAnswer": "A $40 billion deficit; public debt rises",
+      "explanation": "Spending ($340bn) exceeds revenue ($300bn) by $40 billion, creating a deficit that must be financed by borrowing, which adds to the government's accumulated public debt."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why private firms are often unwilling to supply public goods, and why this justifies government provision.",
+      "sampleAnswer": "Public goods are non-excludable, meaning firms cannot easily stop people who have not paid from using them, and non-rivalrous, meaning one person's use does not reduce availability for others. This creates a free-rider problem: people can benefit without paying, so private firms cannot profitably charge for the good and have little incentive to supply it. Governments step in and fund public goods like national defence through general taxation instead, ensuring they are provided even though the market alone would under-supply them.",
+      "keywords": ["non-excludable", "non-rivalrous", "free-rider", "private firms", "government provides"]
+    }
+  ]
+}

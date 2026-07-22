@@ -1,0 +1,161 @@
+{
+  "id": 31,
+  "slug": "factor-markets-and-income-distribution",
+  "title": "Factor Markets and Income Distribution",
+  "section": "Microeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou already studied one factor market in detail: the labour market (Medium topic). Now let's zoom out and see the whole family it belongs to.\n\nA factor market is any market where the factors of production — labour, capital, and land — are bought and sold. Each factor earns its own type of income:\n\n- Labour earns wages.\n- Capital earns interest (or profit, for the capital firms own).\n- Land earns rent.\n\nJust like in the labour market, firms demand each factor based on how much extra revenue it generates — its marginal revenue product. And just like any market, the price of each factor (wage, interest rate, rent) tends toward the level where quantity demanded equals quantity supplied.\n\nBut factor markets don't just determine prices — they determine how a country's total income gets split between workers, capital owners, and landowners. This split is called the distribution of income, and it's a major real-world policy topic: how much of an economy's income goes to wages versus profits, and whether that split is 'fair'.",
+  "realLifeExample": "Picture a bakery's income at the end of the year.\n\nA portion goes to workers as wages, for their labour.\nA portion goes to the bank as interest, for the loan (capital) used to buy ovens.\nA portion goes to the landlord as rent, for the shop's location.\nWhatever remains is profit for the bakery's owner.\n\nThis simple split mirrors, at a national scale, how a whole economy's income gets distributed across the different factors of production that contributed to it.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic generalises the labour market model to every factor of production, and introduces the fairness debate behind income distribution.\n\n- Labour Market (Medium topic)? Is one specific example of the general factor market model covered here.\n- Welfare Economics, next topic? Directly discusses whether a given income distribution is efficient or fair.\n- Government Spending and Revenue (Medium topic)? Taxation and benefits are policy tools used specifically to reshape income distribution.\n\nExpect exam questions asking you to apply the marginal revenue product model to capital or land, not just labour, and to discuss income distribution.",
+  "vocabulary": [
+    {
+      "term": "Factor Market",
+      "turkish": "Faktör Piyasası",
+      "definition": "A market in which factors of production — labour, capital, and land — are bought and sold.",
+      "example": "The rental market for office space is an example of a factor market for land."
+    },
+    {
+      "term": "Factors of Production",
+      "turkish": "Üretim Faktörleri",
+      "definition": "The resources used to produce goods and services: land, labour, capital, and entrepreneurship.",
+      "example": "Firms combine factors of production to create output."
+    },
+    {
+      "term": "Wages",
+      "turkish": "Ücretler",
+      "definition": "The income earned by labour for its contribution to production.",
+      "example": "Wages made up the largest share of the firm's total costs."
+    },
+    {
+      "term": "Interest",
+      "turkish": "Faiz",
+      "definition": "The income earned by capital for its contribution to production.",
+      "example": "The bank earned interest on the loan it provided to the firm."
+    },
+    {
+      "term": "Rent (economic)",
+      "turkish": "Rant",
+      "definition": "The income earned by land, or more broadly, payment for the use of a fixed-supply resource.",
+      "example": "The landowner received rent for leasing the farmland."
+    },
+    {
+      "term": "Distribution of Income",
+      "turkish": "Gelir Dağılımı",
+      "definition": "How a country's total income is divided among individuals or between different factors of production.",
+      "example": "The distribution of income shifted as wages grew faster than profits that year."
+    },
+    {
+      "term": "Marginal Revenue Product (of a factor)",
+      "turkish": "Faktörün Marjinal Gelir Ürünü",
+      "definition": "The additional revenue a firm earns from employing one more unit of a given factor of production.",
+      "example": "The firm hired more machinery as long as its marginal revenue product exceeded its cost."
+    },
+    {
+      "term": "Income Inequality",
+      "turkish": "Gelir Eşitsizliği",
+      "definition": "The extent to which income is unevenly distributed among individuals or groups in an economy.",
+      "example": "Rising income inequality became a major topic in the election campaign."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "One model, many factor markets",
+      "explanation": "The same demand-and-supply logic used for labour (Medium topic) applies to capital and land: firms demand a factor based on its marginal revenue product, and the factor's price (wage, interest rate, or rent) settles where quantity demanded equals quantity supplied."
+    },
+    {
+      "concept": "Total income splits across factors",
+      "explanation": "A country's total income (closely related to GDP) is ultimately paid out to the owners of the factors that produced it: workers receive wages, capital owners receive interest or profit, and landowners receive rent. How this total splits between factors is the distribution of income."
+    },
+    {
+      "concept": "Efficiency vs fairness in income distribution",
+      "explanation": "A factor market can be efficient (paying each factor its marginal revenue product) while still producing an income distribution that some consider unfair or highly unequal — efficiency and fairness are separate questions, both relevant to policy debates covered further in Welfare Economics."
+    }
+  ],
+  "formalDefinition": "Factor markets are the markets in which the factors of production — labour, capital, and land — are bought and sold, with firms demanding each factor according to its marginal revenue product and factor prices (wages, interest, and rent respectively) determined by the interaction of demand and supply, jointly determining the distribution of a country's total income across these factors and, ultimately, across individuals in the economy.",
+  "goldenSentences": [
+    "Labour earns wages, capital earns interest, and land earns rent.",
+    "Firms demand a factor based on its marginal revenue product.",
+    "Factor prices are determined by demand and supply, just like goods markets.",
+    "The distribution of income describes how total income is split across factors or individuals.",
+    "Efficiency in factor markets does not guarantee a fair distribution of income."
+  ],
+  "quickSummary": "Factor markets extend the demand-and-supply model of the labour market to all factors of production: labour earns wages, capital earns interest, and land earns rent, each priced where quantity demanded (based on marginal revenue product) equals quantity supplied. Together, these factor payments determine the distribution of income across an economy — a separate question from whether that distribution is efficient or fair.",
+  "memoryBox": [
+    "Labour → Wages.",
+    "Capital → Interest.",
+    "Land → Rent.",
+    "Factor demand = marginal revenue product.",
+    "Distribution of income = how total income splits across factors/people.",
+    "Efficient ≠ automatically fair."
+  ],
+  "commonMistakes": [
+    "Assuming 'rent' only refers to what you pay to live in an apartment — in economics, rent broadly means payment for any fixed-supply resource, most classically land.",
+    "Forgetting that the same marginal revenue product logic from the labour market applies to capital and land too, not just workers.",
+    "Confusing efficiency (factors paid according to their marginal revenue product) with fairness (whether the resulting income split is socially acceptable) — these are distinct questions."
+  ],
+  "examFacts": [
+    "Income distribution is often measured using tools like the Gini coefficient, which summarises how unequal income is across a population.",
+    "A rising share of national income going to capital (profits) relative to labour (wages) is a commonly discussed real-world economic trend.",
+    "Exam questions may ask you to apply the same MRP-based demand logic from the labour market to a capital or land market scenario."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which type of income is earned by the factor 'capital'?",
+      "options": ["Wages", "Interest", "Rent", "Profit only for the government"],
+      "correctAnswer": "Interest",
+      "explanation": "Capital earns interest (or profit for capital a firm owns itself), just as labour earns wages and land earns rent."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What determines how much of a factor of production a firm demands?",
+      "options": [
+        "The factor's marginal revenue product compared to its cost",
+        "The firm's total revenue only",
+        "Government regulation alone",
+        "The firm's advertising budget"
+      ],
+      "correctAnswer": "The factor's marginal revenue product compared to its cost",
+      "explanation": "Just as in the labour market, firms demand more of any factor of production as long as its marginal revenue product exceeds its cost."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "An efficient factor market automatically guarantees a fair distribution of income.",
+      "correctAnswer": false,
+      "explanation": "Efficiency (factors paid their marginal revenue product) and fairness (whether the resulting income split is socially acceptable) are separate questions — an efficient outcome can still be very unequal."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define the distribution of income.",
+      "sampleAnswer": "The distribution of income describes how a country's total income is divided among individuals or between the different factors of production.",
+      "keywords": ["total income", "divided", "individuals", "factors of production"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "Over several years, the share of a country's total income going to business profits and capital owners rises steadily, while the share going to workers' wages falls.",
+      "question": "What economic concept does this trend describe?",
+      "options": [
+        "A shift in the distribution of income toward capital and away from labour",
+        "An increase in allocative efficiency",
+        "A rise in barriers to entry",
+        "An example of interdependence in oligopoly"
+      ],
+      "correctAnswer": "A shift in the distribution of income toward capital and away from labour",
+      "explanation": "A change in how total income is split between labour (wages) and capital (profits/interest) is precisely what is meant by a shift in the distribution of income."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why the same economic model used to analyse the labour market can also be applied to capital and land markets.",
+      "sampleAnswer": "In the labour market, firms demand workers based on their marginal revenue product, and the wage is determined where quantity of labour demanded equals quantity supplied. This same logic applies to any factor of production: firms demand capital or land based on how much additional revenue each unit generates, and the price of that factor, whether it is an interest rate or rent, is determined where quantity demanded equals quantity supplied. Because all factors of production are bought and sold in markets that respond to demand and supply in this way, the labour market model generalises naturally into a broader theory of all factor markets.",
+      "keywords": ["marginal revenue product", "demand and supply", "generalise", "labour", "capital", "land"]
+    }
+  ]
+}

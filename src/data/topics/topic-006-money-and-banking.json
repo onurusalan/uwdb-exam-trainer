@@ -1,0 +1,173 @@
+{
+  "id": 6,
+  "slug": "money-and-banking",
+  "title": "Money and Banking",
+  "section": "Macroeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nBefore money existed, people used barter — trading goods directly for other goods.\n\nBut barter has a problem.\n\nImagine you make shoes and you want bread. You have to find a baker who happens to want shoes, at exactly the right time. That is called the 'double coincidence of wants', and it makes trade slow and difficult.\n\nMoney solves this problem. It works because it does three jobs at once:\n\n- Medium of exchange: everyone accepts it in trade.\n- Unit of account: it lets us compare prices easily.\n- Store of value: it keeps its value so you can save it for later.\n\nBanks then build on top of money. They accept deposits, make loans, and — together with the central bank — control how much money circulates in the economy.",
+  "realLifeExample": "Picture a small village with no money.\n\nA farmer grows wheat and wants shoes. The shoemaker wants milk, not wheat.\n\nSo the farmer has to find someone who wants wheat and has milk, trade for milk, then find the shoemaker.\n\nWith money, the farmer just sells wheat for cash, and uses that cash to buy shoes directly. No coincidences needed.",
+  "whyItMatters": "Keep this in mind:\n\nMoney and banking sit right underneath every other macroeconomic topic.\n\n- Interest rates? Set through the banking system.\n- Inflation? Tied directly to the money supply.\n- Monetary policy? Is literally the central bank managing money and banks.\n\nUnderstand what money does and how banks create credit, and the rest of monetary economics becomes much less mysterious.",
+  "vocabulary": [
+    {
+      "term": "Money",
+      "turkish": "Para",
+      "definition": "Anything generally accepted as payment for goods, services, or debts.",
+      "example": "Euros are used as money across most of the European Union."
+    },
+    {
+      "term": "Barter",
+      "turkish": "Takas",
+      "definition": "The direct exchange of goods or services for other goods or services, without using money.",
+      "example": "Before money, farmers used barter to trade wheat for tools."
+    },
+    {
+      "term": "Medium of Exchange",
+      "turkish": "Değişim Aracı",
+      "definition": "A function of money: it is widely accepted in exchange for goods and services.",
+      "example": "Cash works as a medium of exchange in almost every shop."
+    },
+    {
+      "term": "Unit of Account",
+      "turkish": "Hesap Birimi",
+      "definition": "A function of money: it provides a common measure for expressing prices and values.",
+      "example": "Prices are quoted in zloty as a unit of account in Poland."
+    },
+    {
+      "term": "Store of Value",
+      "turkish": "Değer Saklama Aracı",
+      "definition": "A function of money: it keeps its value over time so people can save it for future use.",
+      "example": "People keep savings in a bank account because money acts as a store of value."
+    },
+    {
+      "term": "Banks",
+      "turkish": "Bankalar",
+      "definition": "Financial institutions that accept deposits and make loans.",
+      "example": "Banks pay interest on deposits and charge interest on loans."
+    },
+    {
+      "term": "Deposits",
+      "turkish": "Mevduatlar",
+      "definition": "Money placed into a bank account by customers.",
+      "example": "Customer deposits allow the bank to make new loans."
+    },
+    {
+      "term": "Loans",
+      "turkish": "Krediler",
+      "definition": "Money lent by a bank to a borrower, who agrees to repay it with interest.",
+      "example": "The firm took out a loan to buy new machinery."
+    },
+    {
+      "term": "Central Bank",
+      "turkish": "Merkez Bankası",
+      "definition": "The institution responsible for a country's monetary policy and control of the money supply.",
+      "example": "The European Central Bank sets interest rates for the eurozone."
+    },
+    {
+      "term": "Money Supply",
+      "turkish": "Para Arzı",
+      "definition": "The total amount of money circulating in an economy.",
+      "example": "The central bank can increase the money supply by buying government bonds."
+    },
+    {
+      "term": "Inflation",
+      "turkish": "Enflasyon",
+      "definition": "A general and sustained rise in the price level of an economy over time.",
+      "example": "High inflation reduces the purchasing power of money."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The three functions of money",
+      "explanation": "Money is defined by what it does, not what it is made of: it works as a medium of exchange, a unit of account, and a store of value. Anything that performs all three roles well can function as money."
+    },
+    {
+      "concept": "Barter's double coincidence of wants",
+      "explanation": "Without money, trade requires each party to want exactly what the other party is offering, at the same time. Money removes this requirement, making exchange far more efficient."
+    },
+    {
+      "concept": "Banks and the money supply",
+      "explanation": "Banks do not just store money — by taking deposits and making loans, they create additional money in the economy. The central bank monitors and controls this process to influence the total money supply and, indirectly, inflation."
+    }
+  ],
+  "formalDefinition": "Money is any asset that is generally accepted as a medium of exchange, unit of account, and store of value; banks are financial intermediaries that accept deposits and extend loans, thereby influencing the money supply, which the central bank manages as part of monetary policy.",
+  "goldenSentences": [
+    "Money solves the problem of the double coincidence of wants in barter.",
+    "Money serves three functions: medium of exchange, unit of account, and store of value.",
+    "Banks accept deposits and make loans.",
+    "The central bank controls the money supply.",
+    "Persistent growth in the money supply is closely linked to inflation."
+  ],
+  "quickSummary": "Money exists to solve the inefficiency of barter. It works because it serves as a medium of exchange, a unit of account, and a store of value. Banks build on money by accepting deposits and making loans, while the central bank manages the total money supply, which is closely tied to inflation.",
+  "memoryBox": [
+    "Barter problem = double coincidence of wants.",
+    "Money's 3 jobs: exchange, account, store of value.",
+    "Banks: deposits in, loans out.",
+    "Central bank = controls money supply.",
+    "More money supply growth → higher inflation risk."
+  ],
+  "commonMistakes": [
+    "Thinking money must be physical cash — bank deposits and digital money also count as money.",
+    "Confusing the central bank with a regular commercial bank — the central bank manages the whole system, it does not serve individual customers directly.",
+    "Forgetting that money needs all three functions (exchange, account, store of value) to work well — an asset that loses value quickly is a poor store of value, even if it is used in trade."
+  ],
+  "examFacts": [
+    "The 'double coincidence of wants' is the classic phrase used to describe barter's main weakness.",
+    "Central banks are also called 'lenders of last resort' because they can lend to banks in a crisis.",
+    "A sustained increase in the money supply, without a matching increase in output, tends to cause inflation."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT one of the three functions of money?",
+      "options": ["Medium of exchange", "Unit of account", "Store of value", "Source of production"],
+      "correctAnswer": "Source of production",
+      "explanation": "Money's three classic functions are medium of exchange, unit of account, and store of value — it is not itself a resource used in production."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the main problem with barter that money solves?",
+      "options": [
+        "Barter requires too much paperwork",
+        "Barter requires a double coincidence of wants",
+        "Barter is illegal in most countries",
+        "Barter only works for services, not goods"
+      ],
+      "correctAnswer": "Barter requires a double coincidence of wants",
+      "explanation": "In barter, each party must want exactly what the other offers at the same time, which makes trade slow and inefficient."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "The central bank is responsible for controlling a country's money supply.",
+      "correctAnswer": true,
+      "explanation": "Managing the money supply is one of the central bank's core responsibilities, as part of monetary policy."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define 'store of value' as a function of money.",
+      "sampleAnswer": "Store of value means money keeps its purchasing power over time, allowing people to save it and use it in the future.",
+      "keywords": ["keeps value", "over time", "save", "future"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A country experiences very high inflation, and prices double every few weeks. People start refusing to hold the local currency for more than a day or two.",
+      "question": "Which function of money is failing most clearly in this scenario?",
+      "options": ["Medium of exchange", "Unit of account", "Store of value", "Legal tender status"],
+      "correctAnswer": "Store of value",
+      "explanation": "Because the currency loses value so quickly, it fails as a store of value, even though it may still be used briefly as a medium of exchange."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how banks, through accepting deposits and making loans, can influence the total money supply in an economy.",
+      "sampleAnswer": "When a bank accepts a deposit, it can lend out a portion of that money to borrowers. That loan becomes new spending power in the economy, and when it is spent and eventually redeposited elsewhere, it can be lent out again. This repeated process of depositing and lending increases the total amount of money circulating in the economy beyond the original deposit, which is why banks influence the money supply, not just the central bank.",
+      "keywords": ["deposits", "loans", "spending power", "money supply", "banks"]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": 14,
+  "slug": "consumer-choice-and-demand-decisions",
+  "title": "Consumer Choice and Demand Decisions",
+  "section": "Microeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nWhy does the demand curve slope downward? Topic 3 told you it does — this topic explains why.\n\nEconomists assume consumers try to get the most satisfaction possible from their limited income. That satisfaction is called utility.\n\nHere's the key idea:\n\nThe first slice of pizza tastes amazing. The second is still good. The fifth? You're not even enjoying it anymore.\n\nThis pattern has a name: the law of diminishing marginal utility. Each extra unit of a good gives you less additional satisfaction than the one before it.\n\nSo how do consumers decide what to buy?\n\n- They compare the marginal utility of each good to its price.\n- They keep buying more of a good as long as it gives good 'value' in utility per dollar spent.\n- They stop at consumer equilibrium — the point where their limited budget is spread so that they get the maximum total utility possible.\n\nThis is exactly why demand curves slope downward: as price falls, a good becomes a better 'deal' in utility terms, so consumers buy more of it.",
+  "realLifeExample": "Picture buying ice cream on a hot day.\n\nThe first scoop is fantastic — high marginal utility.\nThe second scoop is still nice, but a bit less exciting.\nBy the fourth scoop, you're starting to feel sick — marginal utility has dropped close to zero, or even gone negative.\n\nThis is why nobody buys unlimited ice cream even if they love it: diminishing marginal utility naturally limits how much of any one good we want, even before price is considered.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic supplies the theory behind the demand curve you have used since Topic 3.\n\n- Elasticity? Partly explained by how quickly marginal utility diminishes for a good.\n- Later welfare economics topics? Build directly on the idea of utility and consumer satisfaction.\n- Marketing? Uses these same ideas to explain why bundling and discounts change buying behaviour.\n\nExpect exam questions asking you to explain diminishing marginal utility or identify consumer equilibrium conditions.",
+  "vocabulary": [
+    {
+      "term": "Utility",
+      "turkish": "Fayda",
+      "definition": "The satisfaction or benefit a consumer gains from consuming a good or service.",
+      "example": "Eating a meal when hungry provides high utility."
+    },
+    {
+      "term": "Marginal Utility",
+      "turkish": "Marjinal Fayda",
+      "definition": "The additional satisfaction gained from consuming one more unit of a good.",
+      "example": "The marginal utility of a second cup of coffee is usually lower than the first."
+    },
+    {
+      "term": "Diminishing Marginal Utility",
+      "turkish": "Azalan Marjinal Fayda",
+      "definition": "The principle that each additional unit of a good consumed provides less extra satisfaction than the previous unit.",
+      "example": "Diminishing marginal utility explains why the tenth slice of cake is less enjoyable than the first."
+    },
+    {
+      "term": "Consumer Equilibrium",
+      "turkish": "Tüketici Dengesi",
+      "definition": "The point at which a consumer has allocated their limited income across goods to maximise total utility.",
+      "example": "At consumer equilibrium, the consumer cannot rearrange spending to gain more total satisfaction."
+    },
+    {
+      "term": "Budget Constraint",
+      "turkish": "Bütçe Kısıtı",
+      "definition": "The limit on the combinations of goods a consumer can afford, given their income and prices.",
+      "example": "The student's budget constraint meant she could not buy both a new laptop and a holiday."
+    },
+    {
+      "term": "Total Utility",
+      "turkish": "Toplam Fayda",
+      "definition": "The overall satisfaction a consumer receives from consuming a certain quantity of a good.",
+      "example": "Total utility from ice cream kept rising with each scoop, but at a slower and slower rate."
+    },
+    {
+      "term": "Rational Consumer",
+      "turkish": "Rasyonel Tüketici",
+      "definition": "A consumer assumed to make choices that maximise their own satisfaction, given their income and preferences.",
+      "example": "Economic models typically assume a rational consumer compares utility per dollar across goods."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The law of diminishing marginal utility",
+      "explanation": "As a consumer acquires more units of a good, the additional (marginal) utility from each extra unit falls. This is why consumers naturally limit their consumption of any single good, even if they enjoy it."
+    },
+    {
+      "concept": "Utility-maximising consumer equilibrium",
+      "explanation": "A rational consumer allocates a limited budget so that the marginal utility per dollar spent is equal across all goods purchased. If one good offers more utility per dollar than another, the consumer should buy more of it and less of the other, until they are balanced."
+    },
+    {
+      "concept": "Linking utility theory to the demand curve",
+      "explanation": "As the price of a good falls, its utility per dollar rises relative to other goods, making it more attractive to buy more of. This individual behaviour, summed across many consumers, produces the downward-sloping market demand curve."
+    }
+  ],
+  "formalDefinition": "Consumer choice theory models a rational consumer as one who allocates a limited budget among available goods so as to maximise total utility, subject to the law of diminishing marginal utility, reaching consumer equilibrium where the marginal utility per unit of currency spent is equalised across all goods purchased.",
+  "goldenSentences": [
+    "Utility is the satisfaction a consumer gains from a good.",
+    "Marginal utility is the extra satisfaction from one more unit.",
+    "The law of diminishing marginal utility says marginal utility falls as consumption increases.",
+    "Consumer equilibrium occurs when marginal utility per dollar is equal across goods.",
+    "Diminishing marginal utility helps explain why demand curves slope downward."
+  ],
+  "quickSummary": "Consumers aim to maximise utility (satisfaction) from their limited income. Marginal utility — the extra satisfaction from one more unit — falls as consumption of a good increases, a pattern called the law of diminishing marginal utility. A rational consumer reaches equilibrium when marginal utility per dollar spent is equal across all goods, which is the underlying reason demand curves slope downward.",
+  "memoryBox": [
+    "Utility = satisfaction from consumption.",
+    "Marginal utility = extra satisfaction from one more unit.",
+    "Diminishing marginal utility = each extra unit satisfies less.",
+    "Consumer equilibrium = equal marginal utility per dollar across goods.",
+    "This is WHY the demand curve slopes down."
+  ],
+  "commonMistakes": [
+    "Confusing total utility and marginal utility — total utility can still rise even while marginal utility is falling, as long as marginal utility stays positive.",
+    "Thinking diminishing marginal utility means total utility falls — it only means each additional unit adds less than the one before.",
+    "Forgetting that consumer equilibrium is about utility per dollar spent, not just total utility of one good alone."
+  ],
+  "examFacts": [
+    "Marginal utility can even become negative if consuming too much of a good actively reduces satisfaction (e.g. feeling sick from too much cake).",
+    "The consumer equilibrium condition is often written as MUx / Px = MUy / Py for two goods x and y.",
+    "Diminishing marginal utility is a psychological/behavioural assumption, not something that can be directly measured like price."
+  ],
+  "formulas": [
+    {
+      "name": "Consumer Equilibrium Condition",
+      "formula": "MUx / Px = MUy / Py",
+      "explanation": "A consumer maximises utility when the marginal utility per unit of money spent (MU divided by price) is equal across all goods purchased, here shown for goods x and y."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What does the law of diminishing marginal utility state?",
+      "options": [
+        "Total utility always falls as consumption increases",
+        "Each additional unit consumed provides less extra satisfaction than the previous unit",
+        "Prices always fall as consumption increases",
+        "Consumers always buy the cheapest good available"
+      ],
+      "correctAnswer": "Each additional unit consumed provides less extra satisfaction than the previous unit",
+      "explanation": "The law of diminishing marginal utility describes marginal (extra) utility falling with each additional unit, not total utility falling."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "At consumer equilibrium, what is true about the goods a consumer purchases?",
+      "options": [
+        "Total utility is equal across all goods",
+        "Marginal utility per dollar spent is equal across all goods",
+        "Price is equal across all goods",
+        "Marginal utility is zero for all goods"
+      ],
+      "correctAnswer": "Marginal utility per dollar spent is equal across all goods",
+      "explanation": "Consumer equilibrium occurs when the consumer cannot gain more total utility by reallocating spending, which happens when marginal utility per dollar spent is equalised across goods."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Marginal utility can become negative if a consumer consumes too much of a good.",
+      "correctAnswer": true,
+      "explanation": "If consuming an extra unit actively decreases satisfaction (such as feeling ill from overeating), marginal utility becomes negative."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define marginal utility.",
+      "sampleAnswer": "Marginal utility is the additional satisfaction a consumer gains from consuming one more unit of a good.",
+      "keywords": ["additional", "satisfaction", "one more unit"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A consumer finds that spending an extra dollar on coffee gives more additional satisfaction per dollar than spending an extra dollar on tea, given their current purchases of each.",
+      "question": "According to consumer choice theory, what should the consumer do?",
+      "options": [
+        "Buy more coffee and less tea until marginal utility per dollar is equal",
+        "Buy only tea from now on",
+        "Stop buying both goods immediately",
+        "Buy equal amounts of coffee and tea regardless of utility"
+      ],
+      "correctAnswer": "Buy more coffee and less tea until marginal utility per dollar is equal",
+      "explanation": "A rational consumer reallocates spending toward the good offering higher marginal utility per dollar until the two are equalised, which is the condition for consumer equilibrium."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how the law of diminishing marginal utility helps justify why a market demand curve slopes downward.",
+      "sampleAnswer": "As a consumer buys more of a good, diminishing marginal utility means each additional unit is worth less to them in terms of satisfaction. For this lower additional satisfaction to still be worth buying, the price must fall. This means consumers are only willing to buy more units of a good if the price decreases, which is exactly the downward-sloping relationship between price and quantity demanded shown in the demand curve.",
+      "keywords": ["diminishing marginal utility", "less satisfaction", "price must fall", "quantity demanded", "demand curve"]
+    }
+  ]
+}

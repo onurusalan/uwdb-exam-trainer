@@ -1,0 +1,166 @@
+{
+  "id": 29,
+  "slug": "perfect-competition-and-pure-monopoly",
+  "title": "Perfect Competition and Pure Monopoly",
+  "section": "Microeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou've studied demand, supply, and costs separately. Now it's time to see how they combine into different market structures — depending on how much competition firms actually face.\n\nAt one extreme sits perfect competition:\n\n- Many small firms, none big enough to affect the market price alone.\n- An identical, undifferentiated product.\n- Free entry and exit — nothing stops new firms joining or leaving.\n- Perfect information — everyone knows the price and product quality.\n\nBecause no single firm can influence price, each firm is a 'price taker' — it simply accepts the market price and decides how much to produce.\n\nAt the opposite extreme sits pure monopoly:\n\n- A single firm is the entire industry.\n- There are no close substitutes for its product.\n- High barriers to entry block new competitors from joining.\n\nA monopoly is a 'price maker' — because it faces the whole market's downward-sloping demand curve alone, it can choose its price, though it still can't sell an unlimited amount at any price it likes.\n\nThe key exam skill here is comparing these two extremes: price, output, profit, and efficiency.",
+  "realLifeExample": "Picture a local wheat farm. It sells wheat at the same price as every other wheat farm in the country — if it charged more, buyers would simply go elsewhere, since wheat is identical everywhere. It's a price taker: a close real-world example of perfect competition.\n\nNow picture the only water utility company in a city. Because there's no competitor pipeline running down the same street, the utility can set its own price, within what regulators and customer demand allow. That's much closer to a monopoly — a price maker.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic gives you the two 'benchmark' market structures that every other structure gets compared against.\n\n- Market Structure and Imperfect Competition, the next topic? Sits in between these two extremes.\n- Welfare Economics, later? Uses monopoly as the classic example of market inefficiency.\n- Costs and Supply (Medium topic)? The cost curves you learned there are used directly to find each firm's profit-maximising output here.\n\nExpect exam questions comparing price, output, and efficiency between perfect competition and monopoly.",
+  "vocabulary": [
+    {
+      "term": "Perfect Competition",
+      "turkish": "Tam Rekabet",
+      "definition": "A market structure with many small firms selling an identical product, free entry and exit, and perfect information.",
+      "example": "Markets for basic agricultural commodities are often used as real-world approximations of perfect competition."
+    },
+    {
+      "term": "Price Taker",
+      "turkish": "Fiyat Alıcı",
+      "definition": "A firm that must accept the market price because it is too small to influence it.",
+      "example": "A wheat farmer is a price taker in a competitive market."
+    },
+    {
+      "term": "Pure Monopoly",
+      "turkish": "Tam Tekel",
+      "definition": "A market structure with a single seller, no close substitutes, and high barriers to entry.",
+      "example": "A city's sole water utility is often treated as a pure monopoly."
+    },
+    {
+      "term": "Price Maker",
+      "turkish": "Fiyat Belirleyici",
+      "definition": "A firm with enough market power to influence or set the price of its product.",
+      "example": "As a price maker, the monopolist chose a higher price than a competitive firm would."
+    },
+    {
+      "term": "Barriers to Entry",
+      "turkish": "Giriş Engelleri",
+      "definition": "Factors that make it difficult or costly for new firms to enter a market.",
+      "example": "Patents can act as a barrier to entry, protecting a monopoly's position."
+    },
+    {
+      "term": "Marginal Revenue",
+      "turkish": "Marjinal Gelir",
+      "definition": "The additional revenue earned from selling one more unit of output.",
+      "example": "In perfect competition, marginal revenue equals the market price."
+    },
+    {
+      "term": "Profit-Maximising Output",
+      "turkish": "Kâr Maksimizasyonu Çıktısı",
+      "definition": "The level of output at which marginal revenue equals marginal cost.",
+      "example": "The firm produced up to its profit-maximising output, where MR equalled MC."
+    },
+    {
+      "term": "Allocative Efficiency",
+      "turkish": "Tahsis Etkinliği",
+      "definition": "A situation where price equals marginal cost, so resources are allocated to reflect what consumers value.",
+      "example": "Perfect competition achieves allocative efficiency in the long run."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The universal profit-maximising rule: MR = MC",
+      "explanation": "Whatever the market structure, a profit-maximising firm produces the quantity where marginal revenue equals marginal cost. What differs between market structures is how marginal revenue behaves: constant and equal to price in perfect competition, but falling as output rises in monopoly."
+    },
+    {
+      "concept": "Why perfect competition is allocatively efficient",
+      "explanation": "Because a perfectly competitive firm is a price taker, its marginal revenue equals the market price. Setting MR = MC therefore means price equals marginal cost, which is the definition of allocative efficiency — resources are used exactly where consumers value them most."
+    },
+    {
+      "concept": "Why monopoly is usually less efficient",
+      "explanation": "A monopolist's marginal revenue is below price (because to sell more, it must lower the price on all units sold, not just the last one). Setting MR = MC therefore results in a price above marginal cost, meaning the monopolist produces less and charges more than a competitive market would, reducing allocative efficiency."
+    }
+  ],
+  "formalDefinition": "Perfect competition is a market structure characterised by many small price-taking firms selling a homogeneous product under free entry and exit and perfect information, resulting in price equal to marginal cost in equilibrium; pure monopoly is the opposite extreme, a single price-making firm protected by high barriers to entry facing the entire market demand curve, which typically results in a higher price and lower output than the allocatively efficient level achieved under perfect competition.",
+  "goldenSentences": [
+    "In perfect competition, firms are price takers; in monopoly, the firm is a price maker.",
+    "Both perfect competition and monopoly maximise profit where marginal revenue equals marginal cost.",
+    "In perfect competition, marginal revenue equals price.",
+    "A monopolist's marginal revenue is less than price.",
+    "Perfect competition achieves allocative efficiency; monopoly typically does not."
+  ],
+  "quickSummary": "Perfect competition and pure monopoly are opposite extremes of market structure. Perfect competition has many price-taking firms, free entry, and identical products, leading to price equal to marginal cost. Monopoly has a single price-making firm protected by barriers to entry, whose marginal revenue lies below price, leading to a higher price and lower output than under perfect competition — both still follow the same MR = MC profit-maximising rule.",
+  "memoryBox": [
+    "Perfect competition: many firms, price taker, P = MC.",
+    "Monopoly: one firm, price maker, P > MC.",
+    "Both: profit max where MR = MC.",
+    "Competitive firm's MR = Price.",
+    "Monopolist's MR < Price."
+  ],
+  "commonMistakes": [
+    "Assuming a monopolist can charge any price it wants for any quantity — it still faces a downward-sloping demand curve and cannot sell unlimited amounts at a high price.",
+    "Forgetting that both market structures use the same profit-maximising rule (MR = MC) — the difference is in how MR behaves, not the rule itself.",
+    "Confusing barriers to entry (which protect monopoly) with perfect information (a feature of perfect competition)."
+  ],
+  "examFacts": [
+    "A perfectly competitive firm's demand curve is horizontal (perfectly elastic) at the market price; a monopolist's demand curve is the whole market's downward-sloping curve.",
+    "In perfect competition, marginal revenue and price are the same line on a diagram; in monopoly, the marginal revenue curve lies below the demand (average revenue) curve.",
+    "Real-world markets are rarely pure examples of either extreme — they are useful benchmarks for comparison, covered further in the next topic."
+  ],
+  "formulas": [
+    {
+      "name": "Profit-Maximising Condition",
+      "formula": "Profit is maximised where MR = MC",
+      "explanation": "A firm maximises profit by producing up to the point where the revenue from one more unit (marginal revenue) equals the cost of producing it (marginal cost), regardless of market structure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "In perfect competition, why is a firm called a 'price taker'?",
+      "options": [
+        "Because it can set any price it wants",
+        "Because it is too small to influence the market price",
+        "Because the government sets its price",
+        "Because it has no costs"
+      ],
+      "correctAnswer": "Because it is too small to influence the market price",
+      "explanation": "In perfect competition, each firm is so small relative to the whole market that it must accept the going market price, rather than being able to set its own."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which condition describes a monopolist's marginal revenue compared to price?",
+      "options": [
+        "Marginal revenue equals price",
+        "Marginal revenue is less than price",
+        "Marginal revenue is greater than price",
+        "Marginal revenue is always zero"
+      ],
+      "correctAnswer": "Marginal revenue is less than price",
+      "explanation": "Because a monopolist must lower the price on all units sold (not just the last one) to sell more, its marginal revenue falls below the price it charges."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Both perfectly competitive firms and monopolists maximise profit where marginal revenue equals marginal cost.",
+      "correctAnswer": true,
+      "explanation": "The MR = MC rule for profit maximisation applies universally across market structures; what differs is how marginal revenue behaves in each structure."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define allocative efficiency.",
+      "sampleAnswer": "Allocative efficiency occurs when price equals marginal cost, meaning resources are allocated to produce what consumers value most.",
+      "keywords": ["price", "marginal cost", "resources", "consumers value"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A single company owns the only railway line connecting two cities, protected by a government licence that prevents any competitor from building a rival line.",
+      "question": "Which market structure does this scenario best describe?",
+      "options": ["Perfect competition", "Pure monopoly", "A price-taking market", "A market with free entry and exit"],
+      "correctAnswer": "Pure monopoly",
+      "explanation": "A single firm, high barriers to entry (the licence preventing competitors), and no close substitute for its exact route are all defining features of pure monopoly."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why perfect competition achieves allocative efficiency while pure monopoly typically does not.",
+      "sampleAnswer": "In perfect competition, a firm's marginal revenue equals the market price, since it is too small to affect price by changing output. Because the firm sets marginal revenue equal to marginal cost to maximise profit, this means price ends up equal to marginal cost, which is the definition of allocative efficiency. In a monopoly, marginal revenue is lower than price, since selling more requires lowering the price on all units. Setting marginal revenue equal to marginal cost therefore results in a price above marginal cost, meaning the monopolist restricts output below the level that would be allocatively efficient.",
+      "keywords": ["marginal revenue equals price", "MR=MC", "monopoly MR below price", "price above marginal cost", "allocative efficiency"]
+    }
+  ]
+}

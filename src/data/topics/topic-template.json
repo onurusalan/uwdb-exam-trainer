@@ -1,0 +1,86 @@
+{
+  "id": 0,
+  "slug": "",
+  "title": "",
+  "section": "",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "",
+  "realLifeExample": "",
+  "whyItMatters": "",
+  "vocabulary": [
+    {
+      "term": "",
+      "turkish": "",
+      "definition": "",
+      "example": ""
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "",
+      "explanation": ""
+    }
+  ],
+  "formalDefinition": "",
+  "goldenSentences": [],
+  "quickSummary": "",
+  "memoryBox": [],
+  "commonMistakes": [],
+  "examFacts": [],
+  "formulas": [
+    {
+      "name": "",
+      "formula": "",
+      "explanation": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "",
+      "options": ["", "", "", ""],
+      "correctAnswer": "",
+      "explanation": ""
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "",
+      "options": ["", "", "", ""],
+      "correctAnswer": "",
+      "explanation": ""
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "",
+      "correctAnswer": true,
+      "explanation": ""
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "",
+      "sampleAnswer": "",
+      "keywords": []
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "",
+      "question": "",
+      "options": ["", "", "", ""],
+      "correctAnswer": "",
+      "explanation": ""
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "",
+      "sampleAnswer": "",
+      "keywords": []
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": 23,
+  "slug": "organisational-culture",
+  "title": "Organisational Culture",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nTwo companies can have the exact same organizational structure on paper — same hierarchy, same departments — and still feel completely different to work in.\n\nThat difference is organizational culture: the shared values, beliefs, and unwritten norms that shape how people actually behave inside an organization.\n\nCulture usually exists in layers, from visible to invisible:\n\n- Artifacts: the visible stuff — office layout, dress code, rituals, the way people talk to each other.\n- Values: the stated principles the organization says it believes in — like 'we put customers first'.\n- Basic assumptions: the deepest, often unconscious beliefs that truly drive behaviour, which employees may not even be able to explain out loud.\n\nCulture also varies in strength:\n\n- A strong culture means values are widely shared and consistently acted on — everyone 'gets it' without being told.\n- A weak culture means values are unclear, inconsistent, or ignored in practice.\n\nCulture isn't just a 'nice to have' — it directly shapes decision making, motivation, and how easily an organization can change.",
+  "realLifeExample": "Picture two tech startups.\n\nCompany A has open-plan offices, casual dress, and a stated value of 'move fast and take risks' — and employees really do pitch bold new ideas constantly, even to senior leaders. That's a strong culture, consistently lived out.\n\nCompany B has the exact same stated value posted on its website, but employees are actually afraid to challenge their managers and nothing changes quickly. The artifact (the poster) and the stated value don't match the real, underlying assumptions — a weak or inconsistent culture.",
+  "whyItMatters": "Keep this in mind:\n\nCulture is the 'invisible' layer that sits on top of the structures and systems you've already studied.\n\n­- Organisational Structures (Easy topic)? The same structure can produce very different behaviour depending on culture.\n- Leadership and Motivation, next in this syllabus? Both are deeply shaped by, and help shape, culture.\n- Corporate Social Responsibility (Easy topic)? Genuine CSR usually requires a culture that actually values it, not just a policy document.\n\nExpect exam questions asking you to identify the three layers of culture in a scenario, or to judge whether a culture is strong or weak.",
+  "vocabulary": [
+    {
+      "term": "Organisational Culture",
+      "turkish": "Örgüt Kültürü",
+      "definition": "The shared values, beliefs, and unwritten norms that shape behaviour within an organization.",
+      "example": "The company's organisational culture emphasized collaboration over individual competition."
+    },
+    {
+      "term": "Artifacts",
+      "turkish": "Görünür Unsurlar (Artefaktlar)",
+      "definition": "The visible, surface-level elements of culture, such as office design, dress code, and rituals.",
+      "example": "Casual Friday dress code is a visible artifact of the company's relaxed culture."
+    },
+    {
+      "term": "Values",
+      "turkish": "Değerler",
+      "definition": "The stated principles and priorities an organization claims to believe in.",
+      "example": "One of the firm's core values was 'honesty in every customer interaction'."
+    },
+    {
+      "term": "Basic Assumptions",
+      "turkish": "Temel Varsayımlar",
+      "definition": "The deepest, often unconscious beliefs that genuinely drive behaviour within an organization.",
+      "example": "A basic assumption at the firm was that mistakes should be hidden rather than reported, despite official policy saying otherwise."
+    },
+    {
+      "term": "Strong Culture",
+      "turkish": "Güçlü Kültür",
+      "definition": "A culture in which values are widely shared among members and consistently reflected in actual behaviour.",
+      "example": "The strong culture meant every new employee quickly understood how decisions were expected to be made."
+    },
+    {
+      "term": "Weak Culture",
+      "turkish": "Zayıf Kültür",
+      "definition": "A culture in which values are unclear, inconsistently applied, or not reflected in actual behaviour.",
+      "example": "The weak culture led to different departments behaving in completely different, uncoordinated ways."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Three layers of culture (Schein's model)",
+      "explanation": "Organizational culture can be understood in three layers: visible artifacts (what you can observe), stated values (what the organization says it believes), and basic assumptions (the deep, often unspoken beliefs that actually drive behaviour). A gap between stated values and basic assumptions often signals a weak or inconsistent culture."
+    },
+    {
+      "concept": "Strong vs weak culture",
+      "explanation": "A strong culture means employees widely share the same values and act on them consistently, even without direct supervision. A weak culture means values are vague, inconsistently held, or contradicted by actual behaviour, making the organization harder to coordinate."
+    },
+    {
+      "concept": "Culture shapes and is shaped by behaviour",
+      "explanation": "Culture is not just a poster on the wall — it is reinforced through what gets rewarded, tolerated, or punished in daily behaviour. Over time, repeated behaviours become basic assumptions that new employees absorb, often without being explicitly taught."
+    }
+  ],
+  "formalDefinition": "Organisational culture is the set of shared values, beliefs, and unwritten norms that shape how members of an organization think and behave, commonly analysed across three layers — visible artifacts, stated values, and underlying basic assumptions — and characterised as strong when these layers are consistent and widely shared, or weak when they are inconsistent or unclear.",
+  "goldenSentences": [
+    "Organisational culture consists of shared values, beliefs, and unwritten norms.",
+    "Artifacts are the visible signs of culture; basic assumptions are its deepest, often unconscious layer.",
+    "A strong culture is widely shared and consistently reflected in behaviour.",
+    "A weak culture is unclear, inconsistent, or ignored in practice.",
+    "Two organizations can share the same structure but have very different cultures."
+  ],
+  "quickSummary": "Organisational culture is the shared values, beliefs, and unwritten norms that shape behaviour, existing in three layers: visible artifacts, stated values, and deep basic assumptions. A strong culture aligns all three layers consistently, while a weak culture shows inconsistency between what is said and what actually happens. Culture shapes an organization's behaviour just as much as its formal structure.",
+  "memoryBox": [
+    "3 layers: Artifacts (visible) → Values (stated) → Basic Assumptions (deep).",
+    "Strong culture = widely shared + consistent.",
+    "Weak culture = inconsistent or unclear.",
+    "Same structure ≠ same culture.",
+    "Culture shapes daily behaviour, not just posters on the wall."
+  ],
+  "commonMistakes": [
+    "Treating stated values as the same thing as actual culture — real culture is revealed by basic assumptions and behaviour, not just what's written in a mission statement.",
+    "Assuming a 'strong' culture is always a good culture — a strong culture can also strongly reinforce bad or unethical behaviour if that's what's consistently rewarded.",
+    "Confusing organizational structure with organizational culture — structure is the formal system of roles and reporting lines; culture is the shared values and unwritten norms."
+  ],
+  "examFacts": [
+    "The three-layer model of culture (artifacts, values, basic assumptions) is often attributed to organizational psychologist Edgar Schein.",
+    "A mismatch between stated values (e.g. 'we value work-life balance') and basic assumptions (e.g. staying late is expected) is a common exam scenario used to illustrate weak or inconsistent culture.",
+    "Culture is often described as 'the way things are really done around here', as opposed to how they are officially supposed to be done."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of a cultural 'artifact'?",
+      "options": ["A deeply held unconscious belief", "The office dress code", "A stated company value", "The organization's profit margin"],
+      "correctAnswer": "The office dress code",
+      "explanation": "Artifacts are the visible, surface-level elements of culture, such as dress code, office layout, and rituals — unlike values (stated) or basic assumptions (deep, unconscious)."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What best describes a 'strong' organizational culture?",
+      "options": [
+        "Values are unclear and rarely followed",
+        "Values are widely shared and consistently reflected in behaviour",
+        "The organization has many management layers",
+        "The organization has a matrix structure"
+      ],
+      "correctAnswer": "Values are widely shared and consistently reflected in behaviour",
+      "explanation": "A strong culture means the organization's values are broadly shared among members and consistently acted upon, not just stated on paper."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Two organizations with identical organizational structures will always have identical organizational cultures.",
+      "correctAnswer": false,
+      "explanation": "Structure (formal roles and reporting lines) and culture (shared values and unwritten norms) are different things — two organizations can share the same structure while feeling completely different to work in."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define organizational culture.",
+      "sampleAnswer": "Organizational culture is the shared values, beliefs, and unwritten norms that shape how members of an organization behave.",
+      "keywords": ["shared values", "beliefs", "unwritten norms", "behave"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A company's website states that it 'values open communication and welcomes feedback from all employees'. However, in practice, employees who raise concerns to senior management are quietly excluded from future projects, and most staff have learned to stay silent.",
+      "question": "What does this scenario best illustrate?",
+      "options": [
+        "A strong, consistent culture",
+        "A mismatch between stated values and actual basic assumptions, indicating a weak or inconsistent culture",
+        "A tall organizational structure",
+        "Effective Corporate Social Responsibility"
+      ],
+      "correctAnswer": "A mismatch between stated values and actual basic assumptions, indicating a weak or inconsistent culture",
+      "explanation": "The stated value (open communication) contradicts the real, underlying assumption revealed by behaviour (speaking up is punished), which is a classic sign of a weak or inconsistent culture."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a company's stated values alone are not enough to determine its actual organizational culture.",
+      "sampleAnswer": "Stated values are only the middle layer of organizational culture — they describe what an organization claims to believe in, but the deepest layer, basic assumptions, reflects what employees actually believe and how they truly behave, often unconsciously. If daily behaviour and unwritten norms consistently contradict the stated values, the real culture is defined by those basic assumptions and behaviours, not by the official statement. This is why culture must be judged by what actually happens day to day, not just by what is written in a values statement.",
+      "keywords": ["stated values", "basic assumptions", "actual behaviour", "underlying beliefs", "contradict"]
+    }
+  ]
+}

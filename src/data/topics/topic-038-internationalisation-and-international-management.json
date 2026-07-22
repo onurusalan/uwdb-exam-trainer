@@ -1,0 +1,155 @@
+{
+  "id": 38,
+  "slug": "internationalisation-and-international-management",
+  "title": "Internationalisation and International Management",
+  "section": "Management",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nThis is the final topic, and it asks: what happens when a firm outgrows its home market and starts operating internationally?\n\nInternationalisation is the process of a firm expanding its activities beyond its home country. Firms usually don't jump straight to full global operations — they tend to move through increasing levels of commitment and risk:\n\n- Exporting: selling products abroad while still producing at home — low risk, low commitment.\n- Licensing or franchising: allowing a foreign firm to use your brand, technology, or process for a fee — moderate commitment, shares control.\n- Joint venture: partnering with a local firm to share resources, risk, and local market knowledge.\n- Foreign Direct Investment (FDI): directly owning and operating facilities in another country — the highest commitment and risk, but also the most control.\n\nAlong the way, international managers face a core strategic tension:\n\n- Global standardization: keeping products, branding, and processes consistent everywhere, to gain efficiency and a unified brand.\n- Local adaptation: adjusting products or practices to fit each country's culture, laws, and consumer preferences.\n\nMost successful international firms find some balance between these two forces, rather than choosing one extreme.",
+  "realLifeExample": "Picture a coffee chain expanding internationally.\n\nIt starts by exporting its coffee beans to a new country — low risk.\nAs demand grows, it licenses its brand to a local franchisee who opens stores under its name — moderate commitment.\nLater, it forms a joint venture with a local company that understands the market and regulations better.\nEventually, it opens fully-owned stores through foreign direct investment, taking on full control and full risk.\n\nAt every stage, it also balances standardization (the same logo, similar menu items worldwide) with local adaptation (offering region-specific drinks or adjusting store design to match local tastes).",
+  "whyItMatters": "Keep this in mind:\n\nAs the final topic, this brings together strategy, marketing, and organizational structure into one global context.\n\n- Marketing (Medium topic)? Global standardization versus local adaptation is really the STP and marketing mix decision, applied across different countries.\n- Organisational Structures (Easy topic)? International firms often need divisional structures organized by geographic region.\n- Entrepreneurship and Business Models (previous topic)? Many modern ventures are 'born global', internationalising far faster than the traditional step-by-step model suggests.\n\nExpect exam questions asking you to rank market entry modes by risk and commitment, or to identify standardization versus adaptation in a scenario.",
+  "vocabulary": [
+    {
+      "term": "Internationalisation",
+      "turkish": "Uluslararasılaşma",
+      "definition": "The process by which a firm increases its involvement in operations outside its home country.",
+      "example": "Internationalisation allowed the firm to access much larger markets than its home country alone."
+    },
+    {
+      "term": "Exporting",
+      "turkish": "İhracat",
+      "definition": "Selling goods produced in the home country to customers in foreign markets.",
+      "example": "Exporting was the firm's first step into international markets."
+    },
+    {
+      "term": "Licensing",
+      "turkish": "Lisanslama",
+      "definition": "Allowing a foreign firm to use one's brand, technology, or processes in exchange for a fee.",
+      "example": "Licensing let a foreign partner produce the product under the firm's brand name."
+    },
+    {
+      "term": "Franchising",
+      "turkish": "Franchise (Bayilik)",
+      "definition": "A form of licensing in which a franchisee operates a business under the franchisor's brand and business model, usually with more standardization required.",
+      "example": "Franchising allowed the restaurant chain to expand rapidly without owning every location."
+    },
+    {
+      "term": "Joint Venture",
+      "turkish": "Ortak Girişim",
+      "definition": "A business arrangement in which two or more firms share ownership, risk, and control of a new venture.",
+      "example": "The joint venture combined the foreign firm's technology with the local partner's market knowledge."
+    },
+    {
+      "term": "Foreign Direct Investment (FDI)",
+      "turkish": "Doğrudan Yabancı Yatırım",
+      "definition": "Direct ownership and operation of facilities or a business in a foreign country.",
+      "example": "Foreign direct investment allowed the firm to build and fully control its own factory abroad."
+    },
+    {
+      "term": "Global Standardization",
+      "turkish": "Küresel Standardizasyon",
+      "definition": "Keeping products, branding, or processes consistent across all countries a firm operates in.",
+      "example": "Global standardization gave the brand a consistent identity in every country."
+    },
+    {
+      "term": "Local Adaptation",
+      "turkish": "Yerel Uyarlama",
+      "definition": "Adjusting products, services, or practices to fit the specific culture, laws, or preferences of a local market.",
+      "example": "Local adaptation led the chain to add spicier menu items in that region."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Market entry modes form a risk-commitment ladder",
+      "explanation": "Exporting involves the lowest risk and commitment, since production stays at home. Licensing and franchising increase commitment while sharing control and risk with a partner. Joint ventures share risk and resources more deeply with a local partner. Foreign direct investment involves the highest risk and commitment, but also gives the firm the most control over its foreign operations."
+    },
+    {
+      "concept": "The standardization-adaptation trade-off",
+      "explanation": "Standardization creates efficiency and a consistent global brand, but can fail to meet specific local needs. Local adaptation better fits each market's preferences and regulations, but raises costs and can dilute brand consistency. International managers must decide, market by market, where to draw this line."
+    },
+    {
+      "concept": "Internationalisation is not always a strict step-by-step process",
+      "explanation": "While many firms follow the traditional path from exporting toward foreign direct investment, some modern firms — especially technology-based ones — internationalise very quickly across many markets almost from founding, often called 'born global' firms, showing that the staged model is a common pattern rather than a fixed rule."
+    }
+  ],
+  "formalDefinition": "Internationalisation is the process by which a firm expands its operations beyond its home country, typically progressing through market entry modes of increasing risk and commitment — exporting, licensing or franchising, joint ventures, and foreign direct investment — while international managers continuously balance global standardization, which offers efficiency and brand consistency, against local adaptation, which better serves the specific needs of each national market.",
+  "goldenSentences": [
+    "Internationalisation is the process of expanding a firm's operations beyond its home country.",
+    "Market entry modes range from low-risk exporting to high-risk foreign direct investment.",
+    "A joint venture shares ownership, risk, and control with a local partner.",
+    "Global standardization keeps products and branding consistent across countries.",
+    "Local adaptation adjusts products or practices to fit each specific market."
+  ],
+  "quickSummary": "Internationalisation is how firms expand beyond their home country, often moving through increasingly risky and committed market entry modes: exporting, licensing or franchising, joint ventures, and finally foreign direct investment. Throughout this process, international managers balance global standardization (efficiency and brand consistency) against local adaptation (fitting local culture, laws, and preferences).",
+  "memoryBox": [
+    "Entry modes (low → high risk/commitment): Export → License/Franchise → Joint Venture → FDI.",
+    "FDI = full ownership, full control, full risk.",
+    "Standardization = consistent globally.",
+    "Local adaptation = fits local market.",
+    "Most firms balance both, not choose one extreme."
+  ],
+  "commonMistakes": [
+    "Assuming foreign direct investment is always the 'best' choice — it also carries the highest risk and commitment, which isn't right for every firm or every market.",
+    "Confusing licensing/franchising with a joint venture — licensing shares a brand or process for a fee, while a joint venture shares ownership and control of an actual new business entity.",
+    "Treating standardization and adaptation as mutually exclusive — most successful international firms blend both to different degrees, rather than picking only one."
+  ],
+  "examFacts": [
+    "The staged model of internationalisation (export → license/franchise → joint venture → FDI) is sometimes called the Uppsala model.",
+    "'Born global' firms are an important exception to the staged model, often seen in technology and digital service industries.",
+    "Exam questions often present a company's international strategy and ask you to rank its entry mode by risk and commitment level."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which market entry mode typically involves the lowest risk and commitment?",
+      "options": ["Foreign direct investment", "Joint venture", "Exporting", "Licensing"],
+      "correctAnswer": "Exporting",
+      "explanation": "Exporting involves selling goods abroad while still producing them at home, making it the lowest-risk, lowest-commitment entry mode compared to licensing, joint ventures, or foreign direct investment."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What best describes 'local adaptation' in international management?",
+      "options": [
+        "Keeping products and branding identical in every country",
+        "Adjusting products or practices to fit a specific local market",
+        "Only selling to the home market",
+        "Avoiding foreign direct investment entirely"
+      ],
+      "correctAnswer": "Adjusting products or practices to fit a specific local market",
+      "explanation": "Local adaptation means tailoring products, services, or practices to the specific culture, laws, or preferences of each local market, in contrast to global standardization."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Foreign direct investment gives a firm less control over its foreign operations than licensing does.",
+      "correctAnswer": false,
+      "explanation": "Foreign direct investment typically gives a firm the most control over its foreign operations, since it involves direct ownership, unlike licensing, which shares control with a foreign partner."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a joint venture.",
+      "sampleAnswer": "A joint venture is a business arrangement in which two or more firms share ownership, risk, and control of a new venture.",
+      "keywords": ["share", "ownership", "risk", "control"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A car manufacturer wants to enter a large foreign market but is concerned about unfamiliar regulations and limited knowledge of local consumer preferences, so it partners with a local car company, sharing ownership and decision-making of a newly created company.",
+      "question": "Which market entry mode does this scenario describe?",
+      "options": ["Exporting", "Licensing", "Joint venture", "Foreign direct investment"],
+      "correctAnswer": "Joint venture",
+      "explanation": "Partnering with a local firm to share ownership, risk, and decision-making of a new venture is the defining feature of a joint venture, distinct from simple licensing or full foreign direct investment."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain the trade-off international managers face between global standardization and local adaptation, using a specific example to illustrate your answer.",
+      "sampleAnswer": "Global standardization means keeping products, branding, and processes the same across every country a firm operates in, which creates cost efficiencies and a consistent, recognisable global brand. However, it risks ignoring important local differences in culture, taste, or regulation. Local adaptation means adjusting products or practices for each specific market, which better satisfies local customers and complies with local rules, but raises costs and can weaken global brand consistency. For example, a global fast food chain might standardize its logo, overall menu structure, and service style everywhere, while adapting specific menu items to match local tastes and dietary or religious requirements in different countries, illustrating how firms typically blend both approaches rather than choosing one extreme.",
+      "keywords": ["standardization", "adaptation", "trade-off", "efficiency vs local fit", "blend both"]
+    }
+  ]
+}

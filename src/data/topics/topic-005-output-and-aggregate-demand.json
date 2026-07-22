@@ -1,0 +1,172 @@
+{
+  "id": 5,
+  "slug": "output-and-aggregate-demand",
+  "title": "Output and Aggregate Demand",
+  "section": "Macroeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nMicroeconomics zooms in on one market — coffee, bread, a single firm.\n\nMacroeconomics zooms out and looks at the whole economy at once.\n\nThe first big question macroeconomics asks is: how much does a country produce in total?\n\nThat total is called output, and it is measured by GDP — Gross Domestic Product.\n\nBut output does not appear from nowhere. It exists because someone is buying it. Total spending in the economy is called aggregate demand, and it comes from four sources:\n\n- Households spending (consumption)\n- Firms spending on new equipment (investment)\n- The government spending (government spending)\n- Foreigners buying more or less than we buy from them (net exports)\n\nAdd those four together, and you get the total demand for everything a country produces.",
+  "realLifeExample": "Picture a country's economy as one giant shop.\n\nHouseholds are buying groceries and phones — that is consumption.\nFirms are buying new machines and building new factories — that is investment.\nThe government is buying roads, schools, and hospitals — that is government spending.\nForeign customers are buying exports, while we buy some imports too — that is net exports.\n\nEvery dollar spent by any of these groups adds to aggregate demand, which pulls output — GDP — up or down with it.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic is the entry point into macroeconomics.\n\n- Fiscal policy? Changes G and taxes, which shift aggregate demand directly.\n- Monetary policy? Changes interest rates, which shift consumption and investment.\n- Foreign trade? Shows up here as net exports.\n\nOnce AD = C + I + G + NX feels natural, most macroeconomic policy questions become 'which of these four is changing, and why?'",
+  "vocabulary": [
+    {
+      "term": "Macroeconomics",
+      "turkish": "Makroekonomi",
+      "definition": "The branch of economics that studies the economy as a whole, including output, inflation, and unemployment.",
+      "example": "Macroeconomics looks at national GDP rather than the price of one good."
+    },
+    {
+      "term": "Output",
+      "turkish": "Üretim Miktarı (Çıktı)",
+      "definition": "The total quantity of goods and services produced by an economy in a given period.",
+      "example": "The country's output grew by 3% last year."
+    },
+    {
+      "term": "GDP",
+      "turkish": "Gayri Safi Yurt İçi Hasıla",
+      "definition": "Gross Domestic Product: the total market value of all final goods and services produced within a country's borders in a given period.",
+      "example": "Poland's GDP grew steadily after joining the European Union."
+    },
+    {
+      "term": "Aggregate Demand",
+      "turkish": "Toplam Talep",
+      "definition": "The total demand for all goods and services in an economy at a given price level, made up of consumption, investment, government spending, and net exports.",
+      "example": "A rise in consumer confidence increased aggregate demand."
+    },
+    {
+      "term": "Consumption",
+      "turkish": "Tüketim",
+      "definition": "Household spending on goods and services.",
+      "example": "Consumption is usually the largest component of aggregate demand."
+    },
+    {
+      "term": "Investment",
+      "turkish": "Yatırım",
+      "definition": "Spending by firms on capital goods such as machinery, equipment, and buildings.",
+      "example": "Investment in new factories boosted future production capacity."
+    },
+    {
+      "term": "Government Spending",
+      "turkish": "Kamu Harcamaları",
+      "definition": "Spending by the government on goods, services, and public projects.",
+      "example": "Government spending on infrastructure created new jobs."
+    },
+    {
+      "term": "Net Exports",
+      "turkish": "Net İhracat",
+      "definition": "The value of a country's exports minus its imports.",
+      "example": "Net exports were negative because imports exceeded exports."
+    },
+    {
+      "term": "GDP vs GNP",
+      "turkish": "GSYİH ve GSMH Farkı",
+      "definition": "GDP measures output produced within a country's borders; GNP (Gross National Product) measures output produced by a country's nationals, wherever they are located.",
+      "example": "A Polish-owned factory in Germany counts toward Polish GNP but German GDP."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The circular flow of spending and output",
+      "explanation": "In a simple economy, one person's spending is another person's income. Total spending (aggregate demand) and total output (GDP) are two sides of the same coin — when aggregate demand rises, firms produce more output to meet it."
+    },
+    {
+      "concept": "The four components of aggregate demand",
+      "explanation": "Aggregate demand is built from consumption (C), investment (I), government spending (G), and net exports (NX). Each component can rise or fall independently, shifting total demand for the economy's output."
+    },
+    {
+      "concept": "GDP measures borders, GNP measures nationality",
+      "explanation": "GDP counts all output produced inside a country, regardless of who owns the business. GNP counts output produced by that country's citizens and firms, regardless of where in the world they are located."
+    }
+  ],
+  "formalDefinition": "Aggregate demand is the total planned expenditure on domestically produced goods and services at a given price level, equal to the sum of consumption, investment, government spending, and net exports (AD = C + I + G + NX), and it is the primary determinant of a country's short-run output as measured by GDP.",
+  "goldenSentences": [
+    "Macroeconomics studies the economy as a whole.",
+    "GDP measures total output produced within a country's borders.",
+    "Aggregate demand equals consumption plus investment plus government spending plus net exports.",
+    "Net exports equal exports minus imports.",
+    "GDP measures location of production; GNP measures nationality of the producer."
+  ],
+  "quickSummary": "Macroeconomics studies the whole economy, starting with total output (GDP). Output is driven by aggregate demand, the sum of consumption, investment, government spending, and net exports (AD = C + I + G + NX). GDP counts what is produced inside a country's borders, while GNP counts what is produced by that country's own nationals anywhere in the world.",
+  "memoryBox": [
+    "AD = C + I + G + NX.",
+    "GDP = output within borders.",
+    "GNP = output by nationals, anywhere.",
+    "Net exports = exports − imports.",
+    "More aggregate demand → more output produced."
+  ],
+  "commonMistakes": [
+    "Confusing GDP with GNP — GDP is about location, GNP is about nationality.",
+    "Forgetting that net exports can be negative when imports exceed exports.",
+    "Treating 'investment' in economics as buying stocks or shares — in macroeconomics it means firms buying capital goods, not financial investment."
+  ],
+  "examFacts": [
+    "The aggregate demand formula AD = C + I + G + NX appears across many macroeconomics topics, including fiscal policy.",
+    "Consumption (C) is typically the largest component of aggregate demand in most economies.",
+    "A trade deficit means net exports are negative (imports exceed exports)."
+  ],
+  "formulas": [
+    {
+      "name": "Aggregate Demand",
+      "formula": "AD = C + I + G + NX",
+      "explanation": "Total aggregate demand is the sum of consumption (C), investment (I), government spending (G), and net exports (NX, which is exports minus imports)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which formula correctly represents aggregate demand?",
+      "options": ["AD = C − I + G − NX", "AD = C + I + G + NX", "AD = C × I × G × NX", "AD = GDP − GNP"],
+      "correctAnswer": "AD = C + I + G + NX",
+      "explanation": "Aggregate demand is the sum of consumption, investment, government spending, and net exports."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What does GDP measure?",
+      "options": [
+        "Output produced by a country's nationals anywhere in the world",
+        "Output produced within a country's borders",
+        "Only government spending",
+        "Only exports"
+      ],
+      "correctAnswer": "Output produced within a country's borders",
+      "explanation": "GDP (Gross Domestic Product) measures the value of goods and services produced within a country's borders, regardless of who owns the producing firm."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Net exports can be negative if a country imports more than it exports.",
+      "correctAnswer": true,
+      "explanation": "Net exports equal exports minus imports, so if imports exceed exports, net exports are negative — this is called a trade deficit."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define aggregate demand.",
+      "sampleAnswer": "Aggregate demand is the total planned spending on an economy's goods and services, equal to consumption plus investment plus government spending plus net exports.",
+      "keywords": ["total spending", "consumption", "investment", "government spending", "net exports"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A Polish company opens a new factory in Germany. The factory is fully owned by Polish shareholders and employs German workers.",
+      "question": "The output of this factory counts toward which measure?",
+      "options": [
+        "Germany's GDP and Poland's GNP",
+        "Poland's GDP only",
+        "Germany's GNP only",
+        "Neither country's GDP nor GNP"
+      ],
+      "correctAnswer": "Germany's GDP and Poland's GNP",
+      "explanation": "Because the factory is located in Germany, its output counts toward Germany's GDP. Because it is owned by Polish nationals, the profits count toward Poland's GNP."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a rise in government spending increases aggregate demand and, in turn, tends to increase output.",
+      "sampleAnswer": "Government spending is one of the four components of aggregate demand (AD = C + I + G + NX). When the government spends more, for example on infrastructure, total planned expenditure in the economy rises directly. Since firms produce more output to meet higher demand for goods and services, GDP tends to rise as a result.",
+      "keywords": ["government spending", "component", "aggregate demand", "output rises", "AD = C + I + G + NX"]
+    }
+  ]
+}

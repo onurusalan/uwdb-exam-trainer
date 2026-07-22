@@ -1,0 +1,184 @@
+{
+  "id": 4,
+  "slug": "introducing-supply-decisions",
+  "title": "Introducing Supply Decisions",
+  "section": "Microeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nA firm is basically a machine that turns things into other things.\n\nIt takes in inputs — labour, capital, raw materials.\nIt produces output — goods or services it can sell.\n\nBut a firm doesn't just produce as much as it physically can. It asks one question before every decision:\n\nWill this be profitable?\n\n- Revenue is what comes in from selling output.\n- Cost is what goes out to buy inputs.\n- Profit is whatever is left over.\n\nSo the firm's supply decision — how much to produce — comes down to comparing revenue against cost, unit by unit.",
+  "realLifeExample": "Picture a bakery.\n\nIt buys flour, rents ovens, and hires bakers — its inputs.\nIt turns those into loaves of bread — its output.\n\nNow bread prices rise.\n\nSuddenly, baking one more loaf brings in more money than before. As long as it still costs less to make than it sells for, the bakery hires another worker and buys more flour.\n\nMore profit at the margin means more supply.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic introduces the firm — the other half of every market, alongside the consumer.\n\n- Costs and supply? A direct continuation of this topic.\n- Market structure? Built on how firms make these same profit decisions.\n- The law of supply itself? This is the reasoning behind it.\n\nOnce you see supply from the firm's point of view, the upward-sloping supply curve stops being an abstract line and starts making intuitive sense.",
+  "vocabulary": [
+    {
+      "term": "Firm",
+      "turkish": "Firma",
+      "definition": "An organisation that uses inputs to produce goods or services for sale.",
+      "example": "A car manufacturer is a firm that produces vehicles."
+    },
+    {
+      "term": "Inputs",
+      "turkish": "Girdiler",
+      "definition": "Resources used by a firm to produce output, such as labour, capital, and raw materials.",
+      "example": "Flour, ovens, and workers are inputs for a bakery."
+    },
+    {
+      "term": "Output",
+      "turkish": "Çıktı",
+      "definition": "The goods or services produced by a firm using its inputs.",
+      "example": "Bread is the output of a bakery's production process."
+    },
+    {
+      "term": "Labour",
+      "turkish": "Emek",
+      "definition": "The human effort, both physical and mental, used in production.",
+      "example": "The factory hired more labour to meet rising demand."
+    },
+    {
+      "term": "Capital",
+      "turkish": "Sermaye",
+      "definition": "Man-made resources used in production, such as machinery, tools, and buildings.",
+      "example": "New machinery is a form of capital that increases output."
+    },
+    {
+      "term": "Revenue",
+      "turkish": "Gelir (Hasılat)",
+      "definition": "The total income a firm earns from selling its output, calculated as price multiplied by quantity sold.",
+      "example": "The firm's revenue rose after it sold more units at a higher price."
+    },
+    {
+      "term": "Cost",
+      "turkish": "Maliyet",
+      "definition": "The total expense a firm incurs to produce its output.",
+      "example": "Rising wages increased the firm's production costs."
+    },
+    {
+      "term": "Profit",
+      "turkish": "Kâr",
+      "definition": "The difference between a firm's total revenue and its total cost.",
+      "example": "The firm made a profit because revenue exceeded costs."
+    },
+    {
+      "term": "Productivity",
+      "turkish": "Verimlilik",
+      "definition": "The amount of output produced per unit of input, such as output per worker.",
+      "example": "New training improved worker productivity."
+    },
+    {
+      "term": "Technology",
+      "turkish": "Teknoloji",
+      "definition": "The methods and equipment available to turn inputs into output.",
+      "example": "Better technology allowed the firm to produce more with the same inputs."
+    },
+    {
+      "term": "Supply Decision",
+      "turkish": "Arz Kararı",
+      "definition": "A firm's choice about how much output to produce and offer for sale.",
+      "example": "The firm's supply decision depended on whether the market price covered its costs."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Profit as the firm's key motive",
+      "explanation": "Most economic models assume firms aim to maximise profit. This means firms compare the revenue from producing an extra unit with the cost of producing it, and only supply more if it adds to profit."
+    },
+    {
+      "concept": "Inputs, technology, and output",
+      "explanation": "A firm's output depends on the quantity and quality of its inputs (labour, capital) and the technology it uses to combine them. Better technology or more productive labour allows more output from the same inputs."
+    },
+    {
+      "concept": "Link to the law of supply",
+      "explanation": "When the market price rises, producing more becomes more profitable for existing costs, so firms supply more — this is the microeconomic reasoning behind the law of supply."
+    }
+  ],
+  "formalDefinition": "A firm's supply decision is the choice of how much output to produce, based on a comparison of the revenue earned from selling additional units and the cost of the inputs — labour, capital, and other resources — required to produce them, with the general goal of maximising profit.",
+  "goldenSentences": [
+    "Firms combine inputs to produce output.",
+    "Profit equals total revenue minus total cost.",
+    "A rise in price increases the incentive for firms to supply more.",
+    "Productivity measures output per unit of input.",
+    "Better technology allows a firm to produce more from the same inputs."
+  ],
+  "quickSummary": "Firms turn inputs like labour and capital into output using available technology. Their supply decisions are guided by the goal of maximising profit, which is total revenue minus total cost. When prices rise, producing more becomes more profitable, which is why firms supply more — the basis of the law of supply.",
+  "memoryBox": [
+    "Inputs → Firm → Output.",
+    "Profit = Revenue − Cost.",
+    "Higher price → more profitable to produce → firms supply more.",
+    "Productivity = output per input.",
+    "Technology changes how much output comes from the same inputs."
+  ],
+  "commonMistakes": [
+    "Confusing revenue with profit — revenue is total income from sales, profit is revenue minus cost.",
+    "Thinking capital means only 'money' — in economics, capital usually means physical inputs like machinery and buildings.",
+    "Forgetting that firms respond to price changes based on how it affects profit, not just revenue."
+  ],
+  "examFacts": [
+    "Total Revenue = Price × Quantity Sold — this formula is used across many topics, including costs and market structure.",
+    "The four resource categories are land, labour, capital, and entrepreneurship — entrepreneurship organises the other three.",
+    "A firm's willingness to supply more at higher prices is the microeconomic foundation of the law of supply."
+  ],
+  "formulas": [
+    {
+      "name": "Total Revenue",
+      "formula": "TR = Price × Quantity Sold",
+      "explanation": "Total revenue is the total money a firm receives from selling its output, before subtracting any costs."
+    },
+    {
+      "name": "Profit",
+      "formula": "Profit = Total Revenue − Total Cost",
+      "explanation": "Profit is what remains after all production costs are subtracted from total revenue; it is the main goal firms are assumed to pursue."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the correct formula for profit?",
+      "options": [
+        "Profit = Total Revenue + Total Cost",
+        "Profit = Total Revenue − Total Cost",
+        "Profit = Total Cost − Total Revenue",
+        "Profit = Price × Quantity Sold"
+      ],
+      "correctAnswer": "Profit = Total Revenue − Total Cost",
+      "explanation": "Profit is what is left over after all production costs are subtracted from the total revenue earned from sales."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of capital, in the economic sense?",
+      "options": ["A factory worker", "A delivery van", "Customer loyalty", "Government regulation"],
+      "correctAnswer": "A delivery van",
+      "explanation": "Capital refers to man-made resources used in production, such as machinery, tools, and vehicles — not workers or customer attitudes."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Total revenue and profit mean the same thing.",
+      "correctAnswer": false,
+      "explanation": "Total revenue is the income from sales before costs are subtracted; profit is what remains after subtracting total cost from total revenue."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define productivity.",
+      "sampleAnswer": "Productivity is the amount of output produced per unit of input, such as output per worker.",
+      "keywords": ["output", "per unit", "input"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A furniture firm invests in a new cutting machine. With the same number of workers, the firm can now produce 30% more chairs per day than before.",
+      "question": "What economic concept best explains this change?",
+      "options": ["An increase in demand", "An increase in productivity due to new technology", "A decrease in profit", "A shortage of labour"],
+      "correctAnswer": "An increase in productivity due to new technology",
+      "explanation": "The new machine (technology) allows the same labour input to produce more output, which is an increase in productivity."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how a rise in the market price of a good encourages firms to supply more of it.",
+      "sampleAnswer": "When the market price rises, each additional unit sold brings in more revenue while the cost of producing it may stay roughly the same. This makes producing more units more profitable, so profit-seeking firms choose to increase output and supply more of the good at the higher price.",
+      "keywords": ["price rises", "revenue", "profitable", "supply more", "cost"]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 16,
+  "slug": "labour-market",
+  "title": "Labour Market",
+  "section": "Microeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou already know demand and supply for goods, like coffee or bread. Now flip it around.\n\nIn the labour market, firms are the buyers — they demand labour. Workers are the sellers — they supply labour. And the 'price' is the wage.\n\nWhy do firms demand labour at all? Because workers help produce output that firms can sell. Specifically, firms look at how much extra revenue one more worker brings in — this is called the marginal revenue product of labour.\n\n- If a worker adds more to revenue than they cost in wages, hiring them is profitable.\n- If a worker costs more in wages than they add to revenue, hiring them is not worth it.\n\nOn the other side, workers supply labour based on the wage on offer, compared to their next best alternative — like leisure time, or a different job.\n\nJust like any other market, the labour market has an equilibrium wage, where the quantity of labour demanded equals the quantity of labour supplied.\n\nBut governments sometimes intervene, most commonly with a minimum wage — a legal wage floor that employers cannot pay below.",
+  "realLifeExample": "Picture a supermarket deciding whether to hire one more cashier.\n\nThe extra cashier can process more customers, generating an extra $500 a week in additional sales for the store — their marginal revenue product is $500.\n\nIf the wage for a cashier is $400 a week, hiring is profitable ($500 > $400), so the store hires them.\n\nIf the minimum wage rises to $550 a week, hiring this cashier is no longer profitable ($500 < $550), so the store may choose not to hire, or even cut hours elsewhere.",
+  "whyItMatters": "Keep this in mind:\n\nThe labour market applies the demand-and-supply logic from Topic 3 to a market you personally take part in.\n\n- Government Spending and Revenue? Unemployment benefits and minimum wage policy connect directly here.\n- Human Resource Management later? Deals with the firm's side of hiring decisions in more depth.\n- Fiscal and monetary policy? Both affect labour demand indirectly, through their effect on output.\n\nExpect exam questions about minimum wage effects and marginal revenue product calculations.",
+  "vocabulary": [
+    {
+      "term": "Labour Demand",
+      "turkish": "Emek Talebi",
+      "definition": "The quantity of labour that firms are willing and able to hire at each wage rate.",
+      "example": "Labour demand fell during the recession as firms cut back on hiring."
+    },
+    {
+      "term": "Labour Supply",
+      "turkish": "Emek Arzı",
+      "definition": "The quantity of labour that workers are willing and able to offer at each wage rate.",
+      "example": "Labour supply increased as more students entered the part-time job market."
+    },
+    {
+      "term": "Wage",
+      "turkish": "Ücret",
+      "definition": "The price paid for labour, usually per hour, week, or month.",
+      "example": "The average wage in the sector rose by 4% last year."
+    },
+    {
+      "term": "Marginal Revenue Product (MRP)",
+      "turkish": "Marjinal Gelir Ürünü",
+      "definition": "The additional revenue a firm earns from employing one more unit of labour.",
+      "example": "The firm hired more workers as long as their marginal revenue product exceeded the wage."
+    },
+    {
+      "term": "Minimum Wage",
+      "turkish": "Asgari Ücret",
+      "definition": "A legally mandated wage floor, below which employers cannot pay workers.",
+      "example": "The government raised the minimum wage to improve living standards for low-paid workers."
+    },
+    {
+      "term": "Wage Determination",
+      "turkish": "Ücret Belirlenmesi",
+      "definition": "The process by which the equilibrium wage is set through the interaction of labour demand and labour supply.",
+      "example": "Wage determination in a competitive labour market results in a market-clearing wage."
+    },
+    {
+      "term": "Unemployment",
+      "turkish": "İşsizlik",
+      "definition": "A situation in which people who are willing and able to work cannot find a job at the going wage.",
+      "example": "Unemployment rose when the minimum wage was set above the equilibrium wage."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Labour demand is a 'derived demand'",
+      "explanation": "Firms don't want labour for its own sake — they want it because workers help produce goods and services that can be sold. This makes labour demand a derived demand: it depends directly on the demand for the firm's output."
+    },
+    {
+      "concept": "Firms hire based on marginal revenue product",
+      "explanation": "A profit-maximising firm will keep hiring additional workers as long as each new worker's marginal revenue product exceeds their wage. It stops hiring once MRP equals the wage, since hiring beyond that point would reduce profit."
+    },
+    {
+      "concept": "Minimum wage above equilibrium creates unemployment",
+      "explanation": "If a minimum wage is set above the market equilibrium wage, quantity of labour supplied (people wanting jobs) exceeds quantity demanded (jobs firms want to offer), creating a surplus of labour — that is, unemployment — just like a price floor creates a surplus in a goods market."
+    }
+  ],
+  "formalDefinition": "The labour market is the market in which firms demand labour, based on its marginal revenue product, and workers supply labour, based on the wage offered relative to their next best alternative, with the equilibrium wage and quantity of employment determined where labour demand equals labour supply, subject to potential distortions such as a minimum wage set above the market-clearing level.",
+  "goldenSentences": [
+    "In the labour market, firms demand labour and workers supply labour.",
+    "The wage is the price of labour.",
+    "Marginal revenue product is the extra revenue from employing one more worker.",
+    "Firms hire workers as long as marginal revenue product exceeds the wage.",
+    "A minimum wage set above equilibrium can create unemployment."
+  ],
+  "quickSummary": "The labour market works like any other market, with firms demanding labour and workers supplying it, at a wage that acts as the price. Firms hire based on marginal revenue product — the extra revenue an additional worker generates — hiring only while MRP exceeds the wage. A minimum wage set above the equilibrium wage can create a labour surplus, in other words unemployment.",
+  "memoryBox": [
+    "Firms demand labour; workers supply labour.",
+    "Wage = price of labour.",
+    "MRP = extra revenue from one more worker.",
+    "Hire while MRP > wage.",
+    "Minimum wage above equilibrium → unemployment (surplus of labour)."
+  ],
+  "commonMistakes": [
+    "Forgetting that labour demand is a derived demand — it comes from demand for the firm's output, not from firms wanting labour for its own sake.",
+    "Assuming a minimum wage always helps all workers — it can raise pay for those who keep their jobs, but may reduce the number of jobs available if set too high.",
+    "Confusing marginal revenue product with the wage itself — MRP is the value a worker adds, the wage is what they are actually paid."
+  ],
+  "examFacts": [
+    "A minimum wage is a type of price floor — the same concept used for agricultural price supports, applied to the labour market.",
+    "If a minimum wage is set below the equilibrium wage, it has no effect, since firms are already paying more than that amount.",
+    "Marginal revenue product tends to fall as more workers are hired, due to diminishing returns to labour in the short run."
+  ],
+  "formulas": [
+    {
+      "name": "Marginal Revenue Product",
+      "formula": "MRP = Marginal Product of Labour × Price of Output",
+      "explanation": "MRP measures the extra revenue generated by hiring one more worker, calculated as the extra output that worker produces multiplied by the price at which that output sells."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "In the labour market, who is the 'demander' of labour?",
+      "options": ["Workers", "Firms", "The government", "Consumers"],
+      "correctAnswer": "Firms",
+      "explanation": "Firms demand labour to produce goods and services, while workers supply their labour in exchange for a wage."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "A profit-maximising firm should keep hiring additional workers as long as:",
+      "options": [
+        "The wage exceeds marginal revenue product",
+        "Marginal revenue product exceeds the wage",
+        "Marginal revenue product equals zero",
+        "The firm has unlimited funds"
+      ],
+      "correctAnswer": "Marginal revenue product exceeds the wage",
+      "explanation": "Hiring an additional worker is profitable only while that worker's marginal revenue product is greater than the wage paid to them."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "A minimum wage set below the equilibrium wage has no real effect on employment.",
+      "correctAnswer": true,
+      "explanation": "If the legal minimum is below the wage firms are already paying, the market wage stays at equilibrium and the minimum wage is not binding."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define marginal revenue product of labour.",
+      "sampleAnswer": "Marginal revenue product of labour is the additional revenue a firm earns from employing one more unit of labour.",
+      "keywords": ["additional revenue", "one more", "labour", "employ"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A government raises the minimum wage well above the current equilibrium wage in the retail sector. Afterward, the number of people wanting retail jobs exceeds the number of retail jobs firms are willing to offer.",
+      "question": "What does this scenario best illustrate?",
+      "options": [
+        "A shortage of labour",
+        "A surplus of labour, i.e. unemployment, caused by a minimum wage above equilibrium",
+        "An increase in marginal revenue product",
+        "A decrease in labour supply"
+      ],
+      "correctAnswer": "A surplus of labour, i.e. unemployment, caused by a minimum wage above equilibrium",
+      "explanation": "When the minimum wage is set above the equilibrium wage, quantity of labour supplied exceeds quantity demanded, creating a labour surplus — unemployment."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why labour demand is described as a 'derived demand', and how this connects to why a firm hires more or fewer workers.",
+      "sampleAnswer": "Labour demand is called derived demand because firms do not want labour for its own sake, but because workers help produce goods and services that firms can sell for revenue. This is why a firm's hiring decision depends on marginal revenue product — the extra revenue from an additional worker's output — rather than the worker's labour alone; if demand for the firm's product falls, the marginal revenue product of labour falls too, reducing the firm's demand for workers.",
+      "keywords": ["derived demand", "output", "marginal revenue product", "demand for product", "hiring"]
+    }
+  ]
+}

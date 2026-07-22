@@ -1,0 +1,154 @@
+{
+  "id": 19,
+  "slug": "interest-rates-and-monetary-transmission",
+  "title": "Interest Rates and Monetary Transmission",
+  "section": "Macroeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nTopic 6 introduced the central bank and its control over the money supply. Now let's see exactly how the central bank uses that power to steer the whole economy.\n\nThe central bank's main tool is the interest rate — the 'price' of borrowing money.\n\nBut here's the key question: how does changing one interest rate end up affecting spending, jobs, and inflation across an entire country?\n\nThe answer is the monetary transmission mechanism — a chain of effects that ripples outward from the interest rate decision:\n\n- Borrowing becomes cheaper or more expensive, so firms and households borrow (and invest or spend) more or less.\n- Saving becomes more or less attractive, so households save more or spend more.\n- The exchange rate often shifts too, changing the price of exports and imports.\n\nEach of these channels ultimately changes one of the components of aggregate demand — usually consumption (C) and investment (I).\n\nSo when the central bank cuts interest rates, it's aiming to boost AD; when it raises them, it's aiming to cool AD down. It's the monetary equivalent of fiscal policy from the last topic — a different tool aimed at the same target.",
+  "realLifeExample": "Picture a central bank cutting its main interest rate from 5% to 3%.\n\nMortgage payments fall, so homeowners have more spare income to spend — consumption rises.\n\nBusiness loans get cheaper, so firms borrow to build a new factory — investment rises.\n\nSaving in a bank account now earns less interest, so some households decide to spend rather than save.\n\nAll three channels push aggregate demand upward — exactly what the central bank wanted if the economy was in a slowdown.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic is the monetary policy counterpart to fiscal policy from the previous topic — both aim at aggregate demand, from different directions.\n\n- Money and Banking (Topic 6)? Gave you the tools (central bank, money supply) that this topic puts into action.\n- Later Monetary and Fiscal Policy topic? Directly compares and combines these two approaches.\n- Government Spending and Revenue? Shows the other lever governments (rather than central banks) can pull.\n\nExpect exam questions asking you to trace the transmission mechanism step by step, from an interest rate change to its effect on AD.",
+  "vocabulary": [
+    {
+      "term": "Interest Rate",
+      "turkish": "Faiz Oranı",
+      "definition": "The cost of borrowing money, or the reward for saving it, usually expressed as a percentage.",
+      "example": "The central bank raised its interest rate to slow down borrowing."
+    },
+    {
+      "term": "Monetary Policy",
+      "turkish": "Para Politikası",
+      "definition": "The use of interest rates and control over the money supply by a central bank to influence the economy.",
+      "example": "Monetary policy was tightened to bring down high inflation."
+    },
+    {
+      "term": "Monetary Transmission Mechanism",
+      "turkish": "Parasal Aktarım Mekanizması",
+      "definition": "The process through which a change in interest rates affects spending, investment, and ultimately output and inflation.",
+      "example": "The monetary transmission mechanism links a rate cut to higher borrowing and spending."
+    },
+    {
+      "term": "Borrowing Channel",
+      "turkish": "Borçlanma Kanalı",
+      "definition": "The way changes in interest rates affect the cost of loans for households and firms, influencing spending and investment.",
+      "example": "Lower interest rates worked through the borrowing channel to boost car sales financed by loans."
+    },
+    {
+      "term": "Saving Channel",
+      "turkish": "Tasarruf Kanalı",
+      "definition": "The way changes in interest rates affect the reward for saving, influencing how much households save versus spend.",
+      "example": "Higher interest rates worked through the saving channel, encouraging households to save more."
+    },
+    {
+      "term": "Exchange Rate Channel",
+      "turkish": "Döviz Kuru Kanalı",
+      "definition": "The way changes in interest rates affect a currency's value, influencing the price of exports and imports.",
+      "example": "Higher interest rates attracted foreign investors, strengthening the currency through the exchange rate channel."
+    },
+    {
+      "term": "Investment (in monetary policy context)",
+      "turkish": "Yatırım",
+      "definition": "Spending by firms on capital goods, which tends to rise when borrowing costs (interest rates) fall.",
+      "example": "Lower interest rates encouraged firms to invest in new equipment."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Interest rates as the price of money",
+      "explanation": "Just like the price of a good balances demand and supply for that good, the interest rate can be thought of as the price of money: it balances the desire to borrow against the desire to save, and the central bank can shift this price directly."
+    },
+    {
+      "concept": "Multiple channels, one destination: aggregate demand",
+      "explanation": "The borrowing, saving, and exchange rate channels are three different paths by which an interest rate change flows through the economy, but all three end up shifting consumption, investment, or net exports — the same components of aggregate demand covered in Topic 5."
+    },
+    {
+      "concept": "Symmetry between rate cuts and rate hikes",
+      "explanation": "A rate cut works through each channel to boost aggregate demand (cheaper borrowing, less attractive saving, weaker currency boosting exports); a rate hike works through the same channels in reverse, to reduce aggregate demand and control inflation."
+    }
+  ],
+  "formalDefinition": "The monetary transmission mechanism is the process by which a central bank's change in its policy interest rate affects the broader economy through several channels — altering the cost of borrowing, the incentive to save, and the exchange rate — thereby changing consumption, investment, and net exports, and ultimately shifting aggregate demand, output, and inflation.",
+  "goldenSentences": [
+    "The interest rate is the cost of borrowing and the reward for saving.",
+    "The monetary transmission mechanism links interest rate changes to aggregate demand.",
+    "Lower interest rates encourage borrowing and discourage saving.",
+    "Higher interest rates tend to strengthen the exchange rate.",
+    "Monetary policy and fiscal policy are two different tools that both aim to influence aggregate demand."
+  ],
+  "quickSummary": "The central bank uses interest rates to influence the whole economy through the monetary transmission mechanism. A rate cut makes borrowing cheaper and saving less attractive, and can weaken the exchange rate — all of which tend to boost consumption, investment, and net exports, raising aggregate demand. A rate hike works in reverse, cooling aggregate demand to control inflation.",
+  "memoryBox": [
+    "Interest rate = price of borrowing/reward for saving.",
+    "Rate cut → cheaper borrowing, less saving reward → C and I rise.",
+    "Rate cut → weaker currency → exports more competitive.",
+    "Rate hike → opposite effects → AD falls, controls inflation.",
+    "3 channels: borrowing, saving, exchange rate."
+  ],
+  "commonMistakes": [
+    "Thinking monetary policy is set by the government — it is typically set independently by the central bank, unlike fiscal policy.",
+    "Forgetting that a rate cut affects the exchange rate too, not just borrowing and saving — a lower interest rate can weaken a currency.",
+    "Assuming interest rate changes affect the economy instantly — the transmission mechanism usually takes time (often many months) to fully work through."
+  ],
+  "examFacts": [
+    "The monetary transmission mechanism typically operates with a time lag — effects on inflation may not be fully seen for a year or more.",
+    "A stronger currency (from higher interest rates) makes exports more expensive abroad and imports cheaper at home, tending to reduce net exports.",
+    "Central bank independence from government is often highlighted as important so that interest rate decisions are based on economic conditions rather than politics."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the direct effect of a central bank interest rate cut on borrowing?",
+      "options": [
+        "Borrowing becomes more expensive",
+        "Borrowing becomes cheaper",
+        "Borrowing is unaffected",
+        "Only government borrowing is affected"
+      ],
+      "correctAnswer": "Borrowing becomes cheaper",
+      "explanation": "A lower interest rate directly reduces the cost of loans for households and firms, encouraging more borrowing."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Through the exchange rate channel, a rise in interest rates typically causes the domestic currency to:",
+      "options": ["Weaken", "Strengthen", "Stay exactly the same", "Become fixed"],
+      "correctAnswer": "Strengthen",
+      "explanation": "Higher interest rates tend to attract foreign investors seeking better returns, increasing demand for the domestic currency and strengthening it."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "The monetary transmission mechanism ultimately works by changing components of aggregate demand.",
+      "correctAnswer": true,
+      "explanation": "All the channels of monetary transmission — borrowing, saving, and exchange rate — end up affecting consumption, investment, or net exports, which are all components of aggregate demand."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define the monetary transmission mechanism.",
+      "sampleAnswer": "The monetary transmission mechanism is the process by which a change in interest rates affects borrowing, saving, and the exchange rate, ultimately changing aggregate demand, output, and inflation.",
+      "keywords": ["interest rate change", "borrowing", "saving", "exchange rate", "aggregate demand"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "Inflation is rising quickly in a country. The central bank raises its main interest rate significantly in response.",
+      "question": "What is the central bank most likely trying to achieve, and through which broad mechanism?",
+      "options": [
+        "Boost aggregate demand through cheaper borrowing",
+        "Reduce aggregate demand through the monetary transmission mechanism, to control inflation",
+        "Increase government spending directly",
+        "Lower taxes to stimulate consumption"
+      ],
+      "correctAnswer": "Reduce aggregate demand through the monetary transmission mechanism, to control inflation",
+      "explanation": "Raising interest rates makes borrowing more expensive and saving more attractive, cooling consumption and investment, which reduces aggregate demand and helps bring down inflation."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain, step by step, how a central bank interest rate cut can lead to higher aggregate demand.",
+      "sampleAnswer": "When the central bank cuts its interest rate, borrowing becomes cheaper for households and firms, encouraging more spending on big purchases and more investment in capital goods. At the same time, saving becomes less rewarding, so some households choose to spend rather than save. The lower interest rate can also weaken the exchange rate, making exports cheaper for foreign buyers and imports more expensive at home, which raises net exports. Because consumption, investment, and net exports are all components of aggregate demand, these combined effects raise aggregate demand overall.",
+      "keywords": ["cheaper borrowing", "less saving incentive", "exchange rate weakens", "consumption", "investment", "aggregate demand"]
+    }
+  ]
+}

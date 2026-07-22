@@ -1,0 +1,173 @@
+{
+  "id": 8,
+  "slug": "analysis-of-the-environment",
+  "title": "Analysis of the Environment",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nNo firm exists in a bubble.\n\nEvery organization sits inside two 'environments':\n\n- The internal environment: things inside the firm, like its employees, culture, and resources.\n- The external environment: things outside the firm, like competitors, laws, and the economy.\n\nManagers cannot control the external environment, but they can react to it. So the first step is always to analyse it.\n\nWhen scanning the external environment, managers look for two kinds of things:\n\n- Opportunities: outside changes that could help the firm.\n- Threats: outside changes that could hurt the firm.\n\nA popular tool for scanning the external environment is PESTEL, which breaks it into six categories:\n\n- Political\n- Economic\n- Social\n- Technological\n- Environmental\n- Legal\n\nScan all six, and you get a full picture of what is happening outside the firm's walls.",
+  "realLifeExample": "Picture an electric car manufacturer scanning its environment.\n\nPolitical: a new government offers tax breaks for electric vehicles — an opportunity.\nEconomic: rising interest rates make car loans more expensive — a threat.\nSocial: younger customers increasingly prefer eco-friendly products — an opportunity.\nTechnological: battery technology is improving fast — an opportunity.\nEnvironmental: new emissions targets favour electric over petrol cars — an opportunity.\nLegal: a new safety regulation requires expensive redesigns — a threat.\n\nBy sorting these into PESTEL, the firm sees exactly where to focus its strategy.",
+  "whyItMatters": "Keep this in mind:\n\nEvery strategic decision starts with understanding the environment a firm operates in.\n\n- Planning? Needs to account for external opportunities and threats.\n- Corporate Social Responsibility? Is partly a response to social and environmental pressures.\n- Later strategy topics? All assume you can already do a PESTEL-style scan.\n\nPESTEL is one of the most frequently tested frameworks in introductory management, so learn all six letters cold.",
+  "vocabulary": [
+    {
+      "term": "External Environment",
+      "turkish": "Dış Çevre",
+      "definition": "Factors outside an organization that can affect its performance, which the firm cannot directly control.",
+      "example": "New competitor entry is part of the external environment."
+    },
+    {
+      "term": "Internal Environment",
+      "turkish": "İç Çevre",
+      "definition": "Factors inside an organization, such as its resources, culture, and structure, which the firm can influence directly.",
+      "example": "A skilled workforce is part of the firm's internal environment."
+    },
+    {
+      "term": "Opportunity",
+      "turkish": "Fırsat",
+      "definition": "A favourable condition in the external environment that a firm could exploit for benefit.",
+      "example": "A new trade agreement created an opportunity to export more easily."
+    },
+    {
+      "term": "Threat",
+      "turkish": "Tehdit",
+      "definition": "An unfavourable condition in the external environment that could harm the firm.",
+      "example": "A new low-cost competitor was a threat to the firm's market share."
+    },
+    {
+      "term": "PESTEL",
+      "turkish": "PESTEL Analizi",
+      "definition": "A framework for analysing the external environment across six categories: Political, Economic, Social, Technological, Environmental, and Legal.",
+      "example": "The team used a PESTEL analysis before entering a new market."
+    },
+    {
+      "term": "Political Factors",
+      "turkish": "Politik Faktörler",
+      "definition": "Government policy, political stability, and regulation that affect a firm.",
+      "example": "A change in trade policy is a political factor."
+    },
+    {
+      "term": "Economic Factors",
+      "turkish": "Ekonomik Faktörler",
+      "definition": "Broad economic conditions such as inflation, interest rates, and growth that affect a firm.",
+      "example": "Rising interest rates are an economic factor affecting borrowing costs."
+    },
+    {
+      "term": "Social Factors",
+      "turkish": "Sosyal Faktörler",
+      "definition": "Cultural trends, demographics, and attitudes in society that affect demand for a firm's products.",
+      "example": "A growing preference for healthy eating is a social factor."
+    },
+    {
+      "term": "Technological Factors",
+      "turkish": "Teknolojik Faktörler",
+      "definition": "New technologies and innovation that can change how firms produce or compete.",
+      "example": "The rise of AI tools is a technological factor reshaping many industries."
+    },
+    {
+      "term": "Environmental Factors",
+      "turkish": "Çevresel Faktörler",
+      "definition": "Ecological and environmental conditions, including sustainability and climate concerns, that affect a firm.",
+      "example": "Stricter emissions targets are an environmental factor for car manufacturers."
+    },
+    {
+      "term": "Legal Factors",
+      "turkish": "Yasal Faktörler",
+      "definition": "Laws and regulations that a firm must comply with.",
+      "example": "New data privacy laws are a legal factor for technology firms."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Internal vs external environment",
+      "explanation": "The internal environment is within the firm's control (employees, culture, resources), while the external environment is outside its control (competitors, laws, the economy). Good managers focus on adapting to the external environment while managing the internal one directly."
+    },
+    {
+      "concept": "Opportunities and threats come from the same scan",
+      "explanation": "The same external factor can be an opportunity for one firm and a threat for another. For example, new environmental regulation might be a threat to a coal company but an opportunity for a solar panel producer."
+    },
+    {
+      "concept": "PESTEL as a scanning checklist",
+      "explanation": "PESTEL gives managers six lenses — political, economic, social, technological, environmental, and legal — to make sure no major external factor is overlooked when analysing the environment."
+    }
+  ],
+  "formalDefinition": "Analysis of the environment is the systematic process by which managers examine both the internal environment (controllable factors within the firm) and the external environment (uncontrollable factors outside the firm) in order to identify opportunities to exploit and threats to manage, commonly using frameworks such as PESTEL to structure the external scan.",
+  "goldenSentences": [
+    "The external environment is outside a firm's control; the internal environment is inside it.",
+    "An opportunity is a favourable external condition; a threat is an unfavourable one.",
+    "PESTEL stands for Political, Economic, Social, Technological, Environmental, and Legal.",
+    "The same external change can be an opportunity for one firm and a threat for another.",
+    "Environmental analysis is usually the first step before strategic planning."
+  ],
+  "quickSummary": "Firms operate inside an internal environment they control and an external environment they do not. Scanning the external environment reveals opportunities and threats, and the PESTEL framework (Political, Economic, Social, Technological, Environmental, Legal) organizes this scan into six clear categories.",
+  "memoryBox": [
+    "Internal = controllable; External = uncontrollable.",
+    "Opportunity = helps the firm; Threat = harms the firm.",
+    "PESTEL = Political, Economic, Social, Technological, Environmental, Legal.",
+    "Same factor can be opportunity for one firm, threat for another.",
+    "Environmental scanning comes before strategy."
+  ],
+  "commonMistakes": [
+    "Mixing up internal and external factors — employee skills are internal, competitor actions are external.",
+    "Forgetting one of the six PESTEL letters — all six should be checked, even if some are more relevant than others.",
+    "Assuming an opportunity or threat is the same for every firm in an industry — the impact depends on each firm's specific position."
+  ],
+  "examFacts": [
+    "PESTEL is sometimes shortened to PEST (dropping Environmental and Legal) in older textbooks — know both versions.",
+    "Exam questions often give a scenario and ask you to classify a factor as one of the six PESTEL categories.",
+    "Opportunities and threats specifically refer to the external environment, not internal strengths and weaknesses."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What does the 'T' in PESTEL stand for?",
+      "options": ["Trade", "Technological", "Taxation", "Transport"],
+      "correctAnswer": "Technological",
+      "explanation": "PESTEL stands for Political, Economic, Social, Technological, Environmental, and Legal factors."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is part of a firm's internal environment?",
+      "options": ["A new competitor entering the market", "The firm's organizational culture", "A change in interest rates", "A new government regulation"],
+      "correctAnswer": "The firm's organizational culture",
+      "explanation": "Organizational culture is generated and controlled from within the firm, making it part of the internal environment, unlike competitors, interest rates, or regulation."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "The same external factor can be an opportunity for one firm and a threat for another.",
+      "correctAnswer": true,
+      "explanation": "The impact of an external factor depends on each firm's specific position — for example, new environmental rules can threaten polluting firms while benefiting clean-technology firms."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a 'threat' in environmental analysis.",
+      "sampleAnswer": "A threat is an unfavourable condition in the external environment that could harm the firm's performance.",
+      "keywords": ["unfavourable", "external", "harm", "firm"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A government introduces a new law requiring all food packaging to be biodegradable within five years. A plastic packaging firm has no biodegradable products, while a competitor already specializes in biodegradable packaging.",
+      "question": "How should this legal change be classified for each firm?",
+      "options": [
+        "A threat for the plastic firm and an opportunity for the biodegradable competitor",
+        "An opportunity for both firms",
+        "A threat for both firms",
+        "Neither an opportunity nor a threat for either firm"
+      ],
+      "correctAnswer": "A threat for the plastic firm and an opportunity for the biodegradable competitor",
+      "explanation": "The same external legal factor harms the plastic firm's existing products (a threat) while favouring the competitor that already offers a compliant alternative (an opportunity)."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why managers use frameworks like PESTEL before making strategic decisions, rather than relying on intuition about the external environment.",
+      "sampleAnswer": "The external environment includes many different types of factors — political, economic, social, technological, environmental, and legal — that can be easy to overlook if managers rely only on intuition. PESTEL provides a structured checklist that forces managers to scan every category systematically, reducing the risk of missing an important opportunity or threat before committing to a strategic decision.",
+      "keywords": ["external environment", "systematic", "PESTEL", "opportunities", "threats"]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": 20,
+  "slug": "bureaucracy-and-organisation-theory",
+  "title": "Bureaucracy and Organisation Theory",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou already met Taylor and his focus on efficient tasks (Scientific Management). Around the same period, another thinker — Max Weber — was asking a different question: how should a whole organization be structured to run fairly and predictably, no matter who is in charge?\n\nWeber's answer was bureaucracy — not the negative, slow, red-tape meaning we often use today, but a formal model with specific features:\n\n- Clear hierarchy: everyone knows who reports to whom.\n- Written rules: decisions follow fixed procedures, not personal whims.\n- Division of labour: tasks are split by specialization.\n- Impersonality: rules apply the same way to everyone, regardless of who they are.\n- Appointment based on qualification: people get roles based on skill, not favouritism.\n\nWeber believed this model was actually the most rational and fair way to run a large organization, because it removes bias and unpredictability.\n\nBut it has real downsides too — rigid rules can be slow, impersonal treatment can feel cold, and too much red tape can crush innovation.",
+  "realLifeExample": "Picture a large government tax office.\n\nEvery application is processed using the same written procedure, regardless of who submits it — that's impersonality.\n\nEmployees are hired based on passing a qualification exam, not who they know — that's appointment based on qualification.\n\nEach department handles a specific type of task — one for individual taxpayers, one for businesses — that's division of labour.\n\nThis structure makes the tax office predictable and fair. But it also means a simple, unusual request might get stuck for weeks because it doesn't fit any of the standard written procedures — a classic bureaucratic downside.",
+  "whyItMatters": "Keep this in mind:\n\nBureaucracy is one of the foundational models of organization theory, and a natural companion to Scientific Management from the Easy topics.\n\n- Organisational Structures (Easy topic)? Bureaucracy is essentially a detailed theory behind tall, formal, functional structures.\n- Organisation as a System (next topic)? Offers an alternative, more flexible way of thinking about organizations.\n- Decision Making? Bureaucratic rules directly shape how decisions get made and by whom.\n\nExpect exam questions asking you to list Weber's characteristics of bureaucracy, or to evaluate its advantages and disadvantages.",
+  "vocabulary": [
+    {
+      "term": "Max Weber",
+      "turkish": "Max Weber",
+      "definition": "A German sociologist who developed the theory of bureaucracy as a rational, efficient form of organization.",
+      "example": "Max Weber argued that bureaucracy was the most rational way to organize large institutions."
+    },
+    {
+      "term": "Bureaucracy",
+      "turkish": "Bürokrasi",
+      "definition": "A formal organizational structure based on clear hierarchy, written rules, division of labour, and impersonal treatment of all members.",
+      "example": "The hospital's bureaucracy ensured every patient followed the same admission procedure."
+    },
+    {
+      "term": "Hierarchy",
+      "turkish": "Hiyerarşi",
+      "definition": "A ranked system of authority, with each level accountable to the level above it.",
+      "example": "The clear hierarchy meant every employee knew exactly who their manager was."
+    },
+    {
+      "term": "Division of Labour",
+      "turkish": "İş Bölümü",
+      "definition": "The separation of work into specialized tasks or roles.",
+      "example": "Division of labour allowed each department to focus on a specific function."
+    },
+    {
+      "term": "Impersonality",
+      "turkish": "Kişisel Olmayan Muamele",
+      "definition": "The principle that rules and procedures are applied equally to everyone, without favouritism.",
+      "example": "Impersonality in the bureaucracy meant every applicant was judged by the same criteria."
+    },
+    {
+      "term": "Written Rules",
+      "turkish": "Yazılı Kurallar",
+      "definition": "Formal, documented procedures that govern how tasks and decisions should be carried out.",
+      "example": "Written rules specified exactly how expense claims should be approved."
+    },
+    {
+      "term": "Organisation Theory",
+      "turkish": "Organizasyon Teorisi",
+      "definition": "The study of how organizations are structured, function, and can be designed to operate effectively.",
+      "example": "Organisation theory examines both bureaucratic and more flexible organizational models."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Weber's five characteristics of bureaucracy",
+      "explanation": "Weber's ideal bureaucracy has: (1) a clear hierarchy of authority, (2) written rules and procedures, (3) division of labour by specialization, (4) impersonal treatment of all members and clients, and (5) appointment and promotion based on qualification and competence, not personal connections."
+    },
+    {
+      "concept": "Bureaucracy as rational, not necessarily 'bad'",
+      "explanation": "Weber saw bureaucracy as the most 'rational' way to organize large-scale activity, because it replaces personal favouritism and unpredictability with consistent, impersonal rules — a very different meaning from the everyday, negative use of the word 'bureaucratic'."
+    },
+    {
+      "concept": "Advantages vs disadvantages",
+      "explanation": "Bureaucracy offers fairness, consistency, and clear accountability, especially useful in large, stable organizations. Its downsides include slow decision-making, rigidity in unusual situations, and impersonal treatment that can feel discouraging to employees and customers."
+    }
+  ],
+  "formalDefinition": "Bureaucracy, as theorised by Max Weber, is a form of organizational structure characterised by a clear hierarchy of authority, formal written rules and procedures, division of labour based on specialization, impersonal application of rules to all members, and appointment based on qualification, intended to provide a rational, predictable, and fair basis for organizing large-scale institutions.",
+  "goldenSentences": [
+    "Max Weber developed the theory of bureaucracy.",
+    "Bureaucracy is based on hierarchy, written rules, division of labour, impersonality, and qualification-based appointment.",
+    "Weber viewed bureaucracy as a rational, not necessarily negative, form of organization.",
+    "Bureaucracy provides consistency and fairness but can also be slow and rigid.",
+    "Impersonality means rules are applied equally to everyone."
+  ],
+  "quickSummary": "Max Weber's theory of bureaucracy describes an organization built on clear hierarchy, written rules, division of labour, impersonal treatment of everyone, and appointment based on qualification. Weber viewed this as a rational way to remove favouritism and unpredictability from large organizations, though in practice bureaucracy can also become slow and rigid.",
+  "memoryBox": [
+    "Weber = father of bureaucracy theory.",
+    "5 features: hierarchy, written rules, division of labour, impersonality, qualification-based roles.",
+    "Rational, not automatically 'bad'.",
+    "Pro: fair, consistent, predictable.",
+    "Con: slow, rigid, impersonal."
+  ],
+  "commonMistakes": [
+    "Assuming 'bureaucracy' in Weber's theory means the same thing as the everyday negative use of the word (excessive red tape) — Weber's original meaning was a rational, efficient model.",
+    "Forgetting that appointment based on qualification is a key feature — bureaucracies are meant to hire and promote based on competence, not personal connections.",
+    "Listing only advantages or only disadvantages — exam answers typically expect both sides of bureaucracy to be discussed."
+  ],
+  "examFacts": [
+    "Weber's theory of bureaucracy is often studied alongside Taylor's Scientific Management as two early, related approaches to organizing large-scale work.",
+    "The everyday negative meaning of 'bureaucratic' (slow, rule-bound, impersonal) actually reflects the downsides of Weber's model in practice.",
+    "Exam questions often ask you to apply Weber's five characteristics to a described organization, such as a government agency or large corporation."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Who developed the classical theory of bureaucracy?",
+      "options": ["Frederick Winslow Taylor", "Max Weber", "Abraham Maslow", "Henri Fayol"],
+      "correctAnswer": "Max Weber",
+      "explanation": "Max Weber developed the theory of bureaucracy as a rational form of organization based on hierarchy, rules, and impersonality."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is one of Weber's five characteristics of bureaucracy?",
+      "options": [
+        "Decisions based on personal favouritism",
+        "Appointment based on qualification",
+        "No written rules, only verbal instructions",
+        "A flat structure with no hierarchy"
+      ],
+      "correctAnswer": "Appointment based on qualification",
+      "explanation": "Weber's model specifies that people should be appointed and promoted based on their qualifications and competence, not personal connections or favouritism."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Max Weber viewed bureaucracy as an irrational and inefficient way to organize large institutions.",
+      "correctAnswer": false,
+      "explanation": "Weber actually viewed bureaucracy as the most rational and efficient way to organize large-scale activity, because it replaces personal bias with consistent rules."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define impersonality in the context of bureaucracy.",
+      "sampleAnswer": "Impersonality means that rules and procedures are applied equally to all members and clients of an organization, without favouritism based on personal relationships.",
+      "keywords": ["rules applied equally", "no favouritism", "all members"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A university admissions office processes every application using the same written checklist, hires staff only through a competitive qualification exam, and organizes staff into departments handling specific tasks such as document verification and interviews.",
+      "question": "Which organizational model does this university admissions office best illustrate?",
+      "options": ["Scientific Management", "Bureaucracy", "Organisational Culture", "Matrix Structure"],
+      "correctAnswer": "Bureaucracy",
+      "explanation": "Written procedures, qualification-based hiring, and division of labour by department are all core characteristics of Weber's bureaucratic model."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why Max Weber considered bureaucracy to be a 'rational' way to organize large institutions, despite its modern reputation for being slow and impersonal.",
+      "sampleAnswer": "Weber argued that bureaucracy replaces personal favouritism, inconsistency, and unpredictability with clear hierarchy, written rules applied equally to everyone, and appointment based on qualification rather than personal connections. This makes decision-making fair, consistent, and predictable across a large organization, which Weber saw as a highly rational basis for managing complex institutions, even though in practice these same rules can also make bureaucracies slow to adapt and impersonal in how they treat individuals.",
+      "keywords": ["rational", "consistent", "impersonal rules", "qualification", "predictable"]
+    }
+  ]
+}

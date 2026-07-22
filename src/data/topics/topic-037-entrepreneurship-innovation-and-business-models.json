@@ -1,0 +1,155 @@
+{
+  "id": 37,
+  "slug": "entrepreneurship-innovation-and-business-models",
+  "title": "Entrepreneurship, Innovation and Business Models",
+  "section": "Management",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nMost of this syllabus assumes a firm already exists and studies how to run it well. This topic asks a different question: where do new firms and new ideas actually come from?\n\nAn entrepreneur is someone who spots an opportunity, takes on the risk, and organizes resources to bring a new product, service, or business into existence. Entrepreneurship is that whole process of starting and growing a new venture.\n\nBut having a great idea isn't enough — you need innovation, which comes in different forms:\n\n- Product innovation: a genuinely new or improved good or service.\n- Process innovation: a new or better way of producing an existing good or service.\n- Business model innovation: a new way of creating, delivering, and capturing value — not necessarily a new product at all.\n\nA business model is simply the logic of how a firm makes money: what value it offers, to whom, and how it captures a share of that value as revenue. Sometimes the biggest innovation isn't the product itself, but a completely new business model built around an existing idea (think subscription services replacing one-off purchases).\n\nEntrepreneurs often disrupt existing industries specifically through business model innovation, not just better products.",
+  "realLifeExample": "Picture two furniture companies.\n\nCompany A designs a genuinely new type of self-assembling furniture — a product innovation.\n\nCompany B sells fairly standard furniture, but instead of one-off sales, it offers a monthly subscription that lets customers swap out furniture as their needs change — a business model innovation. The furniture itself isn't new, but how the company creates, delivers, and captures value from customers is completely different.\n\nBoth are innovating, but in very different dimensions of the business.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic connects strategic thinking (Analysis of the Environment, Easy topic) with the practical reality of starting and growing new ventures.\n\n- Analysis of the Environment (Easy topic)? Spotting an opportunity is really about scanning the external environment for gaps.\n- Marketing (Medium topic)? A new business model still needs clear positioning and a marketing mix to reach customers.\n- Corporate Social Responsibility (Easy topic)? Many modern entrepreneurial ventures build sustainability directly into their business model, not as an afterthought.\n\nExpect exam questions asking you to classify an innovation as product, process, or business model innovation, and to describe the key elements of a business model.",
+  "vocabulary": [
+    {
+      "term": "Entrepreneur",
+      "turkish": "Girişimci",
+      "definition": "A person who identifies an opportunity, takes on risk, and organizes resources to create a new venture.",
+      "example": "The entrepreneur left her corporate job to launch a new food delivery startup."
+    },
+    {
+      "term": "Entrepreneurship",
+      "turkish": "Girişimcilik",
+      "definition": "The process of identifying opportunities and organizing resources to start and grow a new business venture.",
+      "example": "Entrepreneurship courses teach students how to develop and test new business ideas."
+    },
+    {
+      "term": "Innovation",
+      "turkish": "İnovasyon (Yenilikçilik)",
+      "definition": "The successful introduction of a new or significantly improved product, process, or business model.",
+      "example": "Innovation in battery technology extended the electric car's driving range."
+    },
+    {
+      "term": "Product Innovation",
+      "turkish": "Ürün İnovasyonu",
+      "definition": "The creation of a new or significantly improved good or service.",
+      "example": "The wireless earbuds were a major product innovation for the company."
+    },
+    {
+      "term": "Process Innovation",
+      "turkish": "Süreç İnovasyonu",
+      "definition": "The creation of a new or significantly improved method of producing an existing good or service.",
+      "example": "The new assembly technique was a process innovation that cut production time in half."
+    },
+    {
+      "term": "Business Model",
+      "turkish": "İş Modeli",
+      "definition": "The framework describing how a firm creates, delivers, and captures value from its customers.",
+      "example": "The company changed its business model from one-off sales to a subscription service."
+    },
+    {
+      "term": "Business Model Innovation",
+      "turkish": "İş Modeli İnovasyonu",
+      "definition": "A new way of creating, delivering, or capturing value, independent of whether the underlying product changes.",
+      "example": "Business model innovation, not the product itself, was what disrupted the taxi industry."
+    },
+    {
+      "term": "Disruption",
+      "turkish": "Yıkıcı Yenilik (Disrupsiyon)",
+      "definition": "A significant change that displaces established firms or ways of doing business in an industry.",
+      "example": "Streaming services caused major disruption to the traditional video rental industry."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Three types of innovation",
+      "explanation": "Innovation isn't limited to inventing new products. Product innovation changes what is offered, process innovation changes how it is produced, and business model innovation changes how value is created, delivered, and captured — often the most disruptive of the three, since it can succeed even with an unchanged product."
+    },
+    {
+      "concept": "The core logic of a business model",
+      "explanation": "A business model answers three connected questions: what value does the firm offer (value proposition), who is it offered to (customer segment), and how does the firm capture a share of that value as revenue (revenue model) — changing any of these can create an entirely new business model."
+    },
+    {
+      "concept": "Entrepreneurship as opportunity plus risk-taking",
+      "explanation": "Entrepreneurship combines spotting a genuine gap or opportunity (similar to environmental analysis) with a willingness to take on the financial and personal risk of organizing resources to pursue it, distinguishing entrepreneurs from managers running an already-established, low-risk operation."
+    }
+  ],
+  "formalDefinition": "Entrepreneurship is the process by which individuals identify opportunities and assume risk to organize resources into new ventures, commonly driven by innovation — the successful introduction of a new product (product innovation), a new method of production (process innovation), or a new approach to creating, delivering, and capturing value (business model innovation) — with business model innovation frequently responsible for disrupting established industries independent of any change in the underlying product itself.",
+  "goldenSentences": [
+    "An entrepreneur identifies opportunities and takes on risk to create a new venture.",
+    "Product innovation creates a new good or service; process innovation creates a new way of producing it.",
+    "A business model describes how a firm creates, delivers, and captures value.",
+    "Business model innovation can disrupt an industry without changing the underlying product.",
+    "Innovation is the successful introduction of something new, not just an idea."
+  ],
+  "quickSummary": "Entrepreneurship is the process of identifying opportunities and taking on risk to build new ventures, often driven by innovation. Innovation can take the form of a new product, a new production process, or an entirely new business model — the framework describing how a firm creates, delivers, and captures value. Business model innovation is often what truly disrupts established industries, even without any change to the underlying product.",
+  "memoryBox": [
+    "Entrepreneur = spots opportunity + takes risk.",
+    "Product innovation = new WHAT.",
+    "Process innovation = new HOW (production).",
+    "Business model innovation = new value creation/delivery/capture logic.",
+    "Business model innovation often drives real disruption."
+  ],
+  "commonMistakes": [
+    "Assuming innovation only means inventing a new product — process and business model innovation are equally valid and often more disruptive.",
+    "Confusing a business model with a business plan — a business model describes the ongoing logic of value creation and capture, not a one-time planning document.",
+    "Underestimating business model innovation because 'the product looks the same' — the innovation lies in how value is delivered and captured, not the product's features."
+  ],
+  "examFacts": [
+    "Many well-known 'disruptive' companies succeeded primarily through business model innovation (such as subscription or platform models) rather than inventing a fundamentally new product.",
+    "Entrepreneurship is closely tied to risk-bearing, one of the four classic factors of production alongside land, labour, and capital.",
+    "Exam scenarios often describe a company changing how it charges or delivers value, without changing its core product — a strong hint to identify business model innovation."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What best describes an entrepreneur?",
+      "options": [
+        "A manager who follows an established routine without risk",
+        "A person who identifies opportunities and takes on risk to create a new venture",
+        "A government official who regulates businesses",
+        "An employee who performs a fixed, repetitive task"
+      ],
+      "correctAnswer": "A person who identifies opportunities and takes on risk to create a new venture",
+      "explanation": "An entrepreneur is defined by identifying an opportunity and taking on the risk of organizing resources to pursue it, unlike a manager overseeing an already-established, low-risk operation."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which type of innovation involves changing how value is created, delivered, and captured, without necessarily changing the product itself?",
+      "options": ["Product innovation", "Process innovation", "Business model innovation", "None of the above"],
+      "correctAnswer": "Business model innovation",
+      "explanation": "Business model innovation changes the underlying logic of how a firm creates, delivers, and captures value, and can occur even when the product itself remains unchanged."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Process innovation refers to creating a new or improved good or service.",
+      "correctAnswer": false,
+      "explanation": "This describes product innovation. Process innovation refers to a new or improved method of producing an existing good or service."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a business model.",
+      "sampleAnswer": "A business model is the framework describing how a firm creates, delivers, and captures value from its customers.",
+      "keywords": ["creates", "delivers", "captures value", "customers"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A software company that used to sell one-time licences for its product switches to charging customers a recurring monthly subscription fee for continuous access and updates, without significantly changing the software's features.",
+      "question": "What type of innovation does this change represent?",
+      "options": ["Product innovation", "Process innovation", "Business model innovation", "No innovation at all"],
+      "correctAnswer": "Business model innovation",
+      "explanation": "Changing how the company captures value from customers (subscription rather than one-time licence), without significantly changing the product itself, is a clear example of business model innovation."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why business model innovation can disrupt an entire industry even when the underlying product does not change significantly.",
+      "sampleAnswer": "A business model describes how a firm creates, delivers, and captures value from customers, which is a separate question from what the product itself is. If a firm changes how it delivers value, for example moving from selling individual products to offering a subscription or platform-based service, it can make the product more accessible, more affordable, or more convenient for customers, even without altering the product's core features. Because customers often care more about how easily and affordably they can access value than about small differences in the product itself, this kind of change can attract customers away from established competitors and fundamentally reshape how an entire industry operates, even though no traditional 'new product' was invented.",
+      "keywords": ["business model", "value creation/delivery/capture", "product unchanged", "customer access", "disrupt industry"]
+    }
+  ]
+}

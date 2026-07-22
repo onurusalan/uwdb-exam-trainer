@@ -1,0 +1,173 @@
+{
+  "id": 1,
+  "slug": "economics-and-the-economy",
+  "title": "Economics and the Economy",
+  "section": "Microeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nPeople's wants are almost unlimited.\n\nEveryone wants a bigger house.\nEveryone wants a newer phone.\nEveryone wants more holidays.\nEveryone wants a higher salary.\n\nBut...\n\n- Money is limited.\n- Time is limited.\n- Natural resources are limited.\n\nThis gap between unlimited wants and limited resources is called scarcity — and it is the reason economics exists at all.\n\nBecause resources are scarce, every person, firm, and government has to choose. And every choice means giving something up.\n\nThe economy is simply the whole system where this plays out: people producing things, trading things, and consuming things.",
+  "realLifeExample": "Picture this:\n\nYou have 3 hours before an exam.\nYou have two subjects left to study.\n\nYou choose to spend all 3 hours on Economics.\n\nThat feels like a good decision — until you remember Management is also on the exam.\n\nThe time you didn't spend on Management is gone. That lost opportunity is the real cost of your choice.",
+  "whyItMatters": "Keep this in mind:\n\nAlmost every topic in this syllabus comes back to one idea — resources are scarce, and choices have costs.\n\n- Demand and supply? Built on scarcity.\n- Government policy? Built on trade-offs.\n- Business decisions? Built on opportunity cost.\n\nGet comfortable with scarcity and opportunity cost now, and the rest of the syllabus gets easier.",
+  "vocabulary": [
+    {
+      "term": "Economics",
+      "turkish": "Ekonomi (bilim dalı)",
+      "definition": "The study of how individuals, firms, and governments allocate scarce resources.",
+      "example": "Economics explains why prices rise when a good becomes scarce."
+    },
+    {
+      "term": "Economy",
+      "turkish": "Ekonomi (sistem)",
+      "definition": "The system of production, consumption, trade, and investment in a country.",
+      "example": "Poland's economy grew steadily after joining the European Union."
+    },
+    {
+      "term": "Scarcity",
+      "turkish": "Kıtlık",
+      "definition": "Resources are limited while wants are unlimited.",
+      "example": "Scarcity forces firms to make choices."
+    },
+    {
+      "term": "Choice",
+      "turkish": "Tercih",
+      "definition": "The act of selecting between alternatives.",
+      "example": "Consumers make a choice between buying a new phone or saving the money."
+    },
+    {
+      "term": "Opportunity Cost",
+      "turkish": "Fırsat Maliyeti",
+      "definition": "The value of the best alternative given up.",
+      "example": "The opportunity cost of studying is the leisure time given up."
+    },
+    {
+      "term": "Resources",
+      "turkish": "Kaynaklar",
+      "definition": "Inputs used to produce goods and services, such as land, labour, capital, and entrepreneurship.",
+      "example": "Labour, capital, and land are all resources used by a firm."
+    },
+    {
+      "term": "Wants",
+      "turkish": "İstekler",
+      "definition": "Desires for goods and services that are unlimited, unlike resources.",
+      "example": "People's wants for new technology keep growing every year."
+    },
+    {
+      "term": "Production",
+      "turkish": "Üretim",
+      "definition": "The process of turning resources into goods and services.",
+      "example": "A bakery's production turns flour and labour into bread."
+    },
+    {
+      "term": "Consumption",
+      "turkish": "Tüketim",
+      "definition": "The use of goods and services by individuals or households.",
+      "example": "Household consumption is the largest part of most economies."
+    },
+    {
+      "term": "Goods",
+      "turkish": "Mallar",
+      "definition": "Physical products.",
+      "example": "Cars and bread are examples of goods."
+    },
+    {
+      "term": "Services",
+      "turkish": "Hizmetler",
+      "definition": "Activities provided to consumers or firms.",
+      "example": "Banking and education are services, not goods."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The basic economic problem",
+      "explanation": "Scarcity means society can never produce enough to satisfy every want. Because of this, every individual, firm, and government must choose how to use limited resources, and every choice involves giving something up."
+    },
+    {
+      "concept": "Opportunity cost applies everywhere",
+      "explanation": "Opportunity cost is not only about money. It can be time, effort, or any other alternative use of a resource. It is present in decisions made by individuals, firms, and governments alike."
+    },
+    {
+      "concept": "Economics vs. the economy",
+      "explanation": "Economics is the academic discipline (the study), while the economy is the real-world system of production, trade, and consumption that economics studies. Students often confuse the two words."
+    }
+  ],
+  "formalDefinition": "Economics is the social science that studies the allocation of scarce resources among competing and unlimited wants, examining how individuals, firms, and governments make choices under conditions of scarcity, and the opportunity costs those choices imply.",
+  "goldenSentences": [
+    "Economics studies how scarce resources are allocated.",
+    "Scarcity means that resources are limited while wants are unlimited.",
+    "Opportunity cost is the value of the best alternative given up.",
+    "Scarcity creates the need for choice.",
+    "Every economic choice has an opportunity cost."
+  ],
+  "quickSummary": "Economics exists because resources are scarce but human wants are unlimited. This forces individuals, firms, and governments to make choices, and every choice has an opportunity cost — the value of the next best alternative given up.",
+  "memoryBox": [
+    "Scarcity = limited resources + unlimited wants.",
+    "Choice exists because of scarcity.",
+    "Opportunity cost = best alternative given up.",
+    "Economics is not only about money.",
+    "Scarcity applies to individuals, firms, and governments."
+  ],
+  "commonMistakes": [
+    "Confusing 'economy' (the system) with 'economics' (the field of study).",
+    "Thinking scarcity only applies to poor countries or poor people — it applies to everyone, everywhere.",
+    "Believing opportunity cost is always a monetary amount — it is the value of the next best alternative, which may not be money."
+  ],
+  "examFacts": [
+    "Scarcity is called 'the basic economic problem' because it is the root cause of all economic decision-making.",
+    "Opportunity cost questions often ask you to identify the 'next best alternative', not just any alternative.",
+    "Resources are usually grouped into four categories: land, labour, capital, and entrepreneurship."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which statement best defines scarcity?",
+      "options": [
+        "People have no money.",
+        "Resources are limited while wants are unlimited.",
+        "Firms always maximize profit.",
+        "Governments control all markets."
+      ],
+      "correctAnswer": "Resources are limited while wants are unlimited.",
+      "explanation": "Scarcity is the basic economic problem: resources are finite, but human wants are not, forcing choices to be made."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of a resource used in production?",
+      "options": ["Labour", "Advertising slogan", "Customer satisfaction", "Market price"],
+      "correctAnswer": "Labour",
+      "explanation": "Labour, land, capital, and entrepreneurship are the classic categories of productive resources."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Opportunity cost is the value of the best alternative that is given up.",
+      "correctAnswer": true,
+      "explanation": "This is the standard definition of opportunity cost used throughout economics."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define opportunity cost.",
+      "sampleAnswer": "Opportunity cost is the value of the best alternative given up when making a choice.",
+      "keywords": ["value", "best alternative", "given up", "choice"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A government has a fixed budget. It can spend the money on building new hospitals or building new highways, but not both.",
+      "question": "What economic concept explains why the government cannot fund both projects at once?",
+      "options": ["Inflation", "Scarcity", "Consumption", "Supply"],
+      "correctAnswer": "Scarcity",
+      "explanation": "Because the government's budget (a resource) is limited, scarcity forces it to choose between competing uses, just like an individual or firm."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why scarcity forces every economic actor — individuals, firms, and governments — to make choices, and why those choices always involve an opportunity cost.",
+      "sampleAnswer": "Because resources such as time, money, and materials are limited while wants are unlimited, no economic actor can satisfy every want at once. Choosing to use a resource for one purpose means it cannot be used for another purpose, so every choice involves giving up the next best alternative, which is the opportunity cost of that choice.",
+      "keywords": ["limited resources", "unlimited wants", "choice", "opportunity cost", "next best alternative"]
+    }
+  ]
+}

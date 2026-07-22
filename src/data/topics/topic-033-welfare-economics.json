@@ -1,0 +1,160 @@
+{
+  "id": 33,
+  "slug": "welfare-economics",
+  "title": "Welfare Economics",
+  "section": "Microeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou've studied many market models. Welfare economics asks the big evaluative question behind all of them: is this outcome actually good for society?\n\nTo answer that, economists measure total welfare using two building blocks:\n\n- Consumer surplus: the difference between what buyers were willing to pay and what they actually paid — a measure of the benefit buyers get from a market.\n- Producer surplus: the difference between what sellers actually received and the minimum they were willing to accept — a measure of the benefit sellers get.\n\nAdd these together and you get total welfare (or social surplus). In a competitive market with no side effects, total welfare is maximised exactly at the equilibrium price and quantity.\n\nBut sometimes markets don't get there. A market failure happens when the free market outcome doesn't maximise total welfare — caused by things like monopoly power (studied earlier), externalities (costs or benefits affecting people outside the transaction), or the information problems from the last topic.\n\nWhen total welfare is lower than it could be, the gap is called a deadweight loss — value that simply disappears, benefiting no one.",
+  "realLifeExample": "Picture a competitive market for bread, right at its equilibrium price and quantity.\n\nEvery buyer who values bread more than the price gets to buy it (consumer surplus), and every baker who can produce bread for less than the price gets to sell it (producer surplus). Together, this combination maximises total welfare — no other price or quantity could make buyers and sellers collectively better off.\n\nNow imagine a monopoly baker restricts output to push up the price. Some buyers who would have happily bought bread at the competitive price now go without it, and some potential production never happens. That lost value — benefiting neither the monopolist nor the missing buyers — is the deadweight loss from monopoly.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic gives you the tool to judge every market structure and policy you've studied so far.\n\n- Perfect Competition and Pure Monopoly? This topic explains precisely why monopoly is judged as 'less efficient' — via deadweight loss.\n- Risk and Information (previous topic)? Asymmetric information is one specific cause of market failure discussed here.\n- Government policy generally? Welfare economics is the standard justification for government intervention when markets fail.\n\nExpect exam questions asking you to identify or calculate consumer surplus, producer surplus, and deadweight loss from a diagram or scenario.",
+  "vocabulary": [
+    {
+      "term": "Consumer Surplus",
+      "turkish": "Tüketici Fazlası",
+      "definition": "The difference between what consumers are willing to pay for a good and what they actually pay.",
+      "example": "Consumer surplus rose when the market price fell below what many buyers were willing to pay."
+    },
+    {
+      "term": "Producer Surplus",
+      "turkish": "Üretici Fazlası",
+      "definition": "The difference between what producers actually receive for a good and the minimum they were willing to accept.",
+      "example": "Producer surplus increased as the market price rose above some firms' minimum acceptable price."
+    },
+    {
+      "term": "Total Welfare",
+      "turkish": "Toplam Refah",
+      "definition": "The sum of consumer surplus and producer surplus in a market, also called social surplus.",
+      "example": "Total welfare is maximised in a competitive market at the equilibrium price and quantity."
+    },
+    {
+      "term": "Market Failure",
+      "turkish": "Piyasa Başarısızlığı",
+      "definition": "A situation in which the free market outcome fails to maximise total welfare.",
+      "example": "Pollution from a factory is a classic case of market failure."
+    },
+    {
+      "term": "Deadweight Loss",
+      "turkish": "Ölü Ağırlık Kaybı",
+      "definition": "The loss of total welfare that occurs when a market does not operate at the efficient price and quantity.",
+      "example": "The deadweight loss from the monopoly represented potential trades that never happened."
+    },
+    {
+      "term": "Externality",
+      "turkish": "Dışsallık",
+      "definition": "A cost or benefit of an economic activity that affects a third party not directly involved in the transaction.",
+      "example": "Air pollution from a factory is a negative externality affecting nearby residents."
+    },
+    {
+      "term": "Pareto Efficiency",
+      "turkish": "Pareto Etkinliği",
+      "definition": "A situation in which resources are allocated so that no one can be made better off without making someone else worse off.",
+      "example": "A competitive market equilibrium is often used as an example of Pareto efficiency."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Total welfare is maximised at competitive equilibrium",
+      "explanation": "In a market with no externalities or information problems, the competitive equilibrium price and quantity maximises the sum of consumer surplus and producer surplus. Any other price or quantity reduces total welfare, because it prevents some mutually beneficial trades from happening."
+    },
+    {
+      "concept": "Deadweight loss measures lost value",
+      "explanation": "When a market operates away from the efficient quantity — due to monopoly restricting output, a tax, or a price control — some trades that would have benefited both buyer and seller simply don't happen. The value of these missed trades is the deadweight loss, and it benefits no one."
+    },
+    {
+      "concept": "Market failure justifies possible intervention",
+      "explanation": "When markets fail to maximise total welfare — because of monopoly power, externalities, or asymmetric information — this provides the standard economic justification for government intervention, such as regulation, taxes, subsidies, or public provision, though intervention itself can also fail to improve things if poorly designed."
+    }
+  ],
+  "formalDefinition": "Welfare economics evaluates market outcomes by measuring total welfare as the sum of consumer surplus (the value consumers receive beyond what they pay) and producer surplus (the value producers receive beyond their minimum acceptable price), which is maximised at the competitive equilibrium in the absence of market failure; when market failure occurs, due to monopoly power, externalities, or asymmetric information, the resulting reduction in total welfare relative to the efficient outcome is measured as deadweight loss.",
+  "goldenSentences": [
+    "Consumer surplus is the value consumers receive beyond what they pay.",
+    "Producer surplus is the value producers receive beyond their minimum acceptable price.",
+    "Total welfare is maximised at the competitive equilibrium price and quantity.",
+    "Market failure occurs when the market outcome does not maximise total welfare.",
+    "Deadweight loss measures the value lost when a market operates away from the efficient quantity."
+  ],
+  "quickSummary": "Welfare economics measures the total benefit a market creates as consumer surplus plus producer surplus. This total welfare is maximised at the competitive equilibrium, but market failure — caused by monopoly power, externalities, or asymmetric information — can push a market away from that outcome, creating a deadweight loss: value that is lost and benefits no one.",
+  "memoryBox": [
+    "Consumer surplus = value to buyers beyond price paid.",
+    "Producer surplus = value to sellers beyond minimum price.",
+    "Total welfare = consumer surplus + producer surplus.",
+    "Market failure = welfare not maximised.",
+    "Deadweight loss = lost value, benefits no one."
+  ],
+  "commonMistakes": [
+    "Confusing consumer surplus with total spending — consumer surplus is the extra value received beyond the price paid, not the total amount spent.",
+    "Assuming deadweight loss is a cost transferred to someone else — it is value that disappears entirely, unlike a transfer from one group to another.",
+    "Treating market failure as only about monopoly — externalities and asymmetric information are equally valid causes of market failure."
+  ],
+  "examFacts": [
+    "On a standard demand-and-supply diagram, consumer surplus is the triangle above the price line and below the demand curve; producer surplus is the triangle below the price line and above the supply curve.",
+    "Monopoly, taxes, and price controls (like price ceilings or floors) are all classic causes of deadweight loss on exam diagrams.",
+    "Government intervention aimed at correcting market failure can itself sometimes create new inefficiencies, often referred to as 'government failure'."
+  ],
+  "formulas": [
+    {
+      "name": "Total Welfare",
+      "formula": "Total Welfare = Consumer Surplus + Producer Surplus",
+      "explanation": "Total welfare (or social surplus) in a market is the combined benefit received by both buyers and sellers, maximised at the competitive equilibrium in the absence of market failure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is consumer surplus?",
+      "options": [
+        "The total amount consumers spend on a good",
+        "The difference between what consumers are willing to pay and what they actually pay",
+        "The profit earned by producers",
+        "The tax collected by the government"
+      ],
+      "correctAnswer": "The difference between what consumers are willing to pay and what they actually pay",
+      "explanation": "Consumer surplus measures the extra value consumers receive when the price they pay is less than the maximum they were willing to pay."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "At which point is total welfare (consumer surplus plus producer surplus) maximised, in a market with no externalities?",
+      "options": [
+        "Above the competitive equilibrium price",
+        "Below the competitive equilibrium quantity",
+        "At the competitive equilibrium price and quantity",
+        "At a price set by a monopolist"
+      ],
+      "correctAnswer": "At the competitive equilibrium price and quantity",
+      "explanation": "In the absence of market failure, total welfare is maximised exactly at the competitive equilibrium, where quantity demanded equals quantity supplied."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Deadweight loss represents a transfer of value from consumers to producers, rather than a loss of value.",
+      "correctAnswer": false,
+      "explanation": "Deadweight loss is value that disappears entirely because mutually beneficial trades do not occur — it is not transferred to anyone, unlike, for example, a tax which transfers some surplus to the government."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define market failure.",
+      "sampleAnswer": "Market failure is a situation in which the free market outcome fails to maximise total welfare, often caused by monopoly power, externalities, or asymmetric information.",
+      "keywords": ["market outcome", "fails", "maximise", "total welfare"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A monopolist restricts its output below the competitive level to charge a higher price. As a result, some consumers who would have happily bought the good at the competitive price no longer purchase it, and those potential trades never happen.",
+      "question": "What does the value lost from these missed trades represent?",
+      "options": ["Producer surplus", "Consumer surplus", "Deadweight loss", "Government revenue"],
+      "correctAnswer": "Deadweight loss",
+      "explanation": "The value of the trades that would have benefited both buyers and the monopolist, but do not occur because output is restricted below the competitive level, is the deadweight loss caused by monopoly."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a market failure, such as monopoly power, results in a deadweight loss compared to the competitive equilibrium.",
+      "sampleAnswer": "At the competitive equilibrium, total welfare is maximised because every trade that benefits both a buyer and a seller takes place, up to the point where marginal benefit equals marginal cost. A monopolist, however, restricts output below the competitive level in order to charge a higher price and maximise its own profit. This means some units that buyers would have valued more than their cost of production are never produced or sold, even though both the buyer and the firm could have benefited from that extra trade. The lost value from these missing, mutually beneficial trades is the deadweight loss, and it represents a reduction in total welfare compared to the competitive outcome.",
+      "keywords": ["restricts output", "mutually beneficial trades", "missing", "deadweight loss", "total welfare falls"]
+    }
+  ]
+}

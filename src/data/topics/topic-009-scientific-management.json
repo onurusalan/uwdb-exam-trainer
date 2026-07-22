@@ -1,0 +1,156 @@
+{
+  "id": 9,
+  "slug": "scientific-management",
+  "title": "Scientific Management",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nIt's the early 1900s. Factories are booming, but nobody has studied how to organize work efficiently.\n\nWorkers each do their job their own way. There is no standard method, and no one knows what the 'best' way of working actually is.\n\nFrederick Winslow Taylor decided to change that.\n\nHe used a stopwatch to time how long tasks took, tried different methods, and measured the results. This became known as time and motion studies.\n\nHis conclusion: for almost every task, there is one most efficient way to do it — the 'one best way'.\n\nTaylor's approach, called Scientific Management (or Taylorism), rested on a few key ideas:\n\n- Study each task scientifically to find the most efficient method.\n- Standardize that method so every worker follows it.\n- Select and train workers carefully for their specific task.\n- Pay workers based on output, using incentives, to reward productivity.\n\nThe result was a huge jump in efficiency and productivity in many factories.\n\nBut it wasn't without criticism...\n\n- Workers were treated like interchangeable parts of a machine.\n- Repetitive, standardized tasks made jobs boring and demotivating.\n- It ignored the social and psychological needs of workers.",
+  "realLifeExample": "Picture an early car factory before Taylor's ideas.\n\nEach worker builds a whole car from start to finish, at their own pace, using their own methods. Some are fast, some are slow, and nobody agrees on the 'right' way.\n\nTaylor studies the process with a stopwatch, breaks the job into small standardized steps, and trains every worker to follow the fastest method exactly. He also pays a bonus to workers who exceed a daily output target.\n\nOutput per worker rises sharply — but the work also becomes repetitive and impersonal.",
+  "whyItMatters": "Keep this in mind:\n\nScientific Management is the historical starting point for almost all modern operations and productivity thinking.\n\n- Operations Management? Builds directly on standardizing and measuring processes.\n- Motivation theories later in the syllabus? Were partly a reaction against Taylor's narrow, pay-only view of motivation.\n- Human Resource Management? Grew partly from Taylor's ideas about selecting and training workers.\n\nExam questions often ask you to both explain Taylorism and criticize it — know both sides.",
+  "vocabulary": [
+    {
+      "term": "Frederick Winslow Taylor",
+      "turkish": "Frederick Winslow Taylor",
+      "definition": "An American engineer known as the father of Scientific Management, who pioneered time and motion studies.",
+      "example": "Frederick Winslow Taylor published 'The Principles of Scientific Management' in 1911."
+    },
+    {
+      "term": "Taylorism",
+      "turkish": "Taylorizm",
+      "definition": "Another name for Scientific Management, the approach based on Taylor's ideas about efficiency and standardization.",
+      "example": "Taylorism transformed how factories organized work in the early twentieth century."
+    },
+    {
+      "term": "Efficiency",
+      "turkish": "Verimlilik",
+      "definition": "Producing output with the least waste of time, effort, or resources.",
+      "example": "Time and motion studies were used to improve efficiency."
+    },
+    {
+      "term": "Productivity",
+      "turkish": "Prodüktivite",
+      "definition": "The amount of output produced per unit of input, such as output per worker per hour.",
+      "example": "Standardized methods raised worker productivity significantly."
+    },
+    {
+      "term": "Standardization",
+      "turkish": "Standardizasyon",
+      "definition": "Establishing one fixed, uniform method for carrying out a task.",
+      "example": "Standardization ensured every worker assembled the product the same way."
+    },
+    {
+      "term": "One Best Way",
+      "turkish": "En İyi Tek Yol",
+      "definition": "Taylor's belief that for any task, scientific study can reveal a single most efficient method.",
+      "example": "Taylor searched for the one best way to shovel coal."
+    },
+    {
+      "term": "Time and Motion Studies",
+      "turkish": "Zaman ve Hareket Etütleri",
+      "definition": "A method of observing and timing tasks in detail to find the most efficient way of performing them.",
+      "example": "Time and motion studies broke each task into measurable steps."
+    },
+    {
+      "term": "Incentives",
+      "turkish": "Teşvikler",
+      "definition": "Rewards, often financial, used to encourage workers to increase output or performance.",
+      "example": "Workers who exceeded their quota received a financial incentive."
+    },
+    {
+      "term": "Criticism",
+      "turkish": "Eleştiri",
+      "definition": "Objections raised against Scientific Management, mainly that it dehumanized work and ignored workers' social needs.",
+      "example": "A major criticism of Taylorism is that it treated workers like machines."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Taylor's four principles",
+      "explanation": "Scientific Management rests on: (1) scientifically studying each task to find the best method, (2) selecting and training workers systematically, (3) cooperating with workers to ensure the method is followed, and (4) dividing work and responsibility between management and workers."
+    },
+    {
+      "concept": "Pay as the main motivator",
+      "explanation": "Taylor assumed workers were mainly motivated by money. His piece-rate and bonus incentive systems paid workers more for producing more, which raised output but ignored other motivational needs."
+    },
+    {
+      "concept": "The efficiency-humanity trade-off",
+      "explanation": "Scientific Management significantly boosted efficiency and productivity, but later management thinkers criticized it for reducing jobs to repetitive, standardized tasks that ignored workers' psychological and social needs — a tension that shaped later motivation theories."
+    }
+  ],
+  "formalDefinition": "Scientific Management, developed by Frederick Winslow Taylor, is a management approach that applies scientific methods — including time and motion studies — to identify the single most efficient way of performing a task, standardize that method across workers, and use financial incentives to reward productivity, though it has been criticized for treating workers as interchangeable and ignoring their social and psychological needs.",
+  "goldenSentences": [
+    "Frederick Winslow Taylor is known as the father of Scientific Management.",
+    "Time and motion studies were used to find the 'one best way' to perform a task.",
+    "Scientific Management relies on standardization and financial incentives.",
+    "Taylorism increased efficiency but was criticized for dehumanizing work.",
+    "Scientific Management assumed workers were mainly motivated by pay."
+  ],
+  "quickSummary": "Scientific Management, developed by Frederick Winslow Taylor, used time and motion studies to find the most efficient 'one best way' to perform each task, then standardized that method and paid workers incentives based on output. It significantly raised productivity but was criticized for treating workers like machines and ignoring their social and psychological needs.",
+  "memoryBox": [
+    "Taylor = father of Scientific Management.",
+    "Time and motion studies → one best way.",
+    "Standardize the method + pay incentives.",
+    "Big gain: efficiency and productivity.",
+    "Big criticism: dehumanizing, ignores social needs."
+  ],
+  "commonMistakes": [
+    "Forgetting that Scientific Management and Taylorism refer to the same thing.",
+    "Only describing the benefits of Scientific Management without mentioning its criticisms, or vice versa — exam answers usually expect both.",
+    "Confusing 'one best way' with 'the fastest way regardless of worker wellbeing' — Taylor did aim for efficiency, but the concept specifically refers to the scientifically determined optimal method."
+  ],
+  "examFacts": [
+    "Taylor's key publication is 'The Principles of Scientific Management' (1911) — you may see this referenced in exam questions.",
+    "Scientific Management is often contrasted with later motivation theories (like those of Maslow or Herzberg) that argue pay is not the only motivator.",
+    "A common exam question asks you to list both the benefits and criticisms of Taylorism — prepare both sides."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Who is known as the father of Scientific Management?",
+      "options": ["Henri Fayol", "Frederick Winslow Taylor", "Abraham Maslow", "Max Weber"],
+      "correctAnswer": "Frederick Winslow Taylor",
+      "explanation": "Frederick Winslow Taylor developed Scientific Management, using time and motion studies to find the most efficient way to perform tasks."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the main tool Taylor used to study how tasks were performed?",
+      "options": ["Employee surveys", "Time and motion studies", "Focus groups", "SWOT analysis"],
+      "correctAnswer": "Time and motion studies",
+      "explanation": "Taylor used time and motion studies — detailed observation and timing of tasks — to identify the most efficient method of working."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Scientific Management has been criticized for ignoring the social and psychological needs of workers.",
+      "correctAnswer": true,
+      "explanation": "A major criticism of Taylorism is that it treated workers as interchangeable parts focused only on pay, ignoring their social and psychological needs."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define the 'one best way' principle.",
+      "sampleAnswer": "The 'one best way' is Taylor's idea that scientific study of a task can reveal a single most efficient method that all workers should be trained to follow.",
+      "keywords": ["scientific study", "single", "most efficient", "method"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A warehouse manager times how long it takes workers to pack boxes using different methods, selects the fastest method, trains all workers to use it, and pays a bonus to anyone who exceeds a daily packing target.",
+      "question": "Which management approach is this manager applying?",
+      "options": ["Scientific Management", "Corporate Social Responsibility", "Organizational Culture", "Matrix Structure"],
+      "correctAnswer": "Scientific Management",
+      "explanation": "Timing tasks, standardizing the fastest method, and paying output-based bonuses are all classic features of Taylor's Scientific Management."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why Scientific Management increased factory productivity, and why it was later criticized despite these gains.",
+      "sampleAnswer": "Scientific Management increased productivity because it replaced inconsistent, unstudied work methods with a scientifically identified 'one best way', which was then standardized across all workers and reinforced with financial incentives. However, it was later criticized because it treated workers as interchangeable parts performing repetitive, narrowly defined tasks, ignoring their social and psychological needs and assuming pay was their only real motivator.",
+      "keywords": ["one best way", "standardized", "incentives", "productivity", "criticism", "social needs"]
+    }
+  ]
+}

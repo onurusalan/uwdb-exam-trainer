@@ -1,0 +1,150 @@
+{
+  "id": 26,
+  "slug": "human-resource-management",
+  "title": "Human Resource Management",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nEvery topic so far has assumed a firm already has employees. Human Resource Management (HRM) is about how a firm actually gets, keeps, and develops the right people in the first place.\n\nHRM typically covers a cycle of activities:\n\n- Workforce planning: figuring out how many people, with what skills, the firm will need.\n- Recruitment: attracting candidates to apply for a role.\n- Selection: choosing the best candidate from those who applied, using tools like interviews and tests.\n- Training: helping employees build the skills they need to do their job well.\n- Performance appraisal: formally reviewing how well an employee is doing, usually on a regular schedule.\n- Reward management: pay, benefits, and other incentives tied to performance and retention.\n\nHRM connects directly to the ideas from Motivation and Leadership — the whole point of doing these activities well is to attract, keep, and get the best out of people.",
+  "realLifeExample": "Picture a growing tech company that needs 10 new software developers.\n\nWorkforce planning identifies exactly how many developers, with what skills, are needed by when.\nRecruitment posts job ads and reaches out to potential candidates.\nSelection narrows candidates down through coding tests and interviews.\nTraining gets new hires up to speed on the company's specific tools and processes.\nPerformance appraisal reviews each developer's progress every six months.\nReward management ties pay rises and bonuses to strong appraisal results.\n\nEach stage builds on the last, forming a complete HRM cycle.",
+  "whyItMatters": "Keep this in mind:\n\nHRM turns the theories from Motivation and Leadership into concrete, everyday management practices.\n\n- Motivation? HRM tools like performance appraisal and reward management are direct, practical applications of motivation theory.\n- Leadership? Managers apply leadership skills throughout recruitment, training, and performance conversations.\n- Later Operations Management? Workforce planning connects directly to a firm's ability to actually produce output.\n\nExpect exam questions asking you to place an HR activity correctly within the recruitment-selection-training-appraisal cycle.",
+  "vocabulary": [
+    {
+      "term": "Human Resource Management (HRM)",
+      "turkish": "İnsan Kaynakları Yönetimi",
+      "definition": "The management function responsible for recruiting, developing, and managing an organization's employees.",
+      "example": "HRM ensured the company had the right number of trained staff for the busy season."
+    },
+    {
+      "term": "Workforce Planning",
+      "turkish": "İşgücü Planlaması",
+      "definition": "The process of forecasting an organization's future staffing needs in terms of numbers and skills.",
+      "example": "Workforce planning identified a need for five additional engineers next year."
+    },
+    {
+      "term": "Recruitment",
+      "turkish": "İşe Alım (Personel Temini)",
+      "definition": "The process of attracting suitable candidates to apply for a vacant position.",
+      "example": "Recruitment included posting the job on several online platforms."
+    },
+    {
+      "term": "Selection",
+      "turkish": "Seçme (Personel Seçimi)",
+      "definition": "The process of choosing the most suitable candidate from those who applied for a role.",
+      "example": "Selection involved two rounds of interviews and a skills test."
+    },
+    {
+      "term": "Training",
+      "turkish": "Eğitim",
+      "definition": "Activities designed to help employees develop the skills and knowledge needed for their role.",
+      "example": "New hires completed a two-week training programme before starting full duties."
+    },
+    {
+      "term": "Performance Appraisal",
+      "turkish": "Performans Değerlendirmesi",
+      "definition": "A formal, regular process of reviewing and evaluating an employee's job performance.",
+      "example": "The annual performance appraisal identified areas for the employee's development."
+    },
+    {
+      "term": "Reward Management",
+      "turkish": "Ödül Yönetimi",
+      "definition": "The design and management of pay, benefits, and other incentives to attract, motivate, and retain employees.",
+      "example": "Reward management included a bonus scheme tied to sales performance."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The HRM cycle",
+      "explanation": "HRM activities form a continuous cycle: workforce planning identifies needs, recruitment and selection fill them, training develops the new hires, performance appraisal measures ongoing performance, and reward management reinforces good performance — feeding back into future workforce planning."
+    },
+    {
+      "concept": "Recruitment vs selection",
+      "explanation": "Recruitment is about generating a pool of suitable applicants (attracting candidates), while selection is about choosing the best one from that pool (assessing and deciding) — they are sequential but distinct stages."
+    },
+    {
+      "concept": "HRM as applied motivation and leadership",
+      "explanation": "HRM activities such as performance appraisal and reward management put motivation theory into practice, while training and day-to-day people management rely heavily on leadership skills — HRM is where these theoretical ideas become concrete organizational processes."
+    }
+  ],
+  "formalDefinition": "Human Resource Management is the management function responsible for the strategic planning, recruitment, selection, training, performance appraisal, and reward of an organization's employees, aiming to ensure the organization has the right people, with the right skills, motivated to perform effectively.",
+  "goldenSentences": [
+    "HRM manages the recruitment, development, and retention of employees.",
+    "Recruitment attracts candidates; selection chooses among them.",
+    "Training develops the skills employees need to perform their roles.",
+    "Performance appraisal formally reviews employee performance.",
+    "Reward management uses pay and incentives to motivate and retain staff."
+  ],
+  "quickSummary": "Human Resource Management covers the full cycle of managing people: workforce planning, recruitment (attracting candidates), selection (choosing the best one), training (building skills), performance appraisal (reviewing performance), and reward management (pay and incentives). Together, these activities put motivation and leadership theory into everyday organizational practice.",
+  "memoryBox": [
+    "HRM cycle: Plan → Recruit → Select → Train → Appraise → Reward.",
+    "Recruitment = attract candidates.",
+    "Selection = choose the best one.",
+    "Training = build skills.",
+    "Appraisal = review performance.",
+    "Reward management = pay/incentives."
+  ],
+  "commonMistakes": [
+    "Confusing recruitment and selection — recruitment attracts a pool of applicants, selection chooses among them.",
+    "Treating training as a one-time event only for new hires — ongoing training and development are part of HRM throughout an employee's career.",
+    "Forgetting that reward management includes more than just salary — benefits, bonuses, and non-financial rewards all count."
+  ],
+  "examFacts": [
+    "Exam scenarios often describe an HR activity and ask you to identify which stage of the HRM cycle it belongs to.",
+    "Workforce planning connects HRM directly to a firm's strategic plans, since staffing needs depend on the firm's future goals.",
+    "Performance appraisal results often directly feed into decisions about training needs and reward management."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the main purpose of 'recruitment' in HRM?",
+      "options": [
+        "Choosing the best candidate from applicants",
+        "Attracting suitable candidates to apply for a role",
+        "Reviewing an employee's performance",
+        "Setting pay and bonus levels"
+      ],
+      "correctAnswer": "Attracting suitable candidates to apply for a role",
+      "explanation": "Recruitment is specifically about generating a pool of suitable applicants; choosing among them is the separate, later stage of selection."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which HRM activity involves formally reviewing how well an employee is doing their job?",
+      "options": ["Recruitment", "Selection", "Performance appraisal", "Workforce planning"],
+      "correctAnswer": "Performance appraisal",
+      "explanation": "Performance appraisal is the formal, regular process of evaluating an employee's job performance."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Selection and recruitment refer to exactly the same HR activity.",
+      "correctAnswer": false,
+      "explanation": "Recruitment is about attracting candidates to apply, while selection is the separate, later process of choosing the best candidate from those who applied."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define workforce planning.",
+      "sampleAnswer": "Workforce planning is the process of forecasting an organization's future staffing needs in terms of the number of employees and the skills required.",
+      "keywords": ["forecasting", "future", "staffing needs", "skills"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A retail chain posts job openings on several websites and social media platforms to attract applicants for 20 new store positions ahead of the holiday season.",
+      "question": "Which stage of the HRM cycle does this activity represent?",
+      "options": ["Selection", "Recruitment", "Performance appraisal", "Reward management"],
+      "correctAnswer": "Recruitment",
+      "explanation": "Posting job openings to attract candidates to apply is the definition of recruitment, which precedes the later selection stage."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how the stages of the HRM cycle connect to each other, using workforce planning and reward management as your starting and ending points.",
+      "sampleAnswer": "Workforce planning identifies how many employees, with what skills, an organization will need in the future, which then guides recruitment (attracting suitable candidates) and selection (choosing the best ones). Once hired, training develops the skills these employees need to perform well, and performance appraisal formally reviews how they are doing over time. Reward management then uses this appraisal information to allocate pay rises, bonuses, and other incentives, reinforcing good performance and helping retain valuable staff, which in turn feeds back into future workforce planning as the organization's needs evolve.",
+      "keywords": ["workforce planning", "recruitment", "selection", "training", "performance appraisal", "reward management"]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": 12,
+  "slug": "corporate-social-responsibility",
+  "title": "Corporate Social Responsibility",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nFor a long time, many people believed a firm's only job was to make money for its shareholders — the people who own it.\n\nBut firms don't just affect shareholders. They affect a much wider group, called stakeholders — employees, customers, communities, and the environment.\n\nCorporate Social Responsibility (CSR) is the idea that firms have responsibilities beyond profit, toward all of these stakeholders.\n\nCSR is often broken into layers:\n\n- Economic responsibility: being profitable (the base layer — a firm must survive first).\n- Legal responsibility: obeying laws and regulations.\n- Ethical responsibility: doing what is right, even when not legally required.\n- Philanthropic responsibility: giving back to society, such as through charity or community projects.\n\nCSR also increasingly includes environmental responsibility — reducing pollution, waste, and carbon emissions.\n\nBut be careful — not every firm that talks about CSR means it.\n\nSome firms practice greenwashing: making misleading claims about how environmentally friendly they are, without real substance behind the claims.",
+  "realLifeExample": "Picture two clothing companies.\n\nCompany A invests in fair wages for garment workers, reduces water waste in its factories, and donates a percentage of profits to local schools — real CSR in action.\n\nCompany B puts a green leaf logo on its packaging and calls itself 'eco-friendly', while continuing to use the same polluting production methods as before — this is greenwashing, not real CSR.\n\nCustomers and investors are increasingly trying to tell the two apart.",
+  "whyItMatters": "Keep this in mind:\n\nCSR connects management thinking directly to the wider world outside the firm.\n\n- Analysis of the Environment? CSR is partly a response to social and environmental pressures identified there.\n- Later Entrepreneurship and Business Models topics? Often build sustainability into the business model itself.\n- Reputation and brand value? Increasingly depend on how seriously a firm takes CSR.\n\nExpect exam questions asking you to distinguish genuine CSR from greenwashing, or to identify which stakeholder group is affected by a decision.",
+  "vocabulary": [
+    {
+      "term": "Corporate Social Responsibility (CSR)",
+      "turkish": "Kurumsal Sosyal Sorumluluk",
+      "definition": "The idea that firms have responsibilities to society beyond simply maximizing profit for shareholders.",
+      "example": "The firm's CSR programme included fair wages and community investment."
+    },
+    {
+      "term": "Shareholders",
+      "turkish": "Hissedarlar",
+      "definition": "The owners of a firm, who hold shares and are entitled to a portion of its profits.",
+      "example": "Shareholders expect the firm to generate a healthy return on their investment."
+    },
+    {
+      "term": "Stakeholders",
+      "turkish": "Paydaşlar",
+      "definition": "Any individual or group affected by, or with an interest in, a firm's actions, including employees, customers, communities, and the environment.",
+      "example": "Local residents are stakeholders affected by the factory's pollution levels."
+    },
+    {
+      "term": "Ethics",
+      "turkish": "Etik",
+      "definition": "Moral principles that guide what is considered right or wrong behaviour, beyond legal requirements.",
+      "example": "The firm's ethics policy discouraged misleading advertising, even where it was technically legal."
+    },
+    {
+      "term": "Sustainability",
+      "turkish": "Sürdürülebilirlik",
+      "definition": "Meeting present needs without compromising the ability of future generations to meet their own needs.",
+      "example": "Sustainability goals included cutting carbon emissions by half within a decade."
+    },
+    {
+      "term": "Environmental Responsibility",
+      "turkish": "Çevresel Sorumluluk",
+      "definition": "A firm's responsibility to minimize its negative impact on the natural environment.",
+      "example": "Environmental responsibility led the firm to switch to renewable energy sources."
+    },
+    {
+      "term": "Ethical Responsibility",
+      "turkish": "Etik Sorumluluk",
+      "definition": "A firm's responsibility to act morally and fairly, even beyond what the law strictly requires.",
+      "example": "Ethical responsibility meant paying suppliers fairly, even without a legal requirement to do so."
+    },
+    {
+      "term": "Philanthropic Responsibility",
+      "turkish": "Hayırseverlik Sorumluluğu",
+      "definition": "A firm's voluntary contribution to society's wellbeing, such as charitable giving or community support.",
+      "example": "The firm's philanthropic responsibility included funding scholarships for local students."
+    },
+    {
+      "term": "Greenwashing",
+      "turkish": "Yeşil Aklama",
+      "definition": "Making misleading or exaggerated claims about a firm's environmental practices to appear more sustainable than it truly is.",
+      "example": "Critics accused the firm of greenwashing after its 'eco' packaging turned out not to be recyclable."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Shareholders vs stakeholders",
+      "explanation": "Shareholders are only the owners of a firm, focused mainly on financial return. Stakeholders is a much broader group — including employees, customers, suppliers, communities, and the environment — all of whom are affected by the firm's decisions."
+    },
+    {
+      "concept": "The four layers of CSR",
+      "explanation": "CSR is often pictured as layers: economic responsibility (being profitable) is the foundation, then legal responsibility (obeying the law), then ethical responsibility (doing what is right beyond the law), and finally philanthropic responsibility (voluntarily giving back to society)."
+    },
+    {
+      "concept": "Genuine CSR vs greenwashing",
+      "explanation": "Genuine CSR involves real changes to how a firm operates — its supply chain, labour practices, or environmental footprint. Greenwashing is marketing that claims these benefits without the underlying substance, and is increasingly scrutinized by consumers, regulators, and investors."
+    }
+  ],
+  "formalDefinition": "Corporate Social Responsibility is the concept that organizations have obligations to a broad range of stakeholders — not only shareholders — encompassing economic, legal, ethical, and philanthropic responsibilities, including environmental sustainability, and distinct from greenwashing, which refers to misleading claims of social or environmental responsibility without genuine substance.",
+  "goldenSentences": [
+    "CSR means firms have responsibilities beyond making profit for shareholders.",
+    "Stakeholders include employees, customers, communities, and the environment, not just shareholders.",
+    "The four layers of CSR are economic, legal, ethical, and philanthropic responsibility.",
+    "Sustainability means meeting present needs without harming future generations' ability to meet theirs.",
+    "Greenwashing is making misleading claims about environmental responsibility without real action behind them."
+  ],
+  "quickSummary": "Corporate Social Responsibility holds that firms owe obligations to stakeholders — employees, customers, communities, and the environment — not just shareholders. CSR is often described in four layers: economic, legal, ethical, and philanthropic responsibility, alongside environmental sustainability. Genuine CSR involves real changes in practice, unlike greenwashing, which is a misleading marketing claim.",
+  "memoryBox": [
+    "Shareholders = owners; Stakeholders = everyone affected.",
+    "CSR layers: Economic → Legal → Ethical → Philanthropic.",
+    "Sustainability = meeting today's needs without harming tomorrow's.",
+    "Greenwashing = fake CSR, marketing only.",
+    "Real CSR changes actual practices, not just messaging."
+  ],
+  "commonMistakes": [
+    "Using 'shareholders' and 'stakeholders' interchangeably — shareholders are a subset of the much broader stakeholder group.",
+    "Assuming CSR is only about the environment — it also includes ethical treatment of employees, legal compliance, and charitable giving.",
+    "Believing any environmental claim by a company is automatically genuine CSR — some claims are greenwashing without real substance."
+  ],
+  "examFacts": [
+    "The four-layer CSR model (economic, legal, ethical, philanthropic) is often called Carroll's Pyramid of CSR in textbooks.",
+    "A common exam scenario presents a company's environmental claim and asks whether it is genuine CSR or greenwashing — look for concrete evidence of change, not just messaging.",
+    "Sustainability is often summarized as balancing three areas: economic, social, and environmental impact — sometimes called the 'triple bottom line'."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which group is broader — shareholders or stakeholders?",
+      "options": ["Shareholders", "Stakeholders", "They are the same size", "Neither includes employees"],
+      "correctAnswer": "Stakeholders",
+      "explanation": "Stakeholders include shareholders plus employees, customers, communities, suppliers, and the environment — a much broader group than shareholders alone."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of these best describes 'philanthropic responsibility'?",
+      "options": [
+        "Obeying laws and regulations",
+        "Being profitable enough to survive",
+        "Voluntarily giving back to society, such as through charity",
+        "Doing the ethical thing even when not legally required"
+      ],
+      "correctAnswer": "Voluntarily giving back to society, such as through charity",
+      "explanation": "Philanthropic responsibility is the voluntary contribution a firm makes to society's wellbeing, such as charitable donations or community projects, beyond legal or ethical obligations."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Greenwashing refers to a firm making real, substantial changes to reduce its environmental impact.",
+      "correctAnswer": false,
+      "explanation": "Greenwashing is the opposite: it refers to misleading or exaggerated environmental claims that are not backed by real changes in practice."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define Corporate Social Responsibility (CSR).",
+      "sampleAnswer": "CSR is the idea that firms have responsibilities to a wide range of stakeholders and to society, beyond simply maximizing profit for shareholders.",
+      "keywords": ["responsibilities", "stakeholders", "beyond profit", "society"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A clothing brand launches a new advertising campaign calling itself '100% sustainable', but an investigation reveals it still uses the same suppliers, the same materials, and has made no measurable change to its environmental footprint in the past three years.",
+      "question": "What is the best description of this brand's behaviour?",
+      "options": ["Genuine environmental responsibility", "Philanthropic responsibility", "Greenwashing", "Economic responsibility"],
+      "correctAnswer": "Greenwashing",
+      "explanation": "Making a sustainability claim without any real, measurable change in practices is the definition of greenwashing."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain the difference between a firm's shareholders and its stakeholders, and why this distinction matters for understanding CSR.",
+      "sampleAnswer": "Shareholders are the owners of a firm who hold shares and are mainly concerned with financial returns, while stakeholders are the much wider group of people and groups affected by the firm's actions, including employees, customers, suppliers, local communities, and the environment. CSR matters because it argues that firms should consider the interests of all these stakeholders, not just maximize profit for shareholders alone, since the firm's decisions have real consequences for this wider group.",
+      "keywords": ["shareholders", "stakeholders", "owners", "wider group", "beyond profit"]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": 32,
+  "slug": "risk-and-information",
+  "title": "Risk and Information",
+  "section": "Microeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nEvery model you've studied so far quietly assumed everyone has the same, complete information. Real markets often don't work that way — and when information is uneven, markets can behave strangely.\n\nThe core idea here is asymmetric information: one side of a transaction knows more than the other.\n\nThis creates two classic problems:\n\n- Adverse selection: a hidden-information problem that happens BEFORE a deal is made. The side with less information ends up attracting a worse mix of the other side than they wanted (e.g. an insurer attracting mostly high-risk customers, because low-risk customers find insurance too expensive relative to their real risk).\n- Moral hazard: a hidden-action problem that happens AFTER a deal is made. Once someone is protected from risk, they behave differently — often taking on more risk than they would if they bore the full consequences themselves.\n\nMarkets have developed tools to fight back against these problems:\n\n- Signalling: the informed side proves something true about itself (e.g. a worker showing a diploma to signal ability).\n- Screening: the less-informed side designs options that sort people by their hidden information (e.g. offering different insurance contracts that only make sense for certain risk types).",
+  "realLifeExample": "Picture a used car market.\n\nSellers know whether their car is reliable or a 'lemon' (a car with hidden problems). Buyers can't easily tell the difference before buying — that's asymmetric information.\n\nBecause buyers can't distinguish good cars from lemons, they're only willing to pay an average price. This pushes owners of genuinely good cars out of the market (they don't want to sell at an average price), leaving mostly lemons behind — a textbook case of adverse selection.\n\nNow picture someone who buys full car insurance and starts driving more carelessly, knowing the insurer will cover any damage. That behaviour change after the deal is signed is moral hazard.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic explains why some real markets — insurance, used cars, credit, labour — behave differently from the clean models studied earlier.\n\n- Welfare Economics, next topic? Discusses how these information problems can cause markets to fail to maximise total welfare.\n- Labour Market (Medium topic)? Signalling (like education credentials) plays a real role in how employers judge worker quality.\n- Human Resource Management (Medium topic)? Employee screening and probation periods are practical tools to reduce information problems in hiring.\n\nExpect exam questions distinguishing adverse selection from moral hazard, and identifying signalling or screening in a scenario.",
+  "vocabulary": [
+    {
+      "term": "Asymmetric Information",
+      "turkish": "Asimetrik Bilgi",
+      "definition": "A situation in which one party to a transaction has more or better information than the other.",
+      "example": "Asymmetric information between sellers and buyers is common in the used car market."
+    },
+    {
+      "term": "Adverse Selection",
+      "turkish": "Ters Seçim",
+      "definition": "A pre-transaction problem where asymmetric information causes a market to attract a worse mix of participants than intended.",
+      "example": "Adverse selection can lead health insurers to attract mostly high-risk customers."
+    },
+    {
+      "term": "Moral Hazard",
+      "turkish": "Ahlaki Tehlike",
+      "definition": "A post-transaction problem where being protected from risk changes a party's behaviour, often making them take on more risk.",
+      "example": "Moral hazard led the insured driver to take fewer precautions."
+    },
+    {
+      "term": "Signalling",
+      "turkish": "Sinyal Verme",
+      "definition": "An action taken by the informed party to credibly reveal hidden information about themselves.",
+      "example": "Earning a university degree can act as signalling of a worker's ability to employers."
+    },
+    {
+      "term": "Screening",
+      "turkish": "Eleme (Tarama)",
+      "definition": "An action taken by the less-informed party to design options that sort participants by their hidden characteristics.",
+      "example": "Offering multiple insurance policies with different deductibles is a form of screening."
+    },
+    {
+      "term": "Risk",
+      "turkish": "Risk",
+      "definition": "A situation involving uncertain outcomes with measurable probabilities.",
+      "example": "Insurance exists to help individuals manage financial risk."
+    },
+    {
+      "term": "Uncertainty",
+      "turkish": "Belirsizlik",
+      "definition": "A situation where outcomes are unknown and probabilities cannot be reliably measured.",
+      "example": "Entering a brand-new market involves genuine uncertainty, not just measurable risk."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Adverse selection happens before the deal",
+      "explanation": "Adverse selection is a 'hidden information' problem that exists before a transaction: because one side can't verify the true quality or risk of the other, the market ends up systematically attracting the participants the less-informed side would least want."
+    },
+    {
+      "concept": "Moral hazard happens after the deal",
+      "explanation": "Moral hazard is a 'hidden action' problem that arises after a transaction: once a person is insulated from the consequences of their own risk (for example, by insurance), they have less incentive to avoid risky behaviour, since someone else now bears the cost."
+    },
+    {
+      "concept": "Signalling and screening as market solutions",
+      "explanation": "Because asymmetric information reduces market efficiency, both sides have an incentive to reduce it: the informed side can signal credible information (like a warranty or a diploma), while the less-informed side can screen by offering a menu of options designed to make different types of people reveal their hidden information through their choices."
+    }
+  ],
+  "formalDefinition": "Asymmetric information describes situations in which one party to a transaction possesses more or better information than the other, giving rise to adverse selection (a pre-transaction problem in which the uninformed party attracts an unfavourable mix of counterparts) and moral hazard (a post-transaction problem in which insulation from risk alters the informed party's behaviour), which markets attempt to mitigate through signalling by the informed party and screening by the uninformed party.",
+  "goldenSentences": [
+    "Asymmetric information means one party knows more than the other.",
+    "Adverse selection is a hidden-information problem that occurs before a transaction.",
+    "Moral hazard is a hidden-action problem that occurs after a transaction.",
+    "Signalling is used by the informed party to reveal hidden information.",
+    "Screening is used by the uninformed party to sort participants by hidden information."
+  ],
+  "quickSummary": "Asymmetric information occurs when one party to a transaction knows more than the other, creating two distinct problems: adverse selection, which happens before a deal and skews who participates in a market, and moral hazard, which happens after a deal and changes behaviour once risk is shifted elsewhere. Markets respond with signalling (informed parties proving something true) and screening (uninformed parties designing options that sort people by hidden information).",
+  "memoryBox": [
+    "Asymmetric information = one side knows more.",
+    "Adverse selection = BEFORE the deal, wrong participants.",
+    "Moral hazard = AFTER the deal, changed behaviour.",
+    "Signalling = informed side proves something.",
+    "Screening = uninformed side sorts people via choices offered."
+  ],
+  "commonMistakes": [
+    "Confusing adverse selection (a pre-transaction sorting problem) with moral hazard (a post-transaction behaviour-change problem) — the timing relative to the deal is the key distinguishing feature.",
+    "Mixing up signalling (done by the informed party) and screening (done by the uninformed party) — remember who is taking the action in each case.",
+    "Treating 'risk' and 'uncertainty' as identical — risk involves measurable probabilities, uncertainty does not."
+  ],
+  "examFacts": [
+    "The classic 'market for lemons' example (used cars) was developed by economist George Akerlof to illustrate adverse selection.",
+    "A warranty is a common real-world signal, since only a confident seller of a high-quality product can profitably offer one.",
+    "Higher insurance deductibles are a common screening tool, since only certain risk types will find them attractive."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following best describes adverse selection?",
+      "options": [
+        "A change in behaviour after a deal is made",
+        "A pre-transaction problem where a market attracts an unfavourable mix of participants",
+        "A tax placed on imported goods",
+        "A situation with no information problems at all"
+      ],
+      "correctAnswer": "A pre-transaction problem where a market attracts an unfavourable mix of participants",
+      "explanation": "Adverse selection occurs before a transaction is finalised, when asymmetric information causes an unfavourable mix of participants to be attracted to a market."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which action is an example of signalling?",
+      "options": [
+        "An insurer offering multiple policy options with different deductibles",
+        "A job applicant earning a professional certification to demonstrate their skills",
+        "A government imposing a tariff",
+        "A firm lowering its price to match a competitor"
+      ],
+      "correctAnswer": "A job applicant earning a professional certification to demonstrate their skills",
+      "explanation": "Signalling is an action taken by the informed party (the applicant) to credibly reveal hidden information about themselves (their skill level) to the uninformed party."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Moral hazard occurs before a transaction takes place.",
+      "correctAnswer": false,
+      "explanation": "Moral hazard occurs after a transaction, once one party is insulated from risk and changes their behaviour as a result — adverse selection is the problem that occurs before a transaction."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define moral hazard.",
+      "sampleAnswer": "Moral hazard is a situation where being protected from risk after a transaction causes a party to change their behaviour, often by taking on more risk.",
+      "keywords": ["after transaction", "protected from risk", "behaviour changes", "more risk"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "After purchasing comprehensive home insurance that covers theft, a homeowner stops locking the front door as carefully as before, since any loss will be covered by the insurer.",
+      "question": "What concept does this behaviour change best illustrate?",
+      "options": ["Adverse selection", "Moral hazard", "Signalling", "Allocative efficiency"],
+      "correctAnswer": "Moral hazard",
+      "explanation": "The homeowner's change in behaviour after being insured against risk, taking fewer precautions because the insurer now bears the cost, is a classic example of moral hazard."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain, using the used car market, why asymmetric information can lead good-quality products to disappear from a market (adverse selection).",
+      "sampleAnswer": "In the used car market, sellers know whether their car is high quality or a 'lemon', but buyers cannot easily verify this before purchasing. Because buyers cannot tell good cars from lemons, they are only willing to pay a price that reflects the average quality across all cars on the market. This average price is too low to be attractive to owners of genuinely high-quality cars, who choose not to sell at that price, while it remains attractive to owners of lemons. Over time, this drives good-quality cars out of the market, leaving a disproportionate share of lemons — the adverse selection problem caused by asymmetric information.",
+      "keywords": ["asymmetric information", "average price", "good cars leave", "lemons remain", "adverse selection"]
+    }
+  ]
+}

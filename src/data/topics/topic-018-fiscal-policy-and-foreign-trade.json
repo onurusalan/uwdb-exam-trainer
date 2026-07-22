@@ -1,0 +1,165 @@
+{
+  "id": 18,
+  "slug": "fiscal-policy-and-foreign-trade",
+  "title": "Fiscal Policy and Foreign Trade",
+  "section": "Macroeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou already know aggregate demand: AD = C + I + G + NX (Topic 5). Fiscal policy is simply the government deliberately changing G (spending) or taxes to move AD in the direction it wants.\n\nThere are two directions:\n\n- Expansionary fiscal policy: increase government spending or cut taxes, to boost aggregate demand — used to fight a recession.\n- Contractionary fiscal policy: decrease government spending or raise taxes, to reduce aggregate demand — used to cool down an overheating economy or fight inflation.\n\nBut there's a twist. A single dollar of extra government spending doesn't just add one dollar to the economy — it can add more than that, because it gets re-spent again and again as it moves through the economy. This ripple effect is called the multiplier.\n\nNow bring in foreign trade — the NX (net exports) part of aggregate demand.\n\nGovernments can also influence trade directly, using:\n\n- Tariffs: taxes on imported goods, making them more expensive.\n- Trade policy more broadly: agreements, quotas, and rules that affect how easily goods flow between countries.\n\nBoth fiscal policy and trade policy are tools governments use to manage the same aggregate demand equation from a different angle.",
+  "realLifeExample": "Picture a recession hitting a country hard.\n\nThe government responds with expansionary fiscal policy: it increases spending on infrastructure projects and cuts income tax.\n\nWorkers hired for the infrastructure projects spend their wages at local shops. Those shop owners then spend some of that money too, hiring more staff. The original spending ripples through the economy — that's the multiplier effect in action, and it's why the initial boost to GDP ends up bigger than the government's original spending increase.",
+  "whyItMatters": "Keep this in mind:\n\nFiscal policy is one of the two main tools governments have to manage the whole economy (the other is monetary policy, covered in the next topic).\n\n- Government Spending and Revenue? Fiscal policy is that same G and tax system, used deliberately as a policy tool.\n- Interest Rates and Monetary Transmission (next topic)? Is the alternative way of managing aggregate demand.\n- Later Monetary and Fiscal Policy topic? Compares and combines both tools in depth.\n\nExpect exam questions distinguishing expansionary from contractionary policy, and explaining the multiplier effect.",
+  "vocabulary": [
+    {
+      "term": "Fiscal Policy",
+      "turkish": "Maliye Politikası",
+      "definition": "The use of government spending and taxation to influence aggregate demand and the overall economy.",
+      "example": "The government used fiscal policy to boost spending during the downturn."
+    },
+    {
+      "term": "Expansionary Fiscal Policy",
+      "turkish": "Genişletici Maliye Politikası",
+      "definition": "An increase in government spending or a decrease in taxes intended to raise aggregate demand.",
+      "example": "Expansionary fiscal policy helped pull the economy out of recession."
+    },
+    {
+      "term": "Contractionary Fiscal Policy",
+      "turkish": "Daraltıcı Maliye Politikası",
+      "definition": "A decrease in government spending or an increase in taxes intended to reduce aggregate demand.",
+      "example": "Contractionary fiscal policy was used to cool down an overheating economy."
+    },
+    {
+      "term": "Multiplier Effect",
+      "turkish": "Çarpan Etkisi",
+      "definition": "The process by which an initial change in spending leads to a larger overall change in national income, as money is re-spent through the economy.",
+      "example": "The multiplier effect meant $1 billion in extra spending raised GDP by more than $1 billion."
+    },
+    {
+      "term": "Tariff",
+      "turkish": "Gümrük Tarifesi",
+      "definition": "A tax imposed on imported goods, making them more expensive relative to domestic goods.",
+      "example": "A new tariff on imported steel raised prices for domestic manufacturers using steel."
+    },
+    {
+      "term": "Trade Policy",
+      "turkish": "Ticaret Politikası",
+      "definition": "Government rules, agreements, tariffs, and quotas that affect trade between countries.",
+      "example": "Trade policy changes made it easier to export goods to neighbouring countries."
+    },
+    {
+      "term": "Foreign Trade",
+      "turkish": "Dış Ticaret",
+      "definition": "The exchange of goods and services between countries, recorded as exports and imports.",
+      "example": "Foreign trade accounted for a large share of the small country's GDP."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Fiscal policy directly shifts aggregate demand",
+      "explanation": "Because government spending (G) is a direct component of AD = C + I + G + NX, and taxes affect disposable income and therefore consumption (C), fiscal policy changes act directly on aggregate demand, unlike some other policy tools that work more indirectly."
+    },
+    {
+      "concept": "The multiplier makes fiscal policy more powerful",
+      "explanation": "An initial injection of spending is re-spent multiple times as it circulates through the economy (one person's spending is another person's income), so the eventual total change in GDP can be larger than the initial change in spending — this ratio is captured by the multiplier."
+    },
+    {
+      "concept": "Trade policy affects net exports",
+      "explanation": "Tariffs and other trade restrictions raise the price of imports, which can reduce imports and support net exports (NX), while trade agreements that lower barriers tend to increase both imports and exports."
+    }
+  ],
+  "formalDefinition": "Fiscal policy is the deliberate use of government spending and taxation to influence aggregate demand, applied as expansionary policy (increased spending or reduced taxes) to stimulate the economy or contractionary policy (reduced spending or increased taxes) to restrain it, with its total impact on output amplified by the multiplier effect, while trade policy tools such as tariffs directly affect the net exports component of aggregate demand.",
+  "goldenSentences": [
+    "Fiscal policy uses government spending and taxation to influence aggregate demand.",
+    "Expansionary fiscal policy increases spending or cuts taxes to boost the economy.",
+    "Contractionary fiscal policy decreases spending or raises taxes to cool the economy.",
+    "The multiplier effect means an initial spending change leads to a larger total change in GDP.",
+    "A tariff is a tax on imports that raises their price relative to domestic goods."
+  ],
+  "quickSummary": "Fiscal policy is the deliberate use of government spending and taxes to manage aggregate demand — expansionary policy to fight recessions, contractionary policy to fight overheating or inflation. Its impact is magnified by the multiplier effect, as spending circulates through the economy. Trade policy tools like tariffs work alongside fiscal policy by directly affecting net exports.",
+  "memoryBox": [
+    "Expansionary = more G / less tax → boost AD.",
+    "Contractionary = less G / more tax → reduce AD.",
+    "Multiplier = initial spending re-spent → bigger total effect.",
+    "Tariff = tax on imports.",
+    "Trade policy affects NX directly."
+  ],
+  "commonMistakes": [
+    "Confusing expansionary and contractionary fiscal policy — expansionary boosts AD (more spending/less tax), contractionary reduces it (less spending/more tax).",
+    "Thinking the multiplier effect means the government's spending increase and the total GDP increase are always equal — the multiplier usually makes the total effect larger.",
+    "Assuming tariffs only affect foreign countries — they also raise costs for domestic firms and consumers who rely on imported goods."
+  ],
+  "examFacts": [
+    "The multiplier is larger when people spend a higher proportion of each extra unit of income (a higher marginal propensity to consume).",
+    "Fiscal policy decisions (spending, taxation) are typically made by the government/parliament, unlike monetary policy which is usually set by the central bank.",
+    "Tariffs can raise government revenue in addition to protecting domestic industries from foreign competition."
+  ],
+  "formulas": [
+    {
+      "name": "Simple Spending Multiplier",
+      "formula": "Multiplier = 1 ÷ (1 − Marginal Propensity to Consume)",
+      "explanation": "This shows how much total output changes for a given initial change in spending; a higher marginal propensity to consume (share of extra income spent rather than saved) produces a larger multiplier."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of expansionary fiscal policy?",
+      "options": [
+        "Raising income tax rates",
+        "Cutting government spending on infrastructure",
+        "Cutting income tax rates",
+        "Raising interest rates"
+      ],
+      "correctAnswer": "Cutting income tax rates",
+      "explanation": "Cutting taxes leaves households and firms with more disposable income, increasing consumption and aggregate demand, which is the goal of expansionary fiscal policy."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What does the multiplier effect describe?",
+      "options": [
+        "Taxes always equal government spending",
+        "An initial change in spending leads to a larger overall change in national income",
+        "Imports always equal exports",
+        "Interest rates set the exchange rate"
+      ],
+      "correctAnswer": "An initial change in spending leads to a larger overall change in national income",
+      "explanation": "The multiplier effect captures how an initial injection of spending circulates through the economy, being re-spent multiple times, leading to a larger total change in GDP."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "A tariff is a tax placed on goods a country exports to other countries.",
+      "correctAnswer": false,
+      "explanation": "A tariff is a tax on imported goods, not exported goods — it makes foreign goods more expensive relative to domestically produced goods."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define contractionary fiscal policy.",
+      "sampleAnswer": "Contractionary fiscal policy is a decrease in government spending or an increase in taxes, used to reduce aggregate demand and cool down an overheating economy.",
+      "keywords": ["decrease spending", "increase taxes", "reduce aggregate demand", "cool"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "An economy is growing very quickly and inflation is rising sharply. The government decides to raise taxes and cut spending on some public projects.",
+      "question": "What type of fiscal policy is the government using, and what is its likely goal?",
+      "options": [
+        "Expansionary fiscal policy, to boost growth further",
+        "Contractionary fiscal policy, to reduce aggregate demand and control inflation",
+        "Trade policy, to reduce imports",
+        "Monetary policy, to lower interest rates"
+      ],
+      "correctAnswer": "Contractionary fiscal policy, to reduce aggregate demand and control inflation",
+      "explanation": "Raising taxes and cutting spending are both contractionary fiscal policy tools, used here to slow down aggregate demand and bring rising inflation under control."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why an initial increase in government spending can lead to a total increase in GDP that is larger than the original amount spent.",
+      "sampleAnswer": "When the government spends an extra amount, that money becomes income for the people and firms who receive it, such as construction workers on a new project. Those workers then spend part of their new income on other goods and services, which becomes income for other people, who in turn spend part of their new income again. This repeated re-spending, known as the multiplier effect, means the total increase in national income ends up larger than the government's original spending increase.",
+      "keywords": ["re-spent", "income", "multiplier", "larger than", "circulates"]
+    }
+  ]
+}

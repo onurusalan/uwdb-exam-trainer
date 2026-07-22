@@ -1,0 +1,149 @@
+{
+  "id": 36,
+  "slug": "planning-and-control",
+  "title": "Planning and Control",
+  "section": "Management",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nPlanning (Easy topic) sets the direction. Controlling (from POLC) checks whether the organization actually got there. This topic shows exactly how the two connect into one continuous cycle.\n\nThe control process itself has a clear, repeatable sequence:\n\n- Set standards: define what 'good performance' looks like, usually based on the original plan's SMART goals.\n- Measure actual performance: gather real data on what actually happened.\n- Compare performance to standards: identify any gap between the plan and reality.\n- Take corrective action: fix the gap, either by changing how work is done, or — sometimes — by revising the original plan itself.\n\nControl systems also come in different timing types:\n\n- Feedforward control: checks and prevents problems before they happen (e.g. inspecting raw materials before production starts).\n- Concurrent control: monitors and adjusts while work is happening (e.g. a supervisor watching a live production line).\n- Feedback control: reviews results after work is finished (e.g. a quarterly performance report).\n\nGood organizations don't rely on just one type — they combine all three to catch problems early, during, and after the fact.",
+  "realLifeExample": "Picture an airline's baggage handling process.\n\nFeedforward control: bags are weighed and screened for hazardous materials before they're ever loaded.\nConcurrent control: staff monitor loading in real time, correcting any mistakes as they happen.\nFeedback control: after each flight, the airline reviews how many bags were mishandled or delayed, and uses that data to adjust procedures going forward.\n\nTogether, these three layers of control catch different types of problems at different stages, rather than relying on just one check at the end.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic completes the loop between Planning and the 'controlling' function first introduced in Introduction to Management (Easy topic).\n\n- Planning (Easy topic)? Supplies the SMART goals that control systems measure performance against.\n- Operations Management (Medium topic)? Quality management and inventory management are direct applications of control systems.\n- Decision Making (Medium topic)? Corrective action is really a decision-making process triggered by a performance gap.\n\nExpect exam questions asking you to sequence the control process steps, or to classify a control method as feedforward, concurrent, or feedback.",
+  "vocabulary": [
+    {
+      "term": "Control Process",
+      "turkish": "Kontrol Süreci",
+      "definition": "The sequence of setting standards, measuring performance, comparing results, and taking corrective action.",
+      "example": "The control process revealed that production had fallen behind schedule."
+    },
+    {
+      "term": "Standards",
+      "turkish": "Standartlar",
+      "definition": "The expected or target level of performance against which actual results are measured.",
+      "example": "The quality standards required less than 1% of products to be defective."
+    },
+    {
+      "term": "Corrective Action",
+      "turkish": "Düzeltici Eylem",
+      "definition": "Steps taken to close the gap between actual performance and the standard, or to revise the standard itself.",
+      "example": "Corrective action included retraining staff after performance fell below standard."
+    },
+    {
+      "term": "Feedforward Control",
+      "turkish": "İleri Beslemeli Kontrol",
+      "definition": "Control that prevents problems before they occur, by checking inputs or plans in advance.",
+      "example": "Feedforward control involved inspecting raw materials before they entered production."
+    },
+    {
+      "term": "Concurrent Control",
+      "turkish": "Eşzamanlı Kontrol",
+      "definition": "Control that monitors and adjusts activities while they are happening.",
+      "example": "Concurrent control allowed the supervisor to fix errors on the production line in real time."
+    },
+    {
+      "term": "Feedback Control",
+      "turkish": "Geri Beslemeli Kontrol",
+      "definition": "Control that evaluates results after an activity is completed, using the information to improve future performance.",
+      "example": "Feedback control used quarterly sales reports to adjust next year's targets."
+    },
+    {
+      "term": "Performance Gap",
+      "turkish": "Performans Açığı",
+      "definition": "The difference between actual performance and the standard or target that was set.",
+      "example": "A large performance gap triggered an urgent review of the department's processes."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The four-step control process",
+      "explanation": "Control follows a repeatable cycle: standards are set (usually from the original plan), actual performance is measured, the two are compared to reveal any performance gap, and corrective action is taken — either adjusting operations to meet the standard, or revising the standard if it was unrealistic."
+    },
+    {
+      "concept": "Three timings of control",
+      "explanation": "Feedforward control acts before work begins to prevent problems, concurrent control acts during the work to catch issues immediately, and feedback control acts after the work is finished to inform future planning — well-designed systems combine all three rather than relying on just one."
+    },
+    {
+      "concept": "Control feeds back into planning",
+      "explanation": "The information generated by feedback control does not just sit in a report — it feeds directly back into the next round of planning, closing the loop between Planning and Controlling first introduced in the POLC model."
+    }
+  ],
+  "formalDefinition": "Planning and control together form a continuous management cycle in which standards derived from organizational plans are used to measure and evaluate actual performance, with any performance gap addressed through corrective action, implemented through feedforward controls that prevent problems before they arise, concurrent controls that adjust activities as they occur, and feedback controls that evaluate completed results to inform future planning.",
+  "goldenSentences": [
+    "The control process is: set standards, measure performance, compare, take corrective action.",
+    "Feedforward control prevents problems before they happen.",
+    "Concurrent control monitors and adjusts activities as they happen.",
+    "Feedback control evaluates results after the work is completed.",
+    "Corrective action can mean changing performance or changing the standard itself."
+  ],
+  "quickSummary": "Planning sets goals, and control checks whether they were achieved through a four-step process: setting standards, measuring performance, comparing results to standards, and taking corrective action. Control operates at three points in time — feedforward (before), concurrent (during), and feedback (after) — and the information from feedback control loops directly back into future planning.",
+  "memoryBox": [
+    "Control process: Standards → Measure → Compare → Correct.",
+    "Feedforward = before (prevent).",
+    "Concurrent = during (adjust live).",
+    "Feedback = after (review and learn).",
+    "Feedback loops back into new planning."
+  ],
+  "commonMistakes": [
+    "Assuming corrective action always means fixing performance — sometimes the standard itself was unrealistic and needs to be revised instead.",
+    "Mixing up the three timing types of control — remember: feedforward is before, concurrent is during, feedback is after.",
+    "Treating planning and control as separate, unrelated functions — they form one continuous cycle, with control results feeding back into future plans."
+  ],
+  "examFacts": [
+    "Feedback control is the most common type discussed in basic management courses, but exam questions increasingly test all three timing types.",
+    "A performance gap does not automatically mean poor performance — it could also reveal that the original standard was set too high or too low.",
+    "The four-step control process (standards, measurement, comparison, corrective action) is a frequently tested sequence — make sure you can list it in order."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which type of control checks and prevents problems before an activity begins?",
+      "options": ["Feedback control", "Concurrent control", "Feedforward control", "Corrective control"],
+      "correctAnswer": "Feedforward control",
+      "explanation": "Feedforward control acts in advance, checking inputs or plans to prevent problems before an activity even starts."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the correct order of the control process?",
+      "options": [
+        "Measure performance, set standards, compare, correct",
+        "Set standards, measure performance, compare, take corrective action",
+        "Compare, correct, set standards, measure performance",
+        "Take corrective action, set standards, compare, measure performance"
+      ],
+      "correctAnswer": "Set standards, measure performance, compare, take corrective action",
+      "explanation": "The control process begins with setting standards (usually from the plan), then measuring actual performance, comparing the two, and finally taking corrective action if needed."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Corrective action can involve revising the original standard, not just changing performance.",
+      "correctAnswer": true,
+      "explanation": "If a performance gap reveals that the original standard was unrealistic, corrective action can involve adjusting the standard itself, rather than only trying to change performance to meet it."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define concurrent control.",
+      "sampleAnswer": "Concurrent control is control that monitors and adjusts activities while they are happening, rather than before or after.",
+      "keywords": ["monitors", "adjusts", "while happening", "during"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A restaurant manager reviews last month's customer satisfaction scores and decides to change the staff training program based on the recurring complaints identified in the report.",
+      "question": "What type of control does reviewing last month's report best represent?",
+      "options": ["Feedforward control", "Concurrent control", "Feedback control", "No control at all"],
+      "correctAnswer": "Feedback control",
+      "explanation": "Reviewing completed results (last month's report) to inform future action is a clear example of feedback control, which evaluates performance after the fact."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how feedforward, concurrent, and feedback control work together to give a manager a more complete control system than relying on just one type.",
+      "sampleAnswer": "Feedforward control catches problems before an activity begins, such as inspecting raw materials for defects before production starts, preventing avoidable issues from ever entering the process. Concurrent control catches problems while work is happening, such as a supervisor correcting an error on a live production line, limiting the damage from issues that feedforward control missed. Feedback control evaluates results after the work is finished, revealing patterns and performance gaps that were not visible in the moment, and this information then feeds into future planning. Relying on only one of these would leave gaps: without feedforward, avoidable problems reach production; without concurrent control, in-progress issues go unnoticed; and without feedback, the organization cannot learn from completed results to improve its next plan.",
+      "keywords": ["feedforward before", "concurrent during", "feedback after", "complementary", "complete system"]
+    }
+  ]
+}

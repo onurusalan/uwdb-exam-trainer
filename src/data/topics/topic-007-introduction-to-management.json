@@ -1,0 +1,168 @@
+{
+  "id": 7,
+  "slug": "introduction-to-management",
+  "title": "Introduction to Management",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nAn organization is a group of people working together toward a common goal.\n\nBut a group of people, on its own, doesn't get anything done. Someone has to coordinate them.\n\nThat someone is a manager, and what a manager does is called management.\n\nManagement is usually broken down into four core jobs, remembered by the acronym POLC:\n\n- Planning: deciding what needs to be done.\n- Organizing: arranging resources and people to do it.\n- Leading: motivating and directing people while they do it.\n- Controlling: checking that it actually got done, and fixing it if not.\n\nGood managers are judged on two different things:\n\n- Efficiency: doing things with the least waste of resources.\n- Effectiveness: doing the right things that actually achieve the goal.\n\nYou can be efficient without being effective, and effective without being efficient — the best managers are both.",
+  "realLifeExample": "Picture a restaurant manager before a busy Saturday night.\n\nShe plans the menu and staffing for the evening (planning).\nShe assigns servers to sections and cooks to stations (organizing).\nShe motivates the team before the rush and handles a stressed-out waiter (leading).\nShe checks at the end of the night whether targets for sales and customer satisfaction were met (controlling).\n\nIf she does all four well, the restaurant runs smoothly and profitably — that is management in action.",
+  "whyItMatters": "Keep this in mind:\n\nPOLC is the skeleton for almost every later Management topic in this syllabus.\n\n- Planning gets its own dedicated topic later.\n- Organizational structures explain how 'organizing' is designed.\n- Leadership and motivation expand on 'leading'.\n\nLearn POLC now, and you will recognize it hiding inside nearly every later topic.",
+  "vocabulary": [
+    {
+      "term": "Management",
+      "turkish": "Yönetim",
+      "definition": "The process of planning, organizing, leading, and controlling resources to achieve organizational goals.",
+      "example": "Effective management helped the firm hit its yearly targets."
+    },
+    {
+      "term": "Manager",
+      "turkish": "Yönetici",
+      "definition": "A person responsible for planning, organizing, leading, and controlling the work of others.",
+      "example": "The new manager reorganized the sales team's schedule."
+    },
+    {
+      "term": "Organization",
+      "turkish": "Organizasyon (Kuruluş)",
+      "definition": "A group of people structured and working together to achieve common goals.",
+      "example": "A hospital is an organization focused on providing healthcare."
+    },
+    {
+      "term": "POLC",
+      "turkish": "POLC (Planlama, Organize Etme, Yönlendirme, Kontrol)",
+      "definition": "An acronym for the four core management functions: Planning, Organizing, Leading, and Controlling.",
+      "example": "Business students often use POLC to remember what managers actually do."
+    },
+    {
+      "term": "Planning",
+      "turkish": "Planlama",
+      "definition": "The management function of setting goals and deciding how to achieve them.",
+      "example": "Planning included setting a sales target for the next quarter."
+    },
+    {
+      "term": "Organizing",
+      "turkish": "Organize Etme",
+      "definition": "The management function of arranging people, tasks, and resources to carry out plans.",
+      "example": "Organizing involved assigning each team member a clear role."
+    },
+    {
+      "term": "Leading",
+      "turkish": "Yönlendirme (Liderlik)",
+      "definition": "The management function of motivating, directing, and influencing employees toward goals.",
+      "example": "Leading meant giving the team a pep talk before the big launch."
+    },
+    {
+      "term": "Controlling",
+      "turkish": "Kontrol",
+      "definition": "The management function of monitoring performance and correcting deviations from the plan.",
+      "example": "Controlling revealed that sales were below target, so the plan was adjusted."
+    },
+    {
+      "term": "Efficiency",
+      "turkish": "Verimlilik",
+      "definition": "Getting the most output from a given amount of input, or using the fewest resources for a given output.",
+      "example": "The new process improved efficiency by cutting waste."
+    },
+    {
+      "term": "Effectiveness",
+      "turkish": "Etkinlik",
+      "definition": "Achieving the right goals; doing the tasks that actually help the organization succeed.",
+      "example": "The campaign was effective because it achieved its sales target, even if it wasn't the cheapest option."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The four functions of management (POLC)",
+      "explanation": "Every manager's job can be broken into four functions: planning (setting goals), organizing (arranging resources), leading (motivating people), and controlling (checking progress and correcting course)."
+    },
+    {
+      "concept": "Efficiency vs effectiveness",
+      "explanation": "Efficiency asks 'are we using resources well?' while effectiveness asks 'are we achieving the right goals?' A firm can be efficient at doing the wrong thing, or effective while wasting resources — good management aims for both."
+    },
+    {
+      "concept": "Management applies everywhere",
+      "explanation": "Management is not limited to businesses. Hospitals, schools, charities, and government agencies all need planning, organizing, leading, and controlling to function well."
+    }
+  ],
+  "formalDefinition": "Management is the process of planning, organizing, leading, and controlling an organization's resources in order to achieve its goals both efficiently (with minimal waste of resources) and effectively (by accomplishing the right objectives).",
+  "goldenSentences": [
+    "Management has four core functions: planning, organizing, leading, and controlling.",
+    "Planning means deciding what needs to be done.",
+    "Organizing means arranging people and resources to do it.",
+    "Efficiency means doing things with minimal waste; effectiveness means doing the right things.",
+    "A good manager aims to be both efficient and effective."
+  ],
+  "quickSummary": "Management is the process of getting things done through people, broken into four functions: planning, organizing, leading, and controlling (POLC). Managers are evaluated on efficiency (using resources well) and effectiveness (achieving the right goals) — the best managers achieve both at once.",
+  "memoryBox": [
+    "POLC = Planning, Organizing, Leading, Controlling.",
+    "Planning = what to do.",
+    "Organizing = who does what, with what.",
+    "Leading = motivating people.",
+    "Controlling = checking and correcting.",
+    "Efficiency = minimal waste; Effectiveness = right goals."
+  ],
+  "commonMistakes": [
+    "Confusing efficiency and effectiveness — efficiency is about resource use, effectiveness is about achieving the right goal.",
+    "Thinking 'controlling' means being controlling over employees — it actually means monitoring performance against the plan.",
+    "Believing management only applies to for-profit businesses — non-profits, hospitals, and governments all need management too."
+  ],
+  "examFacts": [
+    "POLC is one of the most commonly tested acronyms in introductory management — memorize the order.",
+    "A classic exam trick is a scenario where a firm is 'efficient but not effective' (or vice versa) — read carefully to tell them apart.",
+    "Controlling includes comparing actual results to planned goals, which loops back into planning for the next cycle."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What does the 'O' in POLC stand for?",
+      "options": ["Optimizing", "Organizing", "Outsourcing", "Operating"],
+      "correctAnswer": "Organizing",
+      "explanation": "POLC stands for Planning, Organizing, Leading, and Controlling — the four core functions of management."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which term describes 'doing the right things to achieve organizational goals'?",
+      "options": ["Efficiency", "Effectiveness", "Controlling", "Planning"],
+      "correctAnswer": "Effectiveness",
+      "explanation": "Effectiveness is about achieving the correct goals, while efficiency is about using resources with minimal waste."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "A firm can be efficient without being effective.",
+      "correctAnswer": true,
+      "explanation": "A firm can use resources with very little waste (efficient) while still working toward the wrong goal (not effective), so the two are independent."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define the management function of 'controlling'.",
+      "sampleAnswer": "Controlling is the management function of monitoring performance, comparing it to the plan, and correcting any deviations.",
+      "keywords": ["monitoring", "performance", "compare", "plan", "correcting"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A factory manager cuts costs so aggressively that the product quality drops and customers stop buying. Costs per unit are the lowest they have ever been, but sales have collapsed.",
+      "question": "How would you best describe this manager's performance?",
+      "options": [
+        "Efficient and effective",
+        "Efficient but not effective",
+        "Effective but not efficient",
+        "Neither efficient nor effective"
+      ],
+      "correctAnswer": "Efficient but not effective",
+      "explanation": "The manager minimized resource waste (efficient) but failed to achieve the organization's real goal of profitable sales (not effective), showing that efficiency alone is not enough."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how the four functions of management (POLC) work together as a continuous cycle rather than a one-time sequence.",
+      "sampleAnswer": "Planning sets goals and a course of action, organizing arranges the people and resources needed to carry it out, and leading motivates people to execute the plan. Controlling then checks whether the results match the plan; if they don't, the information from controlling feeds back into a new round of planning, making POLC an ongoing cycle rather than a single straight line.",
+      "keywords": ["planning", "organizing", "leading", "controlling", "cycle", "feedback"]
+    }
+  ]
+}

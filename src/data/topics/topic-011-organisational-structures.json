@@ -1,0 +1,174 @@
+{
+  "id": 11,
+  "slug": "organisational-structures",
+  "title": "Organisational Structures",
+  "section": "Management",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nOnce a firm grows beyond a handful of people, someone has to decide who reports to whom, and who is responsible for what.\n\nThat decision is called organizational structure — the formal system of authority, responsibility, and reporting relationships inside a firm.\n\nTwo ideas sit at the heart of every structure:\n\n- Authority: the right to give orders and make decisions.\n- Responsibility: the obligation to carry out a task and be accountable for it.\n\nFirms arrange these in a hierarchy — a chain of command from top management down to frontline employees.\n\nBut there is more than one way to organize a hierarchy. Common structures include:\n\n- Functional structure: grouped by department (marketing, finance, production).\n- Divisional structure: grouped by product, region, or customer group.\n- Matrix structure: employees report to two managers at once (e.g. a functional manager and a project manager).\n\nStructures also differ in shape:\n\n- Tall structure: many layers of management, narrow spans of control.\n- Flat structure: few layers of management, wide spans of control.\n\nAnd in how decisions are made:\n\n- Centralization: decisions made mainly at the top.\n- Decentralization: decision-making authority spread to lower levels.",
+  "realLifeExample": "Picture a growing tech startup.\n\nAt first, everyone reports directly to the founder — a very flat, centralized structure.\n\nAs it grows, the founder creates departments: marketing, engineering, sales — a functional structure appears.\n\nWhen the company expands into three countries, it creates separate regional divisions, each with its own marketing and sales teams — now it has shifted toward a divisional structure.\n\nFor a big cross-country project, a project manager is appointed who works with staff who still report to their regional managers too — a matrix structure emerges just for that project.",
+  "whyItMatters": "Keep this in mind:\n\nOrganizational structure is 'organizing' — the second function in POLC — expanded into detail.\n\n- Organization as a System (a later topic)? Builds on how structure connects the parts of a firm.\n- Decision Making? Is heavily shaped by whether a firm is centralized or decentralized.\n- Leadership and culture? Both operate differently depending on whether a structure is tall or flat.\n\nExam questions often present a company scenario and ask you to identify its structure type.",
+  "vocabulary": [
+    {
+      "term": "Organizational Structure",
+      "turkish": "Organizasyon Yapısı",
+      "definition": "The formal system of authority, responsibility, and reporting relationships within an organization.",
+      "example": "The firm changed its organizational structure to support faster decision-making."
+    },
+    {
+      "term": "Authority",
+      "turkish": "Yetki",
+      "definition": "The formal right to give instructions, make decisions, and allocate resources.",
+      "example": "The department head has the authority to approve budgets."
+    },
+    {
+      "term": "Responsibility",
+      "turkish": "Sorumluluk",
+      "definition": "The obligation to carry out assigned duties and be accountable for the results.",
+      "example": "Each team leader has responsibility for their team's performance."
+    },
+    {
+      "term": "Hierarchy",
+      "turkish": "Hiyerarşi",
+      "definition": "The ranked levels of authority within an organization, from top management down to frontline staff.",
+      "example": "The company's hierarchy has five levels, from CEO to shop floor worker."
+    },
+    {
+      "term": "Functional Structure",
+      "turkish": "Fonksiyonel Yapı",
+      "definition": "An organizational structure that groups employees by specialized function, such as marketing, finance, or production.",
+      "example": "The firm uses a functional structure with separate marketing and finance departments."
+    },
+    {
+      "term": "Divisional Structure",
+      "turkish": "Bölümsel Yapı",
+      "definition": "An organizational structure that groups employees by product, geographic region, or customer type.",
+      "example": "The company's divisional structure has separate divisions for Europe, Asia, and the Americas."
+    },
+    {
+      "term": "Matrix Structure",
+      "turkish": "Matris Yapı",
+      "definition": "An organizational structure in which employees report to two managers at once, such as a functional manager and a project manager.",
+      "example": "In the matrix structure, the engineer reported to both the engineering manager and the project manager."
+    },
+    {
+      "term": "Flat Structure",
+      "turkish": "Yalın (Basık) Yapı",
+      "definition": "An organizational structure with few management levels and wide spans of control.",
+      "example": "The startup kept a flat structure, with most staff reporting directly to the founder."
+    },
+    {
+      "term": "Tall Structure",
+      "turkish": "Dik (Uzun) Yapı",
+      "definition": "An organizational structure with many management levels and narrow spans of control.",
+      "example": "The large corporation had a tall structure with seven layers of management."
+    },
+    {
+      "term": "Centralization",
+      "turkish": "Merkezileşme",
+      "definition": "The concentration of decision-making authority at the top levels of an organization.",
+      "example": "High centralization meant only head office could approve new hires."
+    },
+    {
+      "term": "Decentralization",
+      "turkish": "Ademi Merkeziyetçilik",
+      "definition": "The distribution of decision-making authority to lower levels of an organization.",
+      "example": "Decentralization allowed regional managers to make pricing decisions locally."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Authority must match responsibility",
+      "explanation": "For an organization to function well, employees who are given responsibility for a task should also be given the authority needed to carry it out; otherwise they are accountable for outcomes they cannot fully control."
+    },
+    {
+      "concept": "Functional vs divisional vs matrix",
+      "explanation": "Functional structures group people by specialty (efficient, but can create silos), divisional structures group people by product or region (flexible, but can duplicate resources), and matrix structures combine both dimensions at once (flexible, but can create conflicting reporting lines)."
+    },
+    {
+      "concept": "Tall vs flat, centralized vs decentralized",
+      "explanation": "Tall structures have many management layers and narrow spans of control, often paired with centralization; flat structures have fewer layers and wider spans of control, often paired with decentralization — though these pairings are common tendencies, not fixed rules."
+    }
+  ],
+  "formalDefinition": "Organizational structure is the formal arrangement of authority, responsibility, and reporting relationships within an organization, commonly represented as a hierarchy, and categorized by grouping method (functional, divisional, or matrix), shape (tall or flat), and the degree to which decision-making is concentrated at the top (centralization) or distributed to lower levels (decentralization).",
+  "goldenSentences": [
+    "Authority is the right to make decisions; responsibility is the obligation to carry out tasks.",
+    "A functional structure groups employees by specialization; a divisional structure groups them by product or region.",
+    "In a matrix structure, employees report to two managers at once.",
+    "Tall structures have many management layers; flat structures have few.",
+    "Centralization concentrates decisions at the top; decentralization spreads them to lower levels."
+  ],
+  "quickSummary": "Organizational structure defines authority, responsibility, and reporting lines within a firm. Structures can be functional (by specialty), divisional (by product or region), or matrix (reporting to two managers). They can also be tall (many layers) or flat (few layers), and centralized (top-level decisions) or decentralized (decisions spread to lower levels).",
+  "memoryBox": [
+    "Authority = right to decide; Responsibility = duty to deliver.",
+    "Functional = by department.",
+    "Divisional = by product/region.",
+    "Matrix = two bosses at once.",
+    "Tall = many layers; Flat = few layers.",
+    "Centralized = top decides; Decentralized = spread out."
+  ],
+  "commonMistakes": [
+    "Confusing functional and divisional structures — functional groups by specialty (e.g. all marketing together), divisional groups by output (e.g. all Europe staff together, across specialties).",
+    "Assuming a matrix structure means no clear authority at all — it means dual reporting lines, not an absence of structure.",
+    "Mixing up centralization/decentralization with tall/flat — they are related tendencies but describe different things (decision location vs number of management layers)."
+  ],
+  "examFacts": [
+    "A matrix structure is often used specifically for cross-departmental projects, not as the permanent structure for an entire firm.",
+    "Span of control refers to how many subordinates report directly to one manager — narrow spans create taller structures, wide spans create flatter ones.",
+    "Exam questions often describe a company and ask you to name its structure type and evaluate one advantage and one disadvantage."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "In which structure do employees typically report to two managers at once?",
+      "options": ["Functional structure", "Divisional structure", "Matrix structure", "Flat structure"],
+      "correctAnswer": "Matrix structure",
+      "explanation": "A matrix structure creates dual reporting lines, commonly a functional manager and a project or product manager."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What best describes a 'flat' organizational structure?",
+      "options": [
+        "Many layers of management and narrow spans of control",
+        "Few layers of management and wide spans of control",
+        "Decisions made only by top management",
+        "Employees grouped only by product line"
+      ],
+      "correctAnswer": "Few layers of management and wide spans of control",
+      "explanation": "A flat structure has fewer management layers, meaning each manager typically supervises more subordinates (a wider span of control)."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Centralization means decision-making authority is spread out to lower levels of the organization.",
+      "correctAnswer": false,
+      "explanation": "Centralization means the opposite: decision-making authority is concentrated at the top of the organization. Decentralization spreads it to lower levels."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a divisional organizational structure.",
+      "sampleAnswer": "A divisional structure groups employees by product, geographic region, or customer type, rather than by specialized function.",
+      "keywords": ["groups", "product", "region", "customer"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A global company organizes its staff into three separate units: Europe, Asia, and the Americas. Each unit has its own marketing, finance, and sales teams.",
+      "question": "What type of organizational structure does this company use?",
+      "options": ["Functional structure", "Divisional structure", "Flat structure", "Centralized structure"],
+      "correctAnswer": "Divisional structure",
+      "explanation": "Grouping staff by geographic region, with each region having its own full set of functions, is a classic example of a divisional structure."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why authority and responsibility need to be matched when designing an organizational structure.",
+      "sampleAnswer": "Responsibility means being accountable for completing a task, while authority is the power to make the decisions and use the resources needed to complete it. If an employee is given responsibility for an outcome without the matching authority to control the resources or decisions involved, they cannot be fairly held accountable, and the task is likely to fail or create conflict within the structure.",
+      "keywords": ["authority", "responsibility", "accountable", "match", "decisions"]
+    }
+  ]
+}

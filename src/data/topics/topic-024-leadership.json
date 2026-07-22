@@ -1,0 +1,150 @@
+{
+  "id": 24,
+  "slug": "leadership",
+  "title": "Leadership",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nManagement and leadership sound similar, but they're not quite the same thing.\n\nManagement is about planning, organizing, and controlling to keep things running smoothly. Leadership is about influencing and inspiring people to want to follow — even without formal authority.\n\nOver time, thinkers have tried to explain what makes someone a good leader, and the theories have evolved:\n\n- Trait theories: early theories claiming leaders are simply born with certain fixed traits (like confidence or intelligence).\n- Behavioural theories: shifted focus to what leaders actually DO — such as being task-oriented (focused on getting the job done) versus people-oriented (focused on relationships and morale).\n- Situational leadership: argues there's no single 'best' style — the right leadership style depends on the situation, especially how ready or capable the followers are.\n\nA more modern distinction separates leadership into two broad styles:\n\n- Transactional leadership: leading through clear exchanges — rewards for good performance, penalties for poor performance.\n- Transformational leadership: leading by inspiring a shared vision, motivating people to go beyond their own self-interest for a bigger goal.\n\nMost real leaders blend elements of several of these approaches, adapting to their team and situation.",
+  "realLifeExample": "Picture two managers running similar sales teams.\n\nManager A sets clear monthly targets, pays a bonus for hitting them, and gives a warning for missing them — a transactional style, based on clear exchanges.\n\nManager B paints a compelling vision of how the team's work changes customers' lives, personally mentors struggling members, and inspires people to put in extra effort out of genuine belief in the mission — a transformational style.\n\nBoth can be effective leaders — they are just using very different tools to influence their teams.",
+  "whyItMatters": "Keep this in mind:\n\nLeadership sits right next to Motivation (the next topic) as one of the most heavily tested Management themes.\n\n- Organisational Culture (previous topic)? Leaders play a huge role in shaping and reinforcing culture.\n- Motivation (next topic)? Leadership style directly affects how motivated employees feel.\n- Human Resource Management, later? Builds on leadership when discussing performance management.\n\nExpect exam questions asking you to distinguish trait, behavioural, and situational theories, or transactional versus transformational leadership.",
+  "vocabulary": [
+    {
+      "term": "Leadership",
+      "turkish": "Liderlik",
+      "definition": "The ability to influence and inspire others toward achieving a shared goal.",
+      "example": "Strong leadership helped the team stay motivated during a difficult project."
+    },
+    {
+      "term": "Trait Theory",
+      "turkish": "Özellik Teorisi",
+      "definition": "An early theory of leadership suggesting that effective leaders possess certain fixed personal characteristics.",
+      "example": "Trait theory suggested confidence and intelligence were key leadership traits."
+    },
+    {
+      "term": "Behavioural Theory",
+      "turkish": "Davranışsal Teori",
+      "definition": "A theory of leadership focused on what leaders actually do, such as being task-oriented or people-oriented.",
+      "example": "Behavioural theory studied how leaders balanced attention to tasks and to relationships."
+    },
+    {
+      "term": "Situational Leadership",
+      "turkish": "Durumsal Liderlik",
+      "definition": "A theory suggesting the most effective leadership style depends on the situation, particularly the readiness of followers.",
+      "example": "Situational leadership meant the manager gave close guidance to new hires but more autonomy to experienced staff."
+    },
+    {
+      "term": "Transactional Leadership",
+      "turkish": "Transaksiyonel Liderlik",
+      "definition": "A leadership style based on clear exchanges of rewards for good performance and penalties for poor performance.",
+      "example": "Transactional leadership used sales bonuses to reward employees who hit their targets."
+    },
+    {
+      "term": "Transformational Leadership",
+      "turkish": "Dönüşümsel Liderlik",
+      "definition": "A leadership style that inspires followers with a shared vision, motivating them beyond their immediate self-interest.",
+      "example": "Transformational leadership inspired the team to embrace a bold new company mission."
+    },
+    {
+      "term": "Task-Oriented",
+      "turkish": "Göreve Odaklı",
+      "definition": "A leadership focus on completing tasks and achieving goals efficiently.",
+      "example": "The task-oriented manager focused mainly on meeting the project deadline."
+    },
+    {
+      "term": "People-Oriented",
+      "turkish": "İnsana Odaklı",
+      "definition": "A leadership focus on building relationships, morale, and employee wellbeing.",
+      "example": "The people-oriented manager spent time checking in on team members' wellbeing."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Leadership vs management",
+      "explanation": "Management focuses on planning, organizing, and controlling to maintain stability and efficiency, while leadership focuses on inspiring and influencing people, often to drive change — the two overlap but are conceptually distinct skills."
+    },
+    {
+      "concept": "The evolution of leadership theory",
+      "explanation": "Leadership theory evolved from trait theory (leaders are born with fixed traits) to behavioural theory (leadership is about learnable behaviours, like task- vs people-orientation) to situational leadership (the best style depends on the context and the followers' readiness)."
+    },
+    {
+      "concept": "Transactional vs transformational leadership",
+      "explanation": "Transactional leadership motivates through clear rewards and penalties tied to performance, working well for routine, stable situations. Transformational leadership motivates through vision and inspiration, often more effective for driving change or innovation."
+    }
+  ],
+  "formalDefinition": "Leadership is the process of influencing and inspiring individuals or groups toward achieving a shared goal, studied historically through trait theory (fixed personal characteristics), behavioural theory (task- versus people-oriented behaviours), and situational leadership (style matched to the context and followers' readiness), and commonly categorised in modern practice as transactional (reward-and-penalty based) or transformational (vision-and-inspiration based).",
+  "goldenSentences": [
+    "Leadership is the ability to influence and inspire others toward a shared goal.",
+    "Trait theory claims leaders are born with fixed characteristics.",
+    "Behavioural theory focuses on what leaders actually do, such as task- or people-orientation.",
+    "Situational leadership argues the best style depends on the situation and the followers.",
+    "Transactional leadership uses rewards and penalties; transformational leadership uses vision and inspiration."
+  ],
+  "quickSummary": "Leadership is about influencing and inspiring people, distinct from management's focus on planning and control. Leadership theory evolved from trait theory (born leaders) to behavioural theory (task- vs people-oriented behaviours) to situational leadership (style depends on context). In modern practice, leadership is often described as transactional (rewards and penalties) or transformational (vision and inspiration).",
+  "memoryBox": [
+    "Leadership ≠ Management (influence vs planning/control).",
+    "Trait theory: leaders are born.",
+    "Behavioural theory: leadership is learnable behaviour.",
+    "Situational: best style depends on context.",
+    "Transactional = rewards/penalties; Transformational = vision/inspiration."
+  ],
+  "commonMistakes": [
+    "Treating leadership and management as identical — they overlap but are distinct: management is about planning and control, leadership is about influence and inspiration.",
+    "Assuming trait theory is still the dominant view — modern leadership theory has largely moved past the idea that leaders are simply 'born, not made'.",
+    "Assuming transformational leadership is always superior — transactional leadership can be very effective for stable, routine work environments."
+  ],
+  "examFacts": [
+    "The Ohio State and Michigan studies are commonly cited as the origin of the task-oriented vs people-oriented behavioural leadership distinction.",
+    "Situational leadership is often associated with Hersey and Blanchard, who linked leadership style to followers' readiness level.",
+    "Exam scenarios often describe a leader's actions and ask you to classify them as transactional or transformational."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which leadership theory claims that effective leaders are born with certain fixed characteristics?",
+      "options": ["Behavioural theory", "Trait theory", "Situational leadership", "Transformational leadership"],
+      "correctAnswer": "Trait theory",
+      "explanation": "Trait theory was an early approach suggesting effective leaders possess certain innate, fixed personal characteristics, such as confidence or intelligence."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "A leader who motivates the team by offering bonuses for good performance and penalties for poor performance is displaying which style?",
+      "options": ["Transformational leadership", "Transactional leadership", "Situational leadership", "Trait leadership"],
+      "correctAnswer": "Transactional leadership",
+      "explanation": "Transactional leadership is based on clear exchanges — rewarding good performance and penalizing poor performance — rather than inspiring through vision."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Situational leadership theory argues that there is one single leadership style that works best in every situation.",
+      "correctAnswer": false,
+      "explanation": "Situational leadership argues the opposite: the most effective leadership style depends on the situation and the readiness of the followers, not a single universal style."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define transformational leadership.",
+      "sampleAnswer": "Transformational leadership is a style that inspires followers with a shared vision, motivating them to go beyond their own immediate self-interest.",
+      "keywords": ["inspires", "vision", "motivates", "beyond self-interest"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A new CEO paints a compelling vision of transforming the company into an industry leader in sustainability, personally engages employees at all levels about the mission, and inspires many staff to volunteer extra effort on green initiatives without any bonus attached.",
+      "question": "Which leadership style does this CEO's approach best represent?",
+      "options": ["Trait leadership", "Transactional leadership", "Transformational leadership", "Bureaucratic leadership"],
+      "correctAnswer": "Transformational leadership",
+      "explanation": "Inspiring employees through a shared vision and motivating extra effort without direct rewards is the defining feature of transformational leadership."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain the key difference between transactional and transformational leadership, and describe a situation where each might be most effective.",
+      "sampleAnswer": "Transactional leadership motivates followers through clear exchanges of rewards for good performance and penalties for poor performance, which works well in stable, routine environments where tasks and expectations are well defined, such as a factory production line. Transformational leadership motivates followers by inspiring a shared vision and appealing to values beyond immediate self-interest, which tends to be more effective in situations requiring significant change or innovation, such as a company undergoing a major strategic transformation.",
+      "keywords": ["transactional", "rewards and penalties", "transformational", "vision", "different situations"]
+    }
+  ]
+}

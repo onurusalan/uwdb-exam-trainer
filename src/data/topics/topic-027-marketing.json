@@ -1,0 +1,167 @@
+{
+  "id": 27,
+  "slug": "marketing",
+  "title": "Marketing",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nA firm can make a fantastic product, but if nobody knows about it, wants it, or can find it, it won't sell. That's the gap marketing fills.\n\nMarketing starts with understanding the market itself:\n\n- Market segmentation: dividing a broad market into smaller groups of customers with similar needs (by age, income, location, lifestyle, etc.).\n- Targeting: choosing which segment(s) the firm will focus on serving.\n- Positioning: deciding how the firm wants its product to be perceived, relative to competitors, in the minds of that target segment.\n\nOnce a firm knows who it's targeting and how it wants to be seen, it designs its marketing mix — often summarised as the 4Ps:\n\n- Product: what is actually being sold, and its features.\n- Price: how much customers pay.\n- Place: where and how customers can access the product.\n- Promotion: how the firm communicates with and persuades customers.\n\nAll of this rests on marketing research — gathering information about customer needs and market conditions before making these decisions, rather than guessing.",
+  "realLifeExample": "Picture a company launching a new running shoe.\n\nMarketing research reveals that serious amateur runners want lightweight, durable shoes and are willing to pay a premium.\n\nSegmentation splits the running shoe market into casual joggers, serious amateurs, and professional athletes.\n\nTargeting focuses specifically on the serious amateur segment.\n\nPositioning aims the shoe at being seen as 'the smart choice for people who take their running seriously, without professional-athlete prices'.\n\nThe marketing mix follows: a durable, lightweight product, a premium (but not top-tier) price, sold through running specialty stores and online (place), and promoted through partnerships with running clubs and online reviews (promotion).",
+  "whyItMatters": "Keep this in mind:\n\nMarketing connects directly to almost every business decision a firm makes.\n\n- Consumer Choice and Demand Decisions? Marketing tries to actively shape and respond to the utility-maximising behaviour described there.\n- Elasticity? Pricing decisions inside the marketing mix depend heavily on a product's price elasticity of demand.\n- Later Entrepreneurship and Business Models topic? New businesses must define their target market and positioning from day one.\n\nExpect exam questions asking you to identify the 4Ps in a scenario, or to distinguish segmentation, targeting, and positioning.",
+  "vocabulary": [
+    {
+      "term": "Marketing",
+      "turkish": "Pazarlama",
+      "definition": "The set of activities involved in identifying, anticipating, and satisfying customer needs profitably.",
+      "example": "Marketing helped the firm understand exactly what its customers wanted."
+    },
+    {
+      "term": "Market Segmentation",
+      "turkish": "Pazar Bölümlendirme",
+      "definition": "Dividing a broad market into smaller groups of customers with similar needs or characteristics.",
+      "example": "Market segmentation split customers into groups based on age and income."
+    },
+    {
+      "term": "Targeting",
+      "turkish": "Hedefleme",
+      "definition": "Selecting which market segment or segments a firm will focus its efforts on serving.",
+      "example": "The firm's targeting strategy focused on young urban professionals."
+    },
+    {
+      "term": "Positioning",
+      "turkish": "Konumlandırma",
+      "definition": "Shaping how a product or brand is perceived in the minds of the target segment, relative to competitors.",
+      "example": "The brand's positioning emphasized affordability compared to premium competitors."
+    },
+    {
+      "term": "Marketing Mix (4Ps)",
+      "turkish": "Pazarlama Karması (4P)",
+      "definition": "The combination of Product, Price, Place, and Promotion decisions a firm uses to market its offering.",
+      "example": "The firm adjusted its marketing mix when entering a new country."
+    },
+    {
+      "term": "Product",
+      "turkish": "Ürün",
+      "definition": "The good, service, or feature set that a firm offers to satisfy customer needs.",
+      "example": "The product's key feature was its long battery life."
+    },
+    {
+      "term": "Price",
+      "turkish": "Fiyat",
+      "definition": "The amount customers are required to pay to obtain a product.",
+      "example": "The firm set a premium price to match its high-end positioning."
+    },
+    {
+      "term": "Place",
+      "turkish": "Dağıtım (Yer)",
+      "definition": "The channels and locations through which customers can access a product.",
+      "example": "The product was sold through both online stores and physical retail outlets."
+    },
+    {
+      "term": "Promotion",
+      "turkish": "Tutundurma",
+      "definition": "The communication activities a firm uses to inform and persuade customers about its product.",
+      "example": "A social media campaign was the main form of promotion for the new product."
+    },
+    {
+      "term": "Marketing Research",
+      "turkish": "Pazarlama Araştırması",
+      "definition": "The systematic gathering and analysis of information about customers and markets to inform marketing decisions.",
+      "example": "Marketing research revealed that customers preferred eco-friendly packaging."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "STP: Segmentation, Targeting, Positioning",
+      "explanation": "Segmentation divides the whole market into meaningful groups; targeting chooses which group(s) to serve; positioning decides how the firm wants to be perceived by that chosen group relative to competitors — together forming the strategic foundation before the marketing mix is designed."
+    },
+    {
+      "concept": "The 4Ps as a coordinated bundle",
+      "explanation": "Product, Price, Place, and Promotion decisions should be consistent with each other and with the firm's positioning — a premium-positioned product, for example, should typically combine high quality, a higher price, selective distribution, and prestige-focused promotion."
+    },
+    {
+      "concept": "Marketing research reduces guesswork",
+      "explanation": "Rather than guessing what customers want, firms use marketing research — surveys, focus groups, sales data analysis — to gather real evidence before making segmentation, targeting, positioning, and marketing mix decisions."
+    }
+  ],
+  "formalDefinition": "Marketing is the management function concerned with identifying and satisfying customer needs profitably, involving market segmentation (dividing the market into groups), targeting (selecting which groups to serve), and positioning (defining how the firm's offering should be perceived relative to competitors), implemented through a coordinated marketing mix of product, price, place, and promotion decisions, informed throughout by systematic marketing research.",
+  "goldenSentences": [
+    "Market segmentation divides a broad market into smaller groups with similar needs.",
+    "Targeting selects which segment or segments to serve.",
+    "Positioning shapes how a product is perceived relative to competitors.",
+    "The marketing mix consists of Product, Price, Place, and Promotion.",
+    "Marketing research gathers information to support marketing decisions."
+  ],
+  "quickSummary": "Marketing begins with segmentation (dividing the market), targeting (choosing which segments to serve), and positioning (deciding how to be perceived by that segment). These strategic choices then guide the marketing mix — Product, Price, Place, and Promotion — all informed by ongoing marketing research into customer needs and market conditions.",
+  "memoryBox": [
+    "STP: Segment → Target → Position.",
+    "4Ps: Product, Price, Place, Promotion.",
+    "Segmentation = divide the market.",
+    "Positioning = perception vs competitors.",
+    "Marketing research = evidence, not guessing."
+  ],
+  "commonMistakes": [
+    "Confusing segmentation with targeting — segmentation divides the whole market into groups; targeting is choosing which group(s) to actually focus on.",
+    "Listing only 3 of the 4Ps — all four (Product, Price, Place, Promotion) should be included and kept distinct from each other.",
+    "Treating positioning as just advertising — positioning is the overall perception the firm wants to create, which promotion supports but does not solely create."
+  ],
+  "examFacts": [
+    "The 4Ps framework is sometimes expanded to 7Ps in service marketing (adding People, Process, and Physical evidence), but 4Ps is the standard entry-level model.",
+    "Exam scenarios often describe a firm's actions and ask you to label each one as Product, Price, Place, or Promotion.",
+    "Segmentation variables commonly include demographic (age, income), geographic (location), and behavioural (usage patterns) factors."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the 4Ps refers to how and where customers can access a product?",
+      "options": ["Product", "Price", "Place", "Promotion"],
+      "correctAnswer": "Place",
+      "explanation": "Place refers to the distribution channels and locations through which customers can obtain a product, distinct from the product itself, its price, or its promotion."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the correct order of the STP process?",
+      "options": [
+        "Positioning, Targeting, Segmentation",
+        "Segmentation, Targeting, Positioning",
+        "Targeting, Segmentation, Positioning",
+        "Segmentation, Positioning, Targeting"
+      ],
+      "correctAnswer": "Segmentation, Targeting, Positioning",
+      "explanation": "The market is first divided into segments, then a segment (or segments) is chosen to target, and finally positioning defines how the firm wants to be perceived by that chosen segment."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Marketing research is only useful before a product is launched, not afterward.",
+      "correctAnswer": false,
+      "explanation": "Marketing research is an ongoing activity, used both before launch to inform initial decisions and afterward to track customer satisfaction, market changes, and competitor actions."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define market segmentation.",
+      "sampleAnswer": "Market segmentation is the process of dividing a broad market into smaller groups of customers with similar needs or characteristics.",
+      "keywords": ["dividing", "market", "groups", "similar needs"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A coffee brand identifies that busy young professionals value convenience and quality above price. It launches a premium instant coffee, prices it above standard instant coffee brands, sells it mainly through supermarkets and its own app, and promotes it through influencer partnerships emphasizing 'quality coffee in seconds'.",
+      "question": "Which part of the STP process does 'busy young professionals who value convenience and quality' represent?",
+      "options": ["The marketing mix", "The target segment", "The price", "The place"],
+      "correctAnswer": "The target segment",
+      "explanation": "Identifying and describing this specific group of customers the firm has chosen to focus on is the targeting stage of the STP process, which comes after segmentation and before positioning."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a firm's marketing mix decisions (the 4Ps) should be consistent with its chosen positioning.",
+      "sampleAnswer": "Positioning defines how a firm wants its product to be perceived by its target segment relative to competitors, such as 'premium and high quality' or 'affordable and reliable'. If the marketing mix contradicts this positioning — for example, a premium-positioned product sold at a very low price through discount retailers with no distinctive promotion — customers may become confused about what the brand actually represents, undermining the intended positioning. Consistency across product, price, place, and promotion reinforces a clear, credible position in customers' minds.",
+      "keywords": ["positioning", "consistent", "marketing mix", "perceived", "confusion"]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": 28,
+  "slug": "operations-management",
+  "title": "Operations Management",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nRemember the systems model — inputs, throughput, outputs? Operations management is the discipline devoted entirely to managing that middle part: throughput.\n\nIts job is to make sure inputs are transformed into outputs as efficiently and reliably as possible, while still meeting quality standards.\n\nA few core areas make up operations management:\n\n- Quality management: ensuring outputs consistently meet required standards, and reducing defects.\n- Inventory management: deciding how much stock (raw materials, work-in-progress, finished goods) to hold — enough to avoid running out, but not so much that money is tied up unnecessarily.\n- Supply chain management: coordinating the full network of suppliers, producers, and distributors needed to get a product from raw material to customer.\n\nGetting operations right is a balancing act: firms want low costs, high quality, and fast, reliable delivery — often all at the same time, even though improving one can sometimes make another harder to achieve.",
+  "realLifeExample": "Picture a smartphone manufacturer.\n\nQuality management involves testing every batch of phones for defects before they ship, to protect the brand's reputation.\n\nInventory management means holding just enough phone screens and batteries in the warehouse to keep production running smoothly, without overspending on excess stock sitting idle.\n\nSupply chain management coordinates dozens of component suppliers around the world, so that all the necessary parts arrive at the assembly factory at the right time.\n\nIf any one of these breaks down — a defective batch, running out of a key component, or a supplier delay — the whole operation can be disrupted.",
+  "whyItMatters": "Keep this in mind:\n\nOperations management is where many of this syllabus's ideas become very concrete, day-to-day decisions.\n\n- Organisation as a System? Operations management is essentially a deep dive into the 'throughput' stage of that model.\n- Costs and Supply? Efficient operations directly reduce a firm's average and marginal costs.\n- Later Entrepreneurship and Innovation topic? New business models often hinge on innovative approaches to operations, like just-in-time inventory.\n\nExpect exam questions asking you to identify quality, inventory, or supply chain issues in a business scenario.",
+  "vocabulary": [
+    {
+      "term": "Operations Management",
+      "turkish": "Operasyon Yönetimi",
+      "definition": "The management of the processes that transform inputs into outputs, aiming for efficiency, quality, and reliability.",
+      "example": "Operations management ensured the factory ran smoothly and met delivery deadlines."
+    },
+    {
+      "term": "Quality Management",
+      "turkish": "Kalite Yönetimi",
+      "definition": "The set of processes used to ensure products or services consistently meet required standards.",
+      "example": "Quality management reduced the number of defective products reaching customers."
+    },
+    {
+      "term": "Inventory Management",
+      "turkish": "Stok Yönetimi",
+      "definition": "The management of stock levels of raw materials, work-in-progress, and finished goods to balance availability and cost.",
+      "example": "Better inventory management reduced the amount of cash tied up in unsold stock."
+    },
+    {
+      "term": "Supply Chain Management",
+      "turkish": "Tedarik Zinciri Yönetimi",
+      "definition": "The coordination of the network of suppliers, producers, and distributors involved in delivering a product to the customer.",
+      "example": "Supply chain management ensured components arrived on time from multiple countries."
+    },
+    {
+      "term": "Efficiency (in operations)",
+      "turkish": "Verimlilik (Operasyonlarda)",
+      "definition": "Producing outputs using the minimum necessary inputs, time, and cost.",
+      "example": "Improving efficiency on the production line reduced the cost per unit."
+    },
+    {
+      "term": "Just-in-Time (JIT)",
+      "turkish": "Tam Zamanında Üretim",
+      "definition": "An inventory approach where materials arrive exactly when needed for production, minimising stock held.",
+      "example": "The car manufacturer used just-in-time delivery to reduce warehouse costs."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Operations management manages the 'throughput' stage",
+      "explanation": "Building directly on the systems view of an organization, operations management focuses specifically on how inputs are converted into outputs — the transformation process — aiming to do so efficiently and to a consistent standard of quality."
+    },
+    {
+      "concept": "The inventory trade-off",
+      "explanation": "Holding too little inventory risks running out of stock and disrupting production or sales; holding too much ties up money and storage space unnecessarily. Approaches like just-in-time aim to minimise inventory while still avoiding shortages, but require very reliable suppliers."
+    },
+    {
+      "concept": "Quality, cost, and speed often trade off against each other",
+      "explanation": "Improving one operational goal can make another harder — for example, rushing production to increase speed can risk lowering quality, while very strict quality checks can slow down output and raise costs. Good operations management tries to balance these competing priorities."
+    }
+  ],
+  "formalDefinition": "Operations management is the management function responsible for designing, executing, and controlling the processes that transform inputs into outputs, encompassing quality management (ensuring outputs meet required standards), inventory management (balancing stock availability against cost), and supply chain management (coordinating suppliers, producers, and distributors), in order to deliver products or services efficiently, reliably, and to an appropriate quality standard.",
+  "goldenSentences": [
+    "Operations management focuses on transforming inputs into outputs efficiently.",
+    "Quality management ensures outputs consistently meet required standards.",
+    "Inventory management balances the cost of holding stock against the risk of running out.",
+    "Supply chain management coordinates suppliers, producers, and distributors.",
+    "Just-in-time aims to minimise inventory by having materials arrive exactly when needed."
+  ],
+  "quickSummary": "Operations management is about efficiently transforming inputs into outputs, covering quality management (meeting standards), inventory management (balancing stock levels against cost), and supply chain management (coordinating suppliers, producers, and distributors). Firms must balance cost, quality, and speed, since improving one can make the others harder to achieve.",
+  "memoryBox": [
+    "Operations management = manage the 'throughput' stage.",
+    "Quality management = meet standards, reduce defects.",
+    "Inventory management = enough stock, not too much.",
+    "Supply chain management = coordinate suppliers → producers → distributors.",
+    "JIT = materials arrive exactly when needed."
+  ],
+  "commonMistakes": [
+    "Thinking operations management only applies to factories — it applies to any organization transforming inputs into outputs, including services like hospitals or banks.",
+    "Assuming more inventory is always safer — excess inventory ties up money and storage space, and can itself be a costly inefficiency.",
+    "Treating supply chain management as the same as inventory management — supply chain management covers the wider network of suppliers and distributors, not just a firm's own stock levels."
+  ],
+  "examFacts": [
+    "Just-in-time (JIT) inventory management is strongly associated with Japanese manufacturing, particularly Toyota's production system.",
+    "A single supply chain disruption (like a shortage of one component) can halt an entire production line, even if all other inputs are available.",
+    "Quality management approaches often include statistical checks on samples of output, rather than inspecting every single unit, to balance cost and reliability."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What is the main goal of quality management?",
+      "options": [
+        "Reducing the number of suppliers a firm uses",
+        "Ensuring outputs consistently meet required standards",
+        "Increasing the amount of inventory held",
+        "Setting the price of a product"
+      ],
+      "correctAnswer": "Ensuring outputs consistently meet required standards",
+      "explanation": "Quality management focuses on ensuring that a firm's goods or services consistently meet the standards expected by customers and the organization."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What does 'just-in-time' inventory management aim to do?",
+      "options": [
+        "Hold as much stock as possible at all times",
+        "Have materials arrive exactly when needed for production, minimising stock held",
+        "Eliminate the need for suppliers entirely",
+        "Guarantee zero product defects"
+      ],
+      "correctAnswer": "Have materials arrive exactly when needed for production, minimising stock held",
+      "explanation": "Just-in-time inventory management aims to reduce the cost of holding stock by having materials arrive right when they are needed, rather than sitting in a warehouse."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Holding excess inventory has no real cost to a firm, as long as the goods eventually sell.",
+      "correctAnswer": false,
+      "explanation": "Excess inventory ties up cash, requires storage space, and can become obsolete or damaged, all of which represent real costs even if the goods eventually sell."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define supply chain management.",
+      "sampleAnswer": "Supply chain management is the coordination of the network of suppliers, producers, and distributors involved in delivering a product to the customer.",
+      "keywords": ["coordination", "suppliers", "producers", "distributors"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A car manufacturer relies on a single overseas supplier for a critical electronic chip, holding almost no extra stock of this component to save on storage costs. When the supplier faces an unexpected shutdown, the manufacturer's entire production line halts within days.",
+      "question": "What operations management issue does this scenario best illustrate?",
+      "options": [
+        "A quality management failure",
+        "A supply chain vulnerability caused by relying on a single supplier with minimal safety stock",
+        "A marketing positioning problem",
+        "A labour market shortage"
+      ],
+      "correctAnswer": "A supply chain vulnerability caused by relying on a single supplier with minimal safety stock",
+      "explanation": "Relying on one supplier with very low inventory buffers exposes the firm to supply chain risk, since any disruption to that single source can halt the entire production process."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain the trade-off a firm faces between holding more inventory and holding less inventory, and how this connects to the idea of just-in-time management.",
+      "sampleAnswer": "Holding more inventory reduces the risk of running out of stock and disrupting production or sales, but it ties up cash, requires storage space, and risks the stock becoming obsolete or damaged. Holding less inventory frees up cash and reduces storage costs, but increases the risk of running out of materials if there is any delay or disruption in the supply chain. Just-in-time management tries to resolve this trade-off by keeping inventory very low, timing deliveries precisely to match production needs, but this approach depends heavily on highly reliable suppliers, since even a small disruption can quickly halt production when there is little buffer stock available.",
+      "keywords": ["more inventory", "less inventory", "trade-off", "just-in-time", "reliable suppliers"]
+    }
+  ]
+}

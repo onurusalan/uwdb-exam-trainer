@@ -1,0 +1,154 @@
+{
+  "id": 34,
+  "slug": "monetary-and-fiscal-policy",
+  "title": "Monetary and Fiscal Policy",
+  "section": "Macroeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou've studied fiscal policy (government spending and taxes) and monetary policy (interest rates) as separate tools. Now let's put them side by side and see how they interact.\n\nBoth tools ultimately aim at the same target — aggregate demand — but they pull different levers:\n\n- Fiscal policy: controlled by the government, works through spending and taxes.\n- Monetary policy: controlled by the central bank, works through interest rates and the money supply.\n\nThey can work together (both expansionary during a recession, reinforcing each other) or work against each other (one expansionary while the other is contractionary, partly cancelling out).\n\nA key real-world complication is time lags:\n\n- Recognition lag: time before policymakers even realise a problem exists.\n- Decision lag: time to agree on and design a response.\n- Impact lag: time for the policy to actually affect the economy once implemented.\n\nMonetary policy decisions are usually faster to make (a central bank committee can act quickly), but their effects can take a long time to fully show up. Fiscal policy decisions often take longer to agree (requiring political approval), but some tools (like temporary tax changes) can have a faster impact.\n\nUnderstanding both the interaction and the lags is essential for judging how well policy can actually manage the economy in real time.",
+  "realLifeExample": "Picture an economy sliding into recession.\n\nThe central bank cuts interest rates (expansionary monetary policy) to make borrowing cheaper.\nAt the same time, the government increases spending on infrastructure and cuts taxes (expansionary fiscal policy).\n\nBoth push aggregate demand upward together, reinforcing the recovery.\n\nBut suppose instead the government fears rising debt and raises taxes (contractionary fiscal policy) at the very same time the central bank is cutting rates. The two policies now partly cancel each other out, weakening the overall boost to the economy — a classic case of monetary and fiscal policy working against each other.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic ties together two of the biggest ideas from earlier macroeconomics topics.\n\n- Fiscal Policy and Foreign Trade (Medium topic)? Provides the fiscal side of this comparison.\n- Interest Rates and Monetary Transmission (Medium topic)? Provides the monetary side.\n- Aggregate Supply, Prices and Adjustment to Shocks, next topic? Extends this analysis to the supply side and price level, not just demand.\n\nExpect exam questions asking you to compare fiscal and monetary policy, or to identify a specific type of time lag in a scenario.",
+  "vocabulary": [
+    {
+      "term": "Policy Mix",
+      "turkish": "Politika Karması",
+      "definition": "The combination of fiscal and monetary policy being used at a given time.",
+      "example": "The policy mix combined expansionary fiscal policy with a neutral monetary stance."
+    },
+    {
+      "term": "Recognition Lag",
+      "turkish": "Tanıma Gecikmesi",
+      "definition": "The time it takes for policymakers to recognise that an economic problem exists.",
+      "example": "The recognition lag meant the recession had already begun months before it was officially identified."
+    },
+    {
+      "term": "Decision Lag",
+      "turkish": "Karar Gecikmesi",
+      "definition": "The time it takes for policymakers to agree on and design a policy response.",
+      "example": "The decision lag was longer for fiscal policy, since it required parliamentary approval."
+    },
+    {
+      "term": "Impact Lag",
+      "turkish": "Etki Gecikmesi",
+      "definition": "The time it takes for an implemented policy to actually affect the economy.",
+      "example": "The impact lag meant the interest rate cut only visibly boosted spending several months later."
+    },
+    {
+      "term": "Expansionary Policy",
+      "turkish": "Genişletici Politika",
+      "definition": "Fiscal or monetary policy aimed at increasing aggregate demand.",
+      "example": "Expansionary policy, both fiscal and monetary, was used to fight the recession."
+    },
+    {
+      "term": "Contractionary Policy",
+      "turkish": "Daraltıcı Politika",
+      "definition": "Fiscal or monetary policy aimed at decreasing aggregate demand.",
+      "example": "Contractionary policy was used to bring down high inflation."
+    },
+    {
+      "term": "Policy Coordination",
+      "turkish": "Politika Koordinasyonu",
+      "definition": "The alignment of fiscal and monetary policy toward the same overall goal.",
+      "example": "Policy coordination between the government and central bank strengthened the recovery."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Fiscal and monetary policy share the same target, different levers",
+      "explanation": "Both types of policy ultimately aim to influence aggregate demand (and through it, output, employment, and inflation), but fiscal policy operates through government spending and taxes, while monetary policy operates through interest rates and the money supply."
+    },
+    {
+      "concept": "Policies can reinforce or offset each other",
+      "explanation": "When fiscal and monetary policy move in the same direction (both expansionary or both contractionary), their combined effect on aggregate demand is stronger. When they move in opposite directions, they partly cancel each other out, weakening the overall effect — this is why policy coordination matters."
+    },
+    {
+      "concept": "The three types of policy lag",
+      "explanation": "Recognition lag delays realising a problem exists, decision lag delays agreeing on a response, and impact lag delays the response actually affecting the economy. Monetary policy tends to have shorter recognition and decision lags (a central bank can act quickly) but fiscal policy can sometimes have a faster impact lag for certain targeted measures."
+    }
+  ],
+  "formalDefinition": "Monetary and fiscal policy are the two principal tools used to manage aggregate demand — monetary policy operated by the central bank through interest rates and the money supply, and fiscal policy operated by the government through spending and taxation — whose combined effect on the economy depends on whether they are coordinated in the same direction or working against each other, and whose real-world effectiveness is constrained by recognition, decision, and impact lags.",
+  "goldenSentences": [
+    "Fiscal policy is controlled by the government; monetary policy is controlled by the central bank.",
+    "Both fiscal and monetary policy aim to influence aggregate demand.",
+    "Policies can reinforce each other or partly cancel each other out, depending on their direction.",
+    "Recognition lag, decision lag, and impact lag all delay the effects of policy.",
+    "Monetary policy decisions are often faster to make than fiscal policy decisions."
+  ],
+  "quickSummary": "Fiscal policy (government spending and taxes) and monetary policy (interest rates and money supply) are the two main tools for managing aggregate demand. They can reinforce each other when moving in the same direction, or partly cancel out when moving in opposite directions. Both are constrained by recognition, decision, and impact lags, which delay how quickly policy can actually affect the economy.",
+  "memoryBox": [
+    "Fiscal = government (spending/tax).",
+    "Monetary = central bank (interest rates).",
+    "Same direction → reinforce.",
+    "Opposite direction → partly cancel out.",
+    "3 lags: Recognition → Decision → Impact."
+  ],
+  "commonMistakes": [
+    "Assuming fiscal and monetary policy are controlled by the same institution — fiscal policy is set by the government, monetary policy by the (often independent) central bank.",
+    "Forgetting that policies can work against each other, not just together — a common exam scenario tests whether you notice conflicting fiscal and monetary stances.",
+    "Mixing up the three lags — recognition (realising the problem), decision (agreeing a response), and impact (the response actually working) happen in that order."
+  ],
+  "examFacts": [
+    "Fiscal policy often has a longer decision lag than monetary policy, since it usually requires legislative or parliamentary approval.",
+    "Central banks with independence from government are often praised for being able to act faster and with less political interference than fiscal policymakers.",
+    "Exam scenarios may describe a government and central bank taking opposing actions — always check whether the described policy mix is reinforcing or offsetting."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which institution is responsible for monetary policy?",
+      "options": ["The government", "The central bank", "Individual firms", "Consumers"],
+      "correctAnswer": "The central bank",
+      "explanation": "Monetary policy, which involves setting interest rates and managing the money supply, is the responsibility of the central bank, while fiscal policy is set by the government."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What is the 'decision lag' in policy making?",
+      "options": [
+        "The time it takes for policymakers to realise a problem exists",
+        "The time it takes for policymakers to agree on and design a response",
+        "The time it takes for a policy to affect the economy once implemented",
+        "The time it takes for GDP data to be published"
+      ],
+      "correctAnswer": "The time it takes for policymakers to agree on and design a response",
+      "explanation": "The decision lag specifically refers to the time needed to agree on and design a policy response, which comes after recognising the problem (recognition lag) and before the policy's effects appear (impact lag)."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "If fiscal policy is expansionary while monetary policy is contractionary, their combined effect on aggregate demand is stronger than either alone.",
+      "correctAnswer": false,
+      "explanation": "When fiscal and monetary policy move in opposite directions, they partly offset each other, weakening rather than strengthening the combined effect on aggregate demand."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define the impact lag in economic policy.",
+      "sampleAnswer": "The impact lag is the time it takes for an implemented policy to actually affect the economy.",
+      "keywords": ["time", "implemented policy", "affect", "economy"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "An economy is in recession. The central bank quickly cuts interest rates within weeks of the downturn beginning, but the government takes over a year to pass a new spending package due to lengthy political negotiations.",
+      "question": "What does the government's delay best illustrate?",
+      "options": [
+        "A recognition lag for monetary policy",
+        "A long decision lag for fiscal policy",
+        "A short impact lag for fiscal policy",
+        "Central bank independence"
+      ],
+      "correctAnswer": "A long decision lag for fiscal policy",
+      "explanation": "The lengthy political negotiations needed to agree on the government's spending package illustrate a long decision lag, which fiscal policy often faces due to the need for legislative approval, unlike monetary policy which can often be decided more quickly."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why coordinating fiscal and monetary policy in the same direction can strengthen their combined effect on the economy, using a recession as an example.",
+      "sampleAnswer": "In a recession, both expansionary fiscal policy (increased government spending or tax cuts) and expansionary monetary policy (lower interest rates) work to raise aggregate demand, through the components of consumption, investment, and government spending. If both policies push in the same expansionary direction at the same time, their effects add together, producing a larger overall increase in aggregate demand and a stronger boost to output and employment than either policy could achieve alone. If instead one policy were contractionary while the other was expansionary, they would partly cancel out, weakening the overall response to the recession.",
+      "keywords": ["expansionary", "same direction", "aggregate demand", "add together", "stronger effect"]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 3,
+  "slug": "demand-supply-and-the-market",
+  "title": "Demand, Supply and the Market",
+  "section": "Microeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nEvery market has two sides.\n\nBuyers, who want to purchase things.\nSellers, who want to sell things.\n\nBuyers' side is called demand: how much they want to buy at each price.\nSellers' side is called supply: how much they want to sell at each price.\n\nHere is the pattern that shows up again and again:\n\n- When price goes up, buyers want less. This is the law of demand.\n- When price goes up, sellers want to offer more. This is the law of supply.\n\nSo what sets the actual price?\n\nThe market does — automatically. Price settles wherever buyers and sellers agree, which is the point where quantity demanded equals quantity supplied. Economists call this equilibrium.",
+  "realLifeExample": "Picture this:\n\nA new ice cream flavour goes viral online.\n\nSuddenly, everyone wants it. Demand shoots up.\n\nBut shops only ordered their usual stock. Supply hasn't caught up yet.\n\nSo what happens?\n\nThe price creeps up, fewer people are willing to pay it, and shops restock. Slowly, the market settles back toward a new equilibrium.",
+  "whyItMatters": "Keep this in mind:\n\nThis is the single most-used model in all of microeconomics.\n\n- Elasticity? Builds directly on demand and supply curves.\n- Consumer choice? Explains why the demand curve looks the way it does.\n- Costs and market structure? Explain the supply side in more detail.\n\nIf you understand this diagram cold, half of microeconomics becomes a variation on the same theme.",
+  "vocabulary": [
+    {
+      "term": "Demand",
+      "turkish": "Talep",
+      "definition": "The quantity of a good buyers are willing and able to buy at each price, over a period of time.",
+      "example": "Demand for umbrellas rises on rainy days."
+    },
+    {
+      "term": "Supply",
+      "turkish": "Arz",
+      "definition": "The quantity of a good sellers are willing and able to offer at each price, over a period of time.",
+      "example": "Supply of fresh strawberries increases in the summer season."
+    },
+    {
+      "term": "Law of Demand",
+      "turkish": "Talep Kanunu",
+      "definition": "As the price of a good rises, the quantity demanded falls, ceteris paribus.",
+      "example": "When coffee prices doubled, the quantity demanded fell sharply."
+    },
+    {
+      "term": "Law of Supply",
+      "turkish": "Arz Kanunu",
+      "definition": "As the price of a good rises, the quantity supplied increases, ceteris paribus.",
+      "example": "Higher wheat prices encouraged farmers to supply more wheat."
+    },
+    {
+      "term": "Quantity Demanded",
+      "turkish": "Talep Edilen Miktar",
+      "definition": "The specific amount of a good buyers want to buy at one particular price.",
+      "example": "At $2 per litre, the quantity demanded of milk is 500 litres."
+    },
+    {
+      "term": "Quantity Supplied",
+      "turkish": "Arz Edilen Miktar",
+      "definition": "The specific amount of a good sellers want to sell at one particular price.",
+      "example": "At $2 per litre, the quantity supplied of milk is 300 litres."
+    },
+    {
+      "term": "Equilibrium",
+      "turkish": "Denge",
+      "definition": "The price and quantity at which quantity demanded equals quantity supplied.",
+      "example": "The market reached equilibrium at a price of $5."
+    },
+    {
+      "term": "Shortage",
+      "turkish": "Arz Açığı",
+      "definition": "A situation where quantity demanded exceeds quantity supplied at a given price.",
+      "example": "A shortage of face masks occurred early in the pandemic."
+    },
+    {
+      "term": "Surplus",
+      "turkish": "Arz Fazlası",
+      "definition": "A situation where quantity supplied exceeds quantity demanded at a given price.",
+      "example": "A surplus of unsold cars built up when prices were set too high."
+    },
+    {
+      "term": "Market Price",
+      "turkish": "Piyasa Fiyatı",
+      "definition": "The price that emerges from the interaction of demand and supply in a market.",
+      "example": "The market price of oil changes daily based on global demand and supply."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The demand and supply curves",
+      "explanation": "The demand curve slopes downward (higher price, lower quantity demanded), while the supply curve slopes upward (higher price, higher quantity supplied). The point where they cross is the market equilibrium."
+    },
+    {
+      "concept": "How markets return to equilibrium",
+      "explanation": "If price is above equilibrium, a surplus occurs and sellers cut prices to clear stock. If price is below equilibrium, a shortage occurs and buyers bid the price up. This process pushes the price back toward equilibrium."
+    },
+    {
+      "concept": "Movement along a curve vs a shift of a curve",
+      "explanation": "A change in a good's own price causes a movement along the demand or supply curve. A change in any other factor (income, tastes, cost of production) causes the whole curve to shift left or right."
+    }
+  ],
+  "formalDefinition": "A market is a mechanism that brings together buyers, whose behaviour is summarised by the demand curve, and sellers, whose behaviour is summarised by the supply curve. Market equilibrium occurs at the price and quantity where the quantity demanded equals the quantity supplied, so there is no tendency for the price to change.",
+  "goldenSentences": [
+    "Demand shows how much buyers want to buy at each price.",
+    "Supply shows how much sellers want to sell at each price.",
+    "The law of demand says price and quantity demanded move in opposite directions.",
+    "The law of supply says price and quantity supplied move in the same direction.",
+    "Equilibrium occurs where the demand curve and supply curve intersect."
+  ],
+  "quickSummary": "Demand and supply describe how much buyers want to buy and sellers want to sell at every possible price. The law of demand says quantity demanded falls as price rises; the law of supply says quantity supplied rises as price rises. The market price settles at equilibrium, where the two quantities are equal.",
+  "memoryBox": [
+    "Demand curve slopes down; supply curve slopes up.",
+    "Equilibrium = quantity demanded equals quantity supplied.",
+    "Price above equilibrium → surplus.",
+    "Price below equilibrium → shortage.",
+    "A change in price moves you along a curve; a change in anything else shifts the curve."
+  ],
+  "commonMistakes": [
+    "Confusing 'demand' (the whole relationship between price and quantity) with 'quantity demanded' (one specific point on the curve).",
+    "Saying a price change 'shifts' the demand curve — a price change causes a movement along the curve, not a shift.",
+    "Mixing up shortage and surplus — a shortage happens when price is too low, a surplus happens when price is too high."
+  ],
+  "examFacts": [
+    "Remember: 'demand' shifts happen because of non-price factors like income, tastes, or the price of related goods.",
+    "A shortage pushes price up; a surplus pushes price down — both move the market toward equilibrium.",
+    "Exam diagrams almost always show price on the vertical axis and quantity on the horizontal axis."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "According to the law of demand, what happens to quantity demanded when price rises, ceteris paribus?",
+      "options": ["It rises", "It falls", "It stays the same", "It becomes zero"],
+      "correctAnswer": "It falls",
+      "explanation": "The law of demand states that price and quantity demanded move in opposite directions, all else equal."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What happens at market equilibrium?",
+      "options": [
+        "Quantity demanded exceeds quantity supplied",
+        "Quantity supplied exceeds quantity demanded",
+        "Quantity demanded equals quantity supplied",
+        "The government sets the price"
+      ],
+      "correctAnswer": "Quantity demanded equals quantity supplied",
+      "explanation": "Equilibrium is defined as the price and quantity at which the amount buyers want to buy equals the amount sellers want to sell."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "A surplus occurs when quantity supplied exceeds quantity demanded at the current price.",
+      "correctAnswer": true,
+      "explanation": "A surplus (excess supply) happens when price is set above equilibrium, so sellers offer more than buyers want."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define market equilibrium.",
+      "sampleAnswer": "Market equilibrium is the price and quantity at which quantity demanded equals quantity supplied, so there is no tendency for price to rise or fall.",
+      "keywords": ["price", "quantity demanded", "quantity supplied", "equal"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A concert venue prices tickets at $40. At that price, 10,000 people want tickets, but only 6,000 seats are available.",
+      "question": "What is happening in this market at the $40 price?",
+      "options": ["A surplus of tickets", "A shortage of tickets", "Market equilibrium", "A price ceiling has been removed"],
+      "correctAnswer": "A shortage of tickets",
+      "explanation": "Quantity demanded (10,000) exceeds quantity supplied (6,000) at this price, which is the definition of a shortage."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain how a market moves from a surplus back toward equilibrium without any government intervention.",
+      "sampleAnswer": "If price is above equilibrium, quantity supplied exceeds quantity demanded, creating a surplus of unsold goods. Sellers respond by lowering the price to clear their stock. As price falls, quantity demanded rises and quantity supplied falls until the two are equal again at the new equilibrium price.",
+      "keywords": ["surplus", "price falls", "quantity demanded rises", "quantity supplied falls", "equilibrium"]
+    }
+  ]
+}

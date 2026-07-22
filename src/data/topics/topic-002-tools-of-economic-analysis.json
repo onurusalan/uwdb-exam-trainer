@@ -1,0 +1,181 @@
+{
+  "id": 2,
+  "slug": "tools-of-economic-analysis",
+  "title": "Tools of Economic Analysis",
+  "section": "Microeconomics",
+  "difficulty": "easy",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nThe real economy has millions of moving parts.\n\nPrices change. Incomes change. Tastes change. Weather changes.\n\nAll at the same time.\n\nNo one can study all of that at once. So economists cheat — in a good way.\n\n- They build a model: a simplified picture that keeps only what matters.\n- They use data: real numbers to check if the model fits reality.\n- They draw graphs: pictures of how two variables relate.\n- They assume 'ceteris paribus': everything else stays the same.\n\nThat last one is the real trick. By freezing every other variable, an economist can finally ask one clean question: what happens to X when Y changes?",
+  "realLifeExample": "Say you want to know: does a higher price make people buy less coffee?\n\nIn real life, income, tastes, and the price of tea are all changing too — which makes it messy.\n\nSo an economist assumes ceteris paribus: income, tastes, and tea prices stay fixed.\n\nNow there is only one variable left to explain the change in coffee purchases: the price of coffee itself.",
+  "whyItMatters": "Keep this in mind:\n\nYou will see graphs, variables, and 'ceteris paribus' in almost every topic from here on.\n\n- Demand and supply diagrams? Built with this logic.\n- Government policy debates? Split into positive facts vs normative opinions.\n- Exam traps? Often a correlation dressed up as causation.\n\nMaster this topic first, and every later diagram will make more sense.",
+  "vocabulary": [
+    {
+      "term": "Model",
+      "turkish": "Model",
+      "definition": "A simplified representation of reality used to explain or predict economic behaviour.",
+      "example": "The demand and supply model simplifies a market into two curves."
+    },
+    {
+      "term": "Data",
+      "turkish": "Veri",
+      "definition": "Facts and figures collected and used to test economic theories.",
+      "example": "Inflation data is published monthly by statistical offices."
+    },
+    {
+      "term": "Graph",
+      "turkish": "Grafik",
+      "definition": "A visual tool showing the relationship between two or more variables.",
+      "example": "A demand curve is a graph of price against quantity demanded."
+    },
+    {
+      "term": "Variable",
+      "turkish": "Değişken",
+      "definition": "A quantity that can change and be measured, such as price or income.",
+      "example": "Price and income are both variables in a demand model."
+    },
+    {
+      "term": "Assumption",
+      "turkish": "Varsayım",
+      "definition": "A simplification accepted as true in order to build a model.",
+      "example": "Economists often assume consumers behave rationally."
+    },
+    {
+      "term": "Ceteris Paribus",
+      "turkish": "Diğer Şeyler Sabitken",
+      "definition": "A Latin phrase meaning 'all other things unchanged', used to isolate the effect of one variable.",
+      "example": "Ceteris paribus, a lower price increases the quantity demanded."
+    },
+    {
+      "term": "Positive Economics",
+      "turkish": "Pozitif Ekonomi",
+      "definition": "The study of facts and cause-and-effect relationships, without value judgements.",
+      "example": "'Unemployment rose to 6% last year' is a positive economic statement."
+    },
+    {
+      "term": "Normative Economics",
+      "turkish": "Normatif Ekonomi",
+      "definition": "Economic statements based on opinions or value judgements about what should happen.",
+      "example": "'The government should raise the minimum wage' is a normative statement."
+    },
+    {
+      "term": "Correlation",
+      "turkish": "Korelasyon",
+      "definition": "A relationship in which two variables move together, without necessarily one causing the other.",
+      "example": "Ice cream sales and sunglasses sales are correlated because both rise in summer."
+    },
+    {
+      "term": "Causation",
+      "turkish": "Nedensellik",
+      "definition": "A relationship in which a change in one variable directly causes a change in another.",
+      "example": "A rise in the minimum wage causing higher labour costs is an example of causation."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Why economists build models",
+      "explanation": "The real economy has millions of variables interacting at once. A model strips away unnecessary detail so that economists can focus on the relationship that matters, such as price and quantity."
+    },
+    {
+      "concept": "Ceteris paribus lets us isolate one variable",
+      "explanation": "Because many factors affect economic outcomes at the same time, economists hold all other variables constant (ceteris paribus) so they can study the effect of just one variable changing."
+    },
+    {
+      "concept": "Positive vs normative statements",
+      "explanation": "Positive statements can be tested and proven true or false with data. Normative statements express opinions about what is 'good', 'bad', 'fair', or what 'should' be done, and cannot be proven true or false."
+    },
+    {
+      "concept": "Correlation does not prove causation",
+      "explanation": "Two variables can move together (correlation) without one causing the other. A third factor may cause both, or the relationship may be a coincidence. Good economic analysis tries to establish real causation, not just correlation."
+    }
+  ],
+  "formalDefinition": "The tools of economic analysis are the models, data, graphical techniques, and simplifying assumptions — such as ceteris paribus — that economists use to isolate relationships between variables, distinguish testable positive statements from value-based normative statements, and distinguish correlation from causation.",
+  "goldenSentences": [
+    "A model is a simplified picture of reality.",
+    "Ceteris paribus means all other things unchanged.",
+    "Positive economics deals with facts; normative economics deals with opinions.",
+    "Correlation does not always mean causation.",
+    "Graphs help economists show the relationship between two variables clearly."
+  ],
+  "quickSummary": "Economists simplify the real world using models, graphs, and assumptions like ceteris paribus to study one relationship at a time. They separate positive statements (testable facts) from normative statements (opinions), and they are careful not to confuse correlation with causation.",
+  "memoryBox": [
+    "Model = simplified version of reality.",
+    "Ceteris paribus = holding other variables constant.",
+    "Positive = facts, can be tested.",
+    "Normative = opinions, cannot be tested.",
+    "Correlation ≠ causation."
+  ],
+  "commonMistakes": [
+    "Believing normative statements can be proven true or false like positive statements — they cannot, because they involve value judgements.",
+    "Assuming that because two variables move together, one must cause the other.",
+    "Forgetting that ceteris paribus is an assumption, not something that is always true in the real world."
+  ],
+  "examFacts": [
+    "Exam questions often ask you to label a statement as 'positive' or 'normative' — look for words like 'should', 'fair', or 'better', which signal a normative statement.",
+    "The phrase 'all else equal' means the same thing as ceteris paribus.",
+    "A classic exam trap is a correlation example (e.g. ice cream sales and drowning rates) that is not real causation."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What does 'ceteris paribus' mean?",
+      "options": [
+        "Prices always rise",
+        "All other things unchanged",
+        "Supply always equals demand",
+        "The government controls the market"
+      ],
+      "correctAnswer": "All other things unchanged",
+      "explanation": "Ceteris paribus is a Latin phrase economists use to isolate the effect of one variable by holding all others constant."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "Which of these is a positive economic statement?",
+      "options": [
+        "The government should lower taxes.",
+        "Unemployment increased by 2% last year.",
+        "It is unfair that some workers earn more than others.",
+        "Minimum wage laws should be abolished."
+      ],
+      "correctAnswer": "Unemployment increased by 2% last year.",
+      "explanation": "Positive statements describe facts that can be tested with data, unlike normative statements which express opinions."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Correlation between two variables always proves that one causes the other.",
+      "correctAnswer": false,
+      "explanation": "Correlation only shows that two variables move together; it does not prove causation, since a third factor could cause both."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define a normative economic statement.",
+      "sampleAnswer": "A normative statement is an opinion or value judgement about what should happen, which cannot be proven true or false with data.",
+      "keywords": ["opinion", "value judgement", "should", "cannot be proven"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A researcher notices that in cities with more fire trucks present at fires, more damage is reported. She concludes that fire trucks cause fire damage.",
+      "question": "What is the main flaw in the researcher's reasoning?",
+      "options": [
+        "She used a graph instead of data.",
+        "She confused correlation with causation — bigger fires cause both more damage and more fire trucks being sent.",
+        "She used a normative statement instead of a positive one.",
+        "She did not use ceteris paribus."
+      ],
+      "correctAnswer": "She confused correlation with causation — bigger fires cause both more damage and more fire trucks being sent.",
+      "explanation": "This is a classic example of mistaking correlation for causation: the size of the fire is the real cause of both variables, not the number of fire trucks."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why economists rely on models and the ceteris paribus assumption instead of studying the real economy directly.",
+      "sampleAnswer": "The real economy involves too many variables changing at the same time to study directly. Economists build simplified models and use the ceteris paribus assumption to hold other variables constant, which lets them isolate and study the effect of one variable, such as price, on another, such as quantity demanded.",
+      "keywords": ["simplify", "variables", "ceteris paribus", "isolate", "model"]
+    }
+  ]
+}

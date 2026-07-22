@@ -1,0 +1,178 @@
+{
+  "id": 15,
+  "slug": "costs-and-supply",
+  "title": "Costs and Supply",
+  "section": "Microeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nTopic 4 told you firms compare revenue and cost to decide how much to supply. Now it's time to open up 'cost' and see what's really inside it.\n\nNot all costs behave the same way.\n\n- Fixed costs: don't change with output. Rent is the same whether you make 10 units or 10,000.\n- Variable costs: change directly with output. More units means more raw materials and more labour hours.\n- Total cost: fixed costs plus variable costs, added together.\n\nBut firms don't just care about totals — they care about costs per unit, because that's what determines pricing and profit margins.\n\n- Average cost: total cost divided by quantity — the cost per unit.\n- Marginal cost: the extra cost of producing just one more unit.\n\nHere's the twist: in the short run, a firm can't change everything — a factory's size is fixed, for example. But in the long run, a firm can change every input, including the size of the factory itself.\n\nAnd if getting bigger actually lowers your average cost, that's called economies of scale — one of the most powerful forces in business.",
+  "realLifeExample": "Picture a bakery.\n\nRent for the shop is $2,000 a month no matter how much bread it bakes — that's a fixed cost.\n\nFlour, sugar, and part-time staff hours rise with every extra loaf baked — that's a variable cost.\n\nIf the bakery bakes twice as much bread using the same-sized oven and shop, but buys flour in bulk at a discount, its average cost per loaf falls. That's an economy of scale in action — bigger output, cheaper per unit.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic gives you the tools to analyse a firm's pricing and profitability in detail.\n\n- Market structure topics later? Rely heavily on average and marginal cost curves.\n- Operations Management? Is largely about managing these same costs in practice.\n- Elasticity and pricing decisions? Only make sense once you know a firm's cost structure.\n\nExpect exam questions asking you to calculate average or marginal cost, or to identify whether a scenario shows economies or diseconomies of scale.",
+  "vocabulary": [
+    {
+      "term": "Fixed Cost",
+      "turkish": "Sabit Maliyet",
+      "definition": "A cost that does not change with the level of output in the short run.",
+      "example": "Factory rent is a fixed cost, paid even if production stops for a month."
+    },
+    {
+      "term": "Variable Cost",
+      "turkish": "Değişken Maliyet",
+      "definition": "A cost that changes directly with the level of output.",
+      "example": "Raw material costs rise as a firm produces more units."
+    },
+    {
+      "term": "Total Cost",
+      "turkish": "Toplam Maliyet",
+      "definition": "The sum of a firm's fixed costs and variable costs.",
+      "example": "Total cost rose because variable costs increased while fixed costs stayed the same."
+    },
+    {
+      "term": "Average Cost",
+      "turkish": "Ortalama Maliyet",
+      "definition": "Total cost divided by the quantity of output produced; the cost per unit.",
+      "example": "Average cost fell as the firm spread its fixed costs over more units."
+    },
+    {
+      "term": "Marginal Cost",
+      "turkish": "Marjinal Maliyet",
+      "definition": "The additional cost of producing one more unit of output.",
+      "example": "Marginal cost rose sharply once the factory neared full capacity."
+    },
+    {
+      "term": "Short Run",
+      "turkish": "Kısa Dönem",
+      "definition": "A time period in which at least one input, such as factory size, is fixed and cannot be changed.",
+      "example": "In the short run, the firm could hire more workers but not build a new factory."
+    },
+    {
+      "term": "Long Run",
+      "turkish": "Uzun Dönem",
+      "definition": "A time period long enough that all inputs, including factory size and capital, can be changed.",
+      "example": "In the long run, the firm built a larger factory to increase capacity."
+    },
+    {
+      "term": "Economies of Scale",
+      "turkish": "Ölçek Ekonomileri",
+      "definition": "A fall in average cost as a firm increases its scale of production.",
+      "example": "Economies of scale allowed the larger firm to sell at a lower price than smaller rivals."
+    },
+    {
+      "term": "Diseconomies of Scale",
+      "turkish": "Ölçek Ekonomisizlikleri",
+      "definition": "A rise in average cost as a firm increases its scale of production beyond an efficient size.",
+      "example": "Diseconomies of scale set in once poor communication in the huge firm started causing costly delays."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Fixed vs variable costs only apply in the short run",
+      "explanation": "The distinction between fixed and variable costs is a short-run concept. In the long run, all costs become variable because a firm can adjust even its factory size, meaning there is no truly 'fixed' cost over a long enough time horizon."
+    },
+    {
+      "concept": "The relationship between marginal and average cost",
+      "explanation": "When marginal cost is below average cost, average cost is falling. When marginal cost is above average cost, average cost is rising. This means the marginal cost curve crosses the average cost curve exactly at its minimum point."
+    },
+    {
+      "concept": "Sources of economies of scale",
+      "explanation": "Larger firms can lower average costs through bulk buying discounts, specialisation of labour, spreading fixed costs (like advertising or research) over more units, and using more efficient large-scale technology."
+    }
+  ],
+  "formalDefinition": "A firm's cost structure comprises fixed costs, which do not vary with output in the short run, and variable costs, which do vary directly with output; average cost (total cost per unit) and marginal cost (the cost of producing one additional unit) together determine a firm's short-run supply behaviour, while in the long run a firm's scale of production may generate economies of scale, reducing average cost, or diseconomies of scale, increasing it.",
+  "goldenSentences": [
+    "Fixed costs do not change with output; variable costs do.",
+    "Total cost equals fixed cost plus variable cost.",
+    "Average cost is total cost divided by quantity.",
+    "Marginal cost is the cost of producing one more unit.",
+    "Economies of scale mean average cost falls as output increases."
+  ],
+  "quickSummary": "A firm's total cost is made up of fixed costs (unchanged by output) and variable costs (which rise with output). Average cost is cost per unit, while marginal cost is the cost of one extra unit. In the short run, some inputs are fixed, but in the long run all inputs can change, allowing firms to benefit from economies of scale — falling average costs as production grows.",
+  "memoryBox": [
+    "Fixed cost = same regardless of output.",
+    "Variable cost = rises with output.",
+    "Total Cost = Fixed + Variable.",
+    "Average Cost = Total Cost ÷ Quantity.",
+    "Marginal Cost = cost of one more unit.",
+    "Economies of scale = bigger output, lower average cost."
+  ],
+  "commonMistakes": [
+    "Thinking fixed costs remain fixed forever — they are only fixed in the short run; in the long run all costs are variable.",
+    "Confusing average cost with marginal cost — average is the cost of all units so far, divided by quantity; marginal is the cost of just the next unit.",
+    "Assuming bigger is always better — beyond a certain size, diseconomies of scale can raise average costs again."
+  ],
+  "examFacts": [
+    "The average cost curve is typically U-shaped, falling due to economies of scale, then rising due to diseconomies of scale.",
+    "The marginal cost curve crosses the average cost curve at the average cost curve's minimum point — a frequently tested exam fact.",
+    "Economies of scale are a long-run concept; the short-run distinction between fixed and variable cost is a different (though related) idea."
+  ],
+  "formulas": [
+    {
+      "name": "Total Cost",
+      "formula": "TC = Fixed Cost + Variable Cost",
+      "explanation": "Total cost is the sum of all fixed and variable costs incurred at a given level of output."
+    },
+    {
+      "name": "Average Cost",
+      "formula": "AC = Total Cost ÷ Quantity",
+      "explanation": "Average cost is the cost per unit of output, found by dividing total cost by the number of units produced."
+    },
+    {
+      "name": "Marginal Cost",
+      "formula": "MC = Change in Total Cost ÷ Change in Quantity",
+      "explanation": "Marginal cost measures how much total cost increases when output increases by one additional unit."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "Which of the following is an example of a fixed cost?",
+      "options": ["Raw materials", "Factory rent", "Hourly wages of production workers", "Packaging materials"],
+      "correctAnswer": "Factory rent",
+      "explanation": "Factory rent must be paid regardless of how much output is produced, making it a fixed cost, unlike raw materials, hourly wages, or packaging, which vary with output."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What best describes economies of scale?",
+      "options": [
+        "Average cost rises as output increases",
+        "Average cost falls as output increases",
+        "Fixed costs increase as output increases",
+        "Marginal cost is always zero"
+      ],
+      "correctAnswer": "Average cost falls as output increases",
+      "explanation": "Economies of scale occur when a firm's average cost per unit falls as it increases its scale of production."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "In the long run, all of a firm's costs are variable.",
+      "correctAnswer": true,
+      "explanation": "The long run is defined as a time period long enough that every input, including factory size, can be adjusted, so no cost remains truly fixed."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define marginal cost.",
+      "sampleAnswer": "Marginal cost is the additional cost incurred by producing one more unit of output.",
+      "keywords": ["additional cost", "one more unit", "output"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A furniture company doubles its factory size and workforce. As a result, it can buy wood in much larger bulk orders at a steep discount, and average cost per chair falls significantly.",
+      "question": "What economic concept does this scenario illustrate?",
+      "options": ["Diminishing marginal utility", "Diseconomies of scale", "Economies of scale", "Fixed cost"],
+      "correctAnswer": "Economies of scale",
+      "explanation": "Average cost falling as the firm increases its scale of production (through bulk buying discounts) is a classic example of economies of scale."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why the distinction between fixed and variable costs only applies in the short run, and not the long run.",
+      "sampleAnswer": "The short run is defined as a period in which at least one input, such as factory size, cannot be changed, which is why some costs (like rent) stay fixed regardless of output. The long run, however, is defined as a period long enough for a firm to adjust every input, including the size of its factory or the amount of capital equipment it owns. Because every input can eventually be changed, there is no cost that remains truly fixed over the long run — all costs become variable.",
+      "keywords": ["short run", "fixed input", "long run", "all inputs variable", "adjust"]
+    }
+  ]
+}

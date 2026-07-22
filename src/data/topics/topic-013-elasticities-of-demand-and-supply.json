@@ -1,0 +1,189 @@
+{
+  "id": 13,
+  "slug": "elasticities-of-demand-and-supply",
+  "title": "Elasticities of Demand and Supply",
+  "section": "Microeconomics",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nYou already know the law of demand: price up, quantity demanded down.\n\nBut that doesn't tell you HOW MUCH quantity demanded falls.\n\nFor some goods, a small price rise causes a huge drop in sales. For others, price can double and people barely change their behaviour.\n\nElasticity measures exactly that — how responsive quantity is to a change in price (or income, or the price of another good).\n\nThe main types are:\n\n- Price elasticity of demand (PED): how much quantity demanded responds to a price change.\n- Price elasticity of supply (PES): how much quantity supplied responds to a price change.\n- Income elasticity of demand (YED): how much quantity demanded responds to a change in income.\n- Cross elasticity of demand (XED): how much quantity demanded of one good responds to a price change in another good.\n\nIf the percentage change in quantity is bigger than the percentage change in price, demand or supply is elastic. If it's smaller, it's inelastic.\n\nWhy does this matter so much? Because elasticity tells a firm what happens to its revenue if it changes its price.",
+  "realLifeExample": "Picture two products: insulin and cinema popcorn.\n\nIf the price of insulin rises 20%, diabetic patients still buy roughly the same amount — they need it to survive. Demand is inelastic.\n\nIf the price of cinema popcorn rises 20%, many people just skip it or bring their own snacks. Demand is elastic.\n\nSame size price change. Very different response. That difference is elasticity.",
+  "whyItMatters": "Keep this in mind:\n\nElasticity turns the demand and supply model from Topic 3 into something you can actually calculate and use for decisions.\n\n- Pricing strategy? Firms raise prices on inelastic goods, and rarely on elastic ones.\n- Taxation? Governments prefer to tax inelastic goods (like tobacco) because quantity barely falls, so tax revenue stays high.\n- Consumer choice and costs? Both build on the same responsiveness logic.\n\nExpect exam questions asking you to calculate elasticity and interpret what the number means for revenue.",
+  "vocabulary": [
+    {
+      "term": "Elasticity",
+      "turkish": "Esneklik",
+      "definition": "A measure of how much one variable responds to a change in another variable, usually expressed in percentage terms.",
+      "example": "Elasticity tells a firm how sensitive its sales are to a price change."
+    },
+    {
+      "term": "Price Elasticity of Demand (PED)",
+      "turkish": "Talebin Fiyat Esnekliği",
+      "definition": "A measure of how much quantity demanded changes in response to a change in price.",
+      "example": "PED for luxury goods tends to be high, since buyers can easily cut back."
+    },
+    {
+      "term": "Price Elasticity of Supply (PES)",
+      "turkish": "Arzın Fiyat Esnekliği",
+      "definition": "A measure of how much quantity supplied changes in response to a change in price.",
+      "example": "PES for fresh vegetables is often low in the very short run, since supply cannot be increased quickly."
+    },
+    {
+      "term": "Income Elasticity of Demand (YED)",
+      "turkish": "Talebin Gelir Esnekliği",
+      "definition": "A measure of how much quantity demanded changes in response to a change in consumer income.",
+      "example": "YED for holidays abroad is usually positive and high, since demand rises a lot as income rises."
+    },
+    {
+      "term": "Cross Elasticity of Demand (XED)",
+      "turkish": "Talebin Çapraz Esnekliği",
+      "definition": "A measure of how much quantity demanded of one good changes when the price of another good changes.",
+      "example": "XED between tea and coffee is positive, since they are substitutes."
+    },
+    {
+      "term": "Elastic",
+      "turkish": "Esnek",
+      "definition": "A situation where quantity changes by a larger percentage than price (elasticity greater than 1 in absolute value).",
+      "example": "Demand for a specific brand of soft drink is elastic because close substitutes exist."
+    },
+    {
+      "term": "Inelastic",
+      "turkish": "Esnek Olmayan",
+      "definition": "A situation where quantity changes by a smaller percentage than price (elasticity less than 1 in absolute value).",
+      "example": "Demand for petrol is relatively inelastic in the short run."
+    },
+    {
+      "term": "Unit Elastic",
+      "turkish": "Birim Esnek",
+      "definition": "A situation where the percentage change in quantity exactly equals the percentage change in price (elasticity equal to 1).",
+      "example": "At the point where total revenue is maximised, demand is unit elastic."
+    },
+    {
+      "term": "Substitutes",
+      "turkish": "İkame Mallar",
+      "definition": "Goods that can be used in place of one another, so a price rise in one increases demand for the other.",
+      "example": "Butter and margarine are substitutes."
+    },
+    {
+      "term": "Complements",
+      "turkish": "Tamamlayıcı Mallar",
+      "definition": "Goods that are used together, so a price rise in one decreases demand for the other.",
+      "example": "Printers and ink cartridges are complements."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "Elasticity and total revenue",
+      "explanation": "If demand is elastic, a price increase lowers total revenue (quantity falls proportionally more than price rises). If demand is inelastic, a price increase raises total revenue (quantity falls proportionally less than price rises). This is why firms study elasticity before changing prices."
+    },
+    {
+      "concept": "What determines PED",
+      "explanation": "PED tends to be higher (more elastic) when a good has many close substitutes, takes up a large share of income, is a luxury rather than a necessity, or is measured over a longer time period."
+    },
+    {
+      "concept": "Sign conventions for YED and XED",
+      "explanation": "YED is positive for normal goods (demand rises with income) and negative for inferior goods (demand falls with income). XED is positive for substitutes (price of one rises, demand for the other rises) and negative for complements (price of one rises, demand for the other falls)."
+    }
+  ],
+  "formalDefinition": "Elasticity is a quantitative measure of the responsiveness of one economic variable to a change in another, calculated as the percentage change in the dependent variable divided by the percentage change in the independent variable, with price elasticity of demand and supply, income elasticity of demand, and cross elasticity of demand being the principal measures used to analyse markets.",
+  "goldenSentences": [
+    "Elasticity measures how responsive quantity is to a change in price or income.",
+    "If demand is elastic, a price rise reduces total revenue.",
+    "If demand is inelastic, a price rise increases total revenue.",
+    "Goods with more substitutes tend to have more elastic demand.",
+    "A positive cross elasticity means two goods are substitutes; a negative one means they are complements."
+  ],
+  "quickSummary": "Elasticity measures how much quantity demanded or supplied responds to changes in price, income, or the price of another good. Demand is elastic when quantity changes proportionally more than price, and inelastic when it changes proportionally less. This directly determines whether a price increase raises or lowers a firm's total revenue.",
+  "memoryBox": [
+    "PED = % change in quantity demanded ÷ % change in price.",
+    "Elastic (>1): price up → revenue down.",
+    "Inelastic (<1): price up → revenue up.",
+    "More substitutes = more elastic.",
+    "XED positive = substitutes; XED negative = complements.",
+    "YED positive = normal good; YED negative = inferior good."
+  ],
+  "commonMistakes": [
+    "Forgetting that PED is usually reported as a negative number (because price and quantity move in opposite directions), even though many textbooks discuss it using its absolute value.",
+    "Assuming all goods have elastic demand — necessities like insulin or salt are classic inelastic examples.",
+    "Confusing income elasticity's sign rule — positive YED means normal good, not 'more elastic'."
+  ],
+  "examFacts": [
+    "The formula for PED is: %ΔQd ÷ %ΔP.",
+    "At the midpoint of a straight-line demand curve, demand is unit elastic — this is also where total revenue is maximised.",
+    "Necessities (like bread) tend to have low PED; luxuries (like designer handbags) tend to have high PED."
+  ],
+  "formulas": [
+    {
+      "name": "Price Elasticity of Demand",
+      "formula": "PED = (% change in quantity demanded) ÷ (% change in price)",
+      "explanation": "Measures how responsive quantity demanded is to a price change; a value greater than 1 in absolute terms means demand is elastic, less than 1 means inelastic."
+    },
+    {
+      "name": "Price Elasticity of Supply",
+      "formula": "PES = (% change in quantity supplied) ÷ (% change in price)",
+      "explanation": "Measures how responsive quantity supplied is to a price change; higher values mean supply can adjust more easily to price changes."
+    },
+    {
+      "name": "Income Elasticity of Demand",
+      "formula": "YED = (% change in quantity demanded) ÷ (% change in income)",
+      "explanation": "A positive value indicates a normal good; a negative value indicates an inferior good."
+    },
+    {
+      "name": "Cross Elasticity of Demand",
+      "formula": "XED = (% change in quantity demanded of good A) ÷ (% change in price of good B)",
+      "explanation": "A positive value indicates the two goods are substitutes; a negative value indicates they are complements."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "If a 10% price increase causes quantity demanded to fall by 20%, demand is:",
+      "options": ["Perfectly inelastic", "Inelastic", "Elastic", "Unit elastic"],
+      "correctAnswer": "Elastic",
+      "explanation": "Since the percentage change in quantity (20%) is larger than the percentage change in price (10%), PED is greater than 1 in absolute value, meaning demand is elastic."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "A positive cross elasticity of demand between two goods indicates that they are:",
+      "options": ["Complements", "Substitutes", "Inferior goods", "Normal goods"],
+      "correctAnswer": "Substitutes",
+      "explanation": "A positive XED means that as the price of one good rises, demand for the other rises too, which is the defining feature of substitute goods."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "If demand is inelastic, raising the price will increase a firm's total revenue.",
+      "correctAnswer": true,
+      "explanation": "When demand is inelastic, quantity falls proportionally less than price rises, so total revenue (price × quantity) increases."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define price elasticity of demand.",
+      "sampleAnswer": "Price elasticity of demand measures how much quantity demanded changes in percentage terms in response to a percentage change in price.",
+      "keywords": ["quantity demanded", "percentage change", "price", "responsive"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A government wants to raise tax revenue by taxing a good more heavily, without causing a big drop in the quantity people buy.",
+      "question": "Which type of good should the government choose to tax, based on elasticity?",
+      "options": [
+        "A good with elastic demand, like a specific brand of soft drink",
+        "A good with inelastic demand, like tobacco",
+        "A good with negative income elasticity",
+        "A good with high cross elasticity with many substitutes"
+      ],
+      "correctAnswer": "A good with inelastic demand, like tobacco",
+      "explanation": "Taxing a good with inelastic demand causes only a small fall in quantity demanded, so the government can raise significant tax revenue without destroying the market."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a firm selling a good with elastic demand should be cautious about raising its price.",
+      "sampleAnswer": "When demand is elastic, quantity demanded falls by a larger percentage than the price rises. Because total revenue equals price multiplied by quantity, this means a price increase would cause total revenue to fall, since the drop in quantity outweighs the gain from the higher price. A firm facing elastic demand is therefore better off avoiding price increases, or even considering price cuts to raise revenue.",
+      "keywords": ["elastic", "quantity falls more", "total revenue", "price increase", "falls"]
+    }
+  ]
+}

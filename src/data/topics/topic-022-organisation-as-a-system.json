@@ -1,0 +1,154 @@
+{
+  "id": 22,
+  "slug": "organisation-as-a-system",
+  "title": "Organisation as a System",
+  "section": "Management",
+  "difficulty": "medium",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nSo far you've studied organizations piece by piece — structure, decisions, bureaucracy. Now let's zoom out and see the whole thing as one connected system.\n\nA system is simply a set of interconnected parts working together toward a goal. And that's exactly what an organization is.\n\nUsing systems theory, we can describe any organization using four elements:\n\n- Inputs: resources entering the organization (labour, capital, raw materials, information).\n- Throughputs (or processes): the internal activities that transform inputs into outputs.\n- Outputs: the goods, services, or results the organization produces.\n- Feedback: information about outputs and the external environment, which flows back in and influences future inputs and processes.\n\nA crucial feature of this model is that it treats the organization as an open system — meaning it constantly exchanges resources and information with its external environment, rather than operating in isolation.\n\nThis matters because it means a change anywhere in the system — inputs, processes, or the environment — ripples through and affects the rest.",
+  "realLifeExample": "Picture a car manufacturer as a system.\n\nInputs: steel, electronics, labour, and capital flow into the factory.\nThroughput: assembly lines transform these inputs into finished cars.\nOutput: completed cars are sold to customers.\nFeedback: customer complaints about a faulty part flow back into the system, prompting engineers to redesign that part for future production — completing the loop.\n\nNotice how the factory doesn't operate in isolation — it constantly reacts to feedback from its environment (customers, competitors, regulators), which is exactly what makes it an open system.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic gives you a big-picture lens that connects almost everything else in the Management section.\n\n- Bureaucracy and Organisational Structures? Describe the internal 'throughput' side of the system in detail.\n- Analysis of the Environment (Easy topic)? Is really about scanning the inputs and feedback side of the system.\n- Operations Management, later in this syllabus? Is a deep dive into managing throughput efficiently.\n\nExpect exam questions asking you to label a described business scenario using the inputs-throughputs-outputs-feedback framework.",
+  "vocabulary": [
+    {
+      "term": "System",
+      "turkish": "Sistem",
+      "definition": "A set of interconnected parts working together toward a common goal.",
+      "example": "A hospital can be studied as a system of interconnected departments."
+    },
+    {
+      "term": "Open System",
+      "turkish": "Açık Sistem",
+      "definition": "A system that continuously interacts with, and is influenced by, its external environment.",
+      "example": "As an open system, the firm had to adapt quickly to a new competitor entering the market."
+    },
+    {
+      "term": "Inputs",
+      "turkish": "Girdiler",
+      "definition": "Resources that enter a system, such as labour, capital, materials, and information.",
+      "example": "Raw materials and skilled labour were key inputs for the furniture factory."
+    },
+    {
+      "term": "Throughput",
+      "turkish": "Süreç (Dönüşüm)",
+      "definition": "The internal processes that transform inputs into outputs.",
+      "example": "The assembly line was the main throughput process converting parts into finished products."
+    },
+    {
+      "term": "Outputs",
+      "turkish": "Çıktılar",
+      "definition": "The goods, services, or results a system produces.",
+      "example": "Finished smartphones were the factory's main output."
+    },
+    {
+      "term": "Feedback",
+      "turkish": "Geri Bildirim",
+      "definition": "Information about outputs and the external environment that flows back into the system to influence future inputs and processes.",
+      "example": "Customer feedback about battery life led engineers to improve the next model's design."
+    },
+    {
+      "term": "Subsystem",
+      "turkish": "Alt Sistem",
+      "definition": "A smaller system within a larger organizational system, such as a department.",
+      "example": "The finance department is one subsystem within the wider organization."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "The inputs-throughput-outputs-feedback loop",
+      "explanation": "Systems theory models any organization as a continuous cycle: inputs are transformed by throughput processes into outputs, and feedback about those outputs (and the environment) flows back to shape future inputs and processes, making the whole thing a loop rather than a one-way line."
+    },
+    {
+      "concept": "Open systems interact with their environment",
+      "explanation": "Unlike a closed system, an open system constantly exchanges resources and information with the outside world — meaning organizations must be understood in the context of their external environment (competitors, regulation, customers), not in isolation."
+    },
+    {
+      "concept": "Organizations are made of interacting subsystems",
+      "explanation": "A large organization can be broken down into subsystems, such as departments, each with their own inputs, processes, and outputs, but all interconnected — a change in one subsystem (e.g. production delays) often affects others (e.g. sales, finance)."
+    }
+  ],
+  "formalDefinition": "Organisation as a system is a way of analysing an organization as an open system composed of inputs (resources drawn from the environment), throughput (internal processes that transform inputs), outputs (goods, services, or results delivered to the environment), and feedback (information flowing back from outputs and the environment that shapes future inputs and processes), emphasising the organization's continuous interdependence with its external environment.",
+  "goldenSentences": [
+    "A system is a set of interconnected parts working toward a common goal.",
+    "Inputs are transformed by throughput into outputs.",
+    "Feedback carries information about outputs and the environment back into the system.",
+    "An open system constantly interacts with its external environment.",
+    "Organizations can be broken down into interconnected subsystems."
+  ],
+  "quickSummary": "Viewing an organization as a system means seeing it as inputs (resources) being transformed by throughput (internal processes) into outputs (goods, services, results), with feedback flowing back to shape future inputs and processes. Because organizations are open systems, they constantly exchange resources and information with their external environment, rather than operating in isolation.",
+  "memoryBox": [
+    "System = interconnected parts + common goal.",
+    "Inputs → Throughput → Outputs → Feedback → (loop back to Inputs).",
+    "Open system = constantly interacts with environment.",
+    "Subsystem = smaller system within the larger organization.",
+    "A change in one part ripples through the whole system."
+  ],
+  "commonMistakes": [
+    "Forgetting the feedback loop — students often describe inputs-throughput-outputs as a straight line, missing that feedback flows back to influence future inputs.",
+    "Confusing 'open system' with simply 'a system that is easy to understand' — open specifically refers to ongoing exchange with the external environment.",
+    "Treating departments (subsystems) as fully separate — in systems theory, they are interconnected and affect one another."
+  ],
+  "examFacts": [
+    "The inputs-throughput-outputs-feedback model is sometimes shown as a circular diagram to emphasize the continuous loop, not a one-way process.",
+    "Exam scenarios often describe a business process and ask you to label each part as input, throughput, output, or feedback.",
+    "The 'open system' idea connects directly to PESTEL analysis from Analysis of the Environment — both emphasize the organization's link to its external environment."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "In the systems model of an organization, what are 'inputs'?",
+      "options": [
+        "The final goods or services produced",
+        "Resources entering the organization, such as labour and materials",
+        "Customer complaints only",
+        "The organization's profit"
+      ],
+      "correctAnswer": "Resources entering the organization, such as labour and materials",
+      "explanation": "Inputs are the resources — like labour, capital, and materials — that enter the system before being transformed by throughput processes."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "What makes an organization an 'open system'?",
+      "options": [
+        "It has no internal rules",
+        "It never changes over time",
+        "It continuously exchanges resources and information with its external environment",
+        "It only operates during business hours"
+      ],
+      "correctAnswer": "It continuously exchanges resources and information with its external environment",
+      "explanation": "An open system is defined by its ongoing interaction with the external environment, unlike a closed system that would operate in isolation."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "Feedback in systems theory only flows in one direction, from inputs to outputs.",
+      "correctAnswer": false,
+      "explanation": "Feedback flows back from outputs (and the environment) into the system, influencing future inputs and processes, making it a loop rather than a one-way flow."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define 'throughput' in the organization-as-a-system model.",
+      "sampleAnswer": "Throughput refers to the internal processes that transform an organization's inputs into its outputs.",
+      "keywords": ["internal processes", "transform", "inputs", "outputs"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A clothing retailer receives a large number of customer returns due to poor stitching quality. Management uses this information to change the requirements given to its fabric supplier and adjust its quality control process on the production line.",
+      "question": "In the systems model, what role does the customer return information play?",
+      "options": ["Input", "Throughput", "Output", "Feedback"],
+      "correctAnswer": "Feedback",
+      "explanation": "The information from customer returns flows back into the organization and influences future inputs (supplier requirements) and processes (quality control), which is exactly the role of feedback in the systems model."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why treating an organization as an 'open system' rather than a 'closed system' better reflects how real businesses operate.",
+      "sampleAnswer": "A closed system would imply an organization operates in isolation, unaffected by anything outside itself, which is unrealistic for real businesses. Treating an organization as an open system recognizes that it constantly draws in inputs from its environment, such as materials, labour, and information, and sends outputs back out into that same environment, receiving feedback such as customer reactions or competitor actions. This feedback then shapes the organization's future inputs and processes, showing that a real organization is always interacting with and adapting to the world around it, not operating independently of it.",
+      "keywords": ["open system", "environment", "feedback", "inputs", "adapts"]
+    }
+  ]
+}

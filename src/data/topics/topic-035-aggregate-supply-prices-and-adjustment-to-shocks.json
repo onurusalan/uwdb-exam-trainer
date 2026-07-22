@@ -1,0 +1,161 @@
+{
+  "id": 35,
+  "slug": "aggregate-supply-prices-and-adjustment-to-shocks",
+  "title": "Aggregate Supply, Prices and Adjustment to Shocks",
+  "section": "Macroeconomics",
+  "difficulty": "hard",
+  "status": "not_started",
+  "simpleExplanation": "Think of it this way:\n\nEverything so far on the macro side has focused on demand: AD = C + I + G + NX. But an economy also has a supply side — how much it's actually capable of producing. That's called aggregate supply.\n\nAggregate supply behaves differently over different time horizons:\n\n- Short-run aggregate supply (SRAS): output can respond to price changes, because some costs (like wages) are temporarily fixed or slow to adjust.\n- Long-run aggregate supply (LRAS): output is determined by the economy's real productive capacity — labour, capital, technology — regardless of the price level. It's often drawn as a vertical line at potential output.\n\nThe economy reaches a resting point where aggregate demand meets aggregate supply — but shocks can knock it off that point:\n\n- A demand shock shifts AD (e.g. a sudden collapse in consumer confidence).\n- A supply shock shifts AS (e.g. a sudden spike in oil prices raising costs for every firm at once).\n\nAfter a shock, the economy doesn't just stay disturbed forever. Wages and prices gradually adjust, pulling the economy back toward its long-run potential output — though this adjustment process can take time and cause pain (like a recession or a burst of inflation) along the way.",
+  "realLifeExample": "Picture an economy hit by a sudden, sharp rise in global oil prices.\n\nThis raises production costs for almost every firm at once — a negative supply shock. Short-run aggregate supply shifts left: output falls and the price level rises at the same time, a painful combination known as stagflation.\n\nOver time, as the economy adjusts (firms find cheaper alternatives, wages adjust, or the oil price shock fades), output gradually moves back toward its long-run potential, even without any change in government policy — reflecting the natural role of long-run adjustment.",
+  "whyItMatters": "Keep this in mind:\n\nThis topic completes the macroeconomic model, adding the missing supply side to everything you've studied about aggregate demand.\n\n- Output and Aggregate Demand (Easy topic)? Provided the demand side; this topic adds the supply side to complete the full picture.\n- Monetary and Fiscal Policy (previous topic)? Both operate mainly on aggregate demand — this topic explains why supply shocks are much harder for demand-side policy alone to fix.\n- Inflation and unemployment debates? Are directly explained through shifts in aggregate demand and supply.\n\nExpect exam questions asking you to distinguish demand shocks from supply shocks, and to explain how an economy adjusts back toward long-run potential output.",
+  "vocabulary": [
+    {
+      "term": "Aggregate Supply",
+      "turkish": "Toplam Arz",
+      "definition": "The total quantity of goods and services that firms in an economy are willing to produce at each price level.",
+      "example": "Aggregate supply increased as new technology boosted production capacity."
+    },
+    {
+      "term": "Short-Run Aggregate Supply (SRAS)",
+      "turkish": "Kısa Dönem Toplam Arz",
+      "definition": "The relationship between the price level and output in the short run, when some costs are slow to adjust.",
+      "example": "SRAS shifted left when input costs suddenly rose."
+    },
+    {
+      "term": "Long-Run Aggregate Supply (LRAS)",
+      "turkish": "Uzun Dönem Toplam Arz",
+      "definition": "The level of output an economy can produce when all prices and wages have fully adjusted, reflecting its productive capacity.",
+      "example": "LRAS is often drawn as a vertical line at the economy's potential output."
+    },
+    {
+      "term": "Potential Output",
+      "turkish": "Potansiyel Üretim",
+      "definition": "The maximum sustainable level of output an economy can produce using its available resources efficiently.",
+      "example": "The economy was producing below its potential output during the recession."
+    },
+    {
+      "term": "Demand Shock",
+      "turkish": "Talep Şoku",
+      "definition": "A sudden, unexpected shift in aggregate demand.",
+      "example": "A collapse in consumer confidence caused a negative demand shock."
+    },
+    {
+      "term": "Supply Shock",
+      "turkish": "Arz Şoku",
+      "definition": "A sudden, unexpected shift in aggregate supply, often caused by a change in production costs.",
+      "example": "A spike in oil prices caused a negative supply shock across many industries."
+    },
+    {
+      "term": "Stagflation",
+      "turkish": "Stagflasyon",
+      "definition": "A combination of stagnant output (or recession) and rising inflation, typically caused by a negative supply shock.",
+      "example": "Stagflation made policy especially difficult, since fighting inflation could worsen the recession."
+    },
+    {
+      "term": "Adjustment Process",
+      "turkish": "Uyum Süreci",
+      "definition": "The gradual movement of an economy back toward long-run potential output after a shock, as wages and prices adjust.",
+      "example": "The adjustment process took several years before output returned to its long-run trend."
+    }
+  ],
+  "coreConcepts": [
+    {
+      "concept": "SRAS vs LRAS",
+      "explanation": "In the short run, aggregate supply slopes upward because some costs (like wages under existing contracts) are slow to change, allowing firms to respond to price changes. In the long run, wages and prices fully adjust, so output settles at potential output regardless of the price level, making LRAS vertical."
+    },
+    {
+      "concept": "Demand shocks vs supply shocks",
+      "explanation": "A demand shock shifts the AD curve, changing price and output in the same direction (both up or both down). A supply shock shifts the AS curve, changing price and output in opposite directions — for example, a negative supply shock raises prices while output falls, producing stagflation."
+    },
+    {
+      "concept": "The economy self-adjusts over time",
+      "explanation": "After a shock pushes output away from potential output, wages and prices gradually adjust even without new policy action, pulling the economy back toward long-run potential output — though this adjustment can be slow and painful, which is why policymakers often intervene rather than simply waiting."
+    }
+  ],
+  "formalDefinition": "Aggregate supply describes the relationship between the price level and the quantity of output firms are willing to produce, distinguished between the upward-sloping short-run aggregate supply (SRAS), reflecting temporarily fixed costs, and the vertical long-run aggregate supply (LRAS) at potential output, with demand shocks and supply shocks causing deviations from long-run equilibrium that are gradually corrected through the adjustment of wages and prices back toward potential output.",
+  "goldenSentences": [
+    "Short-run aggregate supply slopes upward; long-run aggregate supply is vertical at potential output.",
+    "A demand shock moves price and output in the same direction.",
+    "A supply shock moves price and output in opposite directions.",
+    "Stagflation combines falling output with rising prices.",
+    "Wages and prices gradually adjust to bring the economy back toward potential output."
+  ],
+  "quickSummary": "Aggregate supply completes the macroeconomic model by adding the supply side. In the short run, aggregate supply slopes upward as some costs adjust slowly; in the long run, it is vertical at the economy's potential output. Demand shocks move price and output together, while supply shocks move them in opposite directions, sometimes causing stagflation. Over time, wages and prices adjust, pulling the economy back toward its long-run potential output.",
+  "memoryBox": [
+    "SRAS = upward sloping (short run).",
+    "LRAS = vertical at potential output (long run).",
+    "Demand shock: price & output same direction.",
+    "Supply shock: price & output opposite directions.",
+    "Stagflation = output down + prices up.",
+    "Economy self-adjusts back to potential output over time."
+  ],
+  "commonMistakes": [
+    "Assuming aggregate supply behaves the same way in the short run and long run — SRAS slopes upward, but LRAS is vertical.",
+    "Confusing demand shocks with supply shocks — check whether price and output move in the same direction (demand shock) or opposite directions (supply shock).",
+    "Forgetting that stagflation specifically combines weak output with rising prices, which standard demand-side policy struggles to fix, since boosting demand can worsen inflation while easing demand can worsen output."
+  ],
+  "examFacts": [
+    "LRAS is frequently drawn as a vertical line, emphasizing that in the long run, output depends on real factors (labour, capital, technology), not the price level.",
+    "A classic supply shock example is a sudden oil price spike, since it raises costs across almost every industry simultaneously.",
+    "Stagflation was a defining macroeconomic problem of the 1970s, caused largely by oil price shocks, and challenged the idea that demand-side policy alone could fix any economic downturn."
+  ],
+  "formulas": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple_choice",
+      "question": "What shape is the long-run aggregate supply (LRAS) curve typically drawn as?",
+      "options": ["Upward sloping", "Downward sloping", "Vertical", "Horizontal"],
+      "correctAnswer": "Vertical",
+      "explanation": "LRAS is typically drawn as a vertical line at potential output, reflecting that in the long run, output depends on real resources and technology, not the price level."
+    },
+    {
+      "id": "q2",
+      "type": "multiple_choice",
+      "question": "A negative supply shock typically causes which combination of effects?",
+      "options": [
+        "Output falls and the price level falls",
+        "Output rises and the price level rises",
+        "Output falls and the price level rises",
+        "Output and price level are both unaffected"
+      ],
+      "correctAnswer": "Output falls and the price level rises",
+      "explanation": "A negative supply shock shifts aggregate supply left, reducing output while raising the price level — this combination is known as stagflation."
+    },
+    {
+      "id": "q3",
+      "type": "true_false",
+      "question": "A demand shock moves the price level and output in the same direction.",
+      "correctAnswer": true,
+      "explanation": "A demand shock shifts the AD curve, moving price and output together — for example, a positive demand shock raises both price and output."
+    },
+    {
+      "id": "q4",
+      "type": "short_definition",
+      "question": "Define stagflation.",
+      "sampleAnswer": "Stagflation is a combination of stagnant output, or recession, and rising inflation, typically caused by a negative supply shock.",
+      "keywords": ["stagnant output", "recession", "rising inflation", "supply shock"]
+    },
+    {
+      "id": "q5",
+      "type": "scenario",
+      "scenario": "A sudden global shortage of a key raw material sharply increases production costs across almost every industry in a country at the same time.",
+      "question": "What is this scenario an example of, and what combined effect would it most likely have on output and prices?",
+      "options": [
+        "A positive demand shock; output and prices both rise",
+        "A negative supply shock; output falls while prices rise",
+        "A negative demand shock; output and prices both fall",
+        "A positive supply shock; output rises while prices fall"
+      ],
+      "correctAnswer": "A negative supply shock; output falls while prices rise",
+      "explanation": "A sudden, economy-wide rise in production costs is a classic negative supply shock, which shifts aggregate supply left, reducing output while raising the price level."
+    },
+    {
+      "id": "q6",
+      "type": "conceptual",
+      "question": "Explain why a negative supply shock is generally harder for policymakers to respond to than a negative demand shock.",
+      "sampleAnswer": "A negative demand shock reduces both output and the price level together, so expansionary demand-side policy, such as lower interest rates or higher government spending, can help push both output and prices back up toward their original levels without a clear trade-off. A negative supply shock, however, reduces output while raising the price level, creating stagflation. If policymakers use expansionary policy to boost output, this risks pushing inflation even higher, but if they use contractionary policy to control inflation, this risks reducing output further. This trade-off between fighting inflation and supporting output makes negative supply shocks especially difficult to manage with standard demand-side policy tools.",
+      "keywords": ["supply shock", "output down", "prices up", "trade-off", "demand-side policy"]
+    }
+  ]
+}
